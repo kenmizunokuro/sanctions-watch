@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:00:03.586Z",
+  "generated_at": "2026-11-29T00:00:02.406Z",
   "parties": {
     "CDe.001": {
       "committee": "1533",
@@ -306664,8 +306664,8 @@
       "reference": "YEi.012"
     }
   },
-  "raw_path": "data/raw/un/b1da4b69625498e0cd0c5a3af2fc8d8e6fcee617cafd2bcaad672d5fe2715f4d.xml.gz",
+  "raw_path": "data/raw/un/74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e.xml.gz",
   "schema_version": 1,
-  "source_hash": "b1da4b69625498e0cd0c5a3af2fc8d8e6fcee617cafd2bcaad672d5fe2715f4d",
+  "source_hash": "74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e",
   "source_url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
 }
