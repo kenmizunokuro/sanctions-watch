@@ -3,10 +3,10 @@
   "current_event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1795652889\"",
+      "etag": "W/\"1795985591\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 26 Nov 2026 00:28:09 GMT",
+      "last_modified": "Sun, 29 Nov 2026 20:53:11 GMT",
       "raw_path": "data/raw/un/1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e.xml.gz",
       "sha256": "1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e",
       "url": "https://press.un.org/en/rss.xml"
@@ -128687,7 +128687,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-11-29T18:21:35Z",
+  "last_checked_at": "2026-11-30T00:39:33Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128911,7 +128911,7 @@
         "url": "https://press.un.org/en/2026/sgsm23393.doc.htm"
       }
     ],
-    "last_success_at": "2026-11-29T18:21:35Z",
+    "last_success_at": "2026-11-30T00:39:33Z",
     "latest_publication_at": "2026-11-26T00:26:41Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -129235,6 +129235,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-11-29T18:21:35Z",
+  "xml_last_success_at": "2026-11-30T00:39:33Z",
   "xml_status": "review_required"
 }
