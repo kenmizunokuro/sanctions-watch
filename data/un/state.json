@@ -3,12 +3,12 @@
   "current_event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1795985591\"",
+      "etag": "W/\"1796076074\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Sun, 29 Nov 2026 20:53:11 GMT",
-      "raw_path": "data/raw/un/1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e.xml.gz",
-      "sha256": "1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e",
+      "last_modified": "Mon, 30 Nov 2026 22:01:14 GMT",
+      "raw_path": "data/raw/un/ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc.xml.gz",
+      "sha256": "ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128687,7 +128687,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-11-30T09:07:05Z",
+  "last_checked_at": "2026-11-30T22:33:24Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128842,13 +128842,6 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261124.doc.htm",
-        "publication_at": "2026-11-24T21:10:38Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261124.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/db261125.doc.htm",
         "publication_at": "2026-11-25T20:24:42Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
@@ -128856,10 +128849,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/gaef3632.doc.htm",
-        "publication_at": "2026-11-25T01:07:23Z",
-        "title": "Second Committee Approves 13 Resolutions, amid Divisions over AI Governance, International Trade",
-        "url": "https://press.un.org/en/2026/gaef3632.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261130.doc.htm",
+        "publication_at": "2026-11-30T20:23:01Z",
+        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261130.doc.htm"
       },
       {
         "candidate": false,
@@ -128870,31 +128863,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16518.doc.htm",
-        "publication_at": "2026-11-24T22:59:42Z",
-        "title": "In Security Council, Microsoft Executive Warns AI-Assisted War Tactics, Narrowing Response Window Test Peace Efforts, as Speakers Urge Human Control",
-        "url": "https://press.un.org/en/2026/sc16518.doc.htm"
-      },
-      {
-        "candidate": true,
-        "guid": "https://press.un.org/en/2026/sc16519.doc.htm",
-        "publication_at": "2026-11-25T16:50:00Z",
-        "title": "Security Council Committee concerning Libya Adds Vessel to Its Sanctions List",
-        "url": "https://press.un.org/en/2026/sc16519.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23390.doc.htm",
-        "publication_at": "2026-11-24T22:19:30Z",
-        "title": "Artificial Intelligence Can Support Peace Efforts, but Humans Must Retain Control over Use of Force, Secretary-General Tells Security Council",
-        "url": "https://press.un.org/en/2026/sgsm23390.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23391.doc.htm",
-        "publication_at": "2026-11-24T22:47:12Z",
-        "title": "Solidarity Must Mean Acting to End Palestinian Suffering, Unlawful Occupation, Secretary-General Stresses in International Day Message",
-        "url": "https://press.un.org/en/2026/sgsm23391.doc.htm"
+        "guid": "https://press.un.org/en/2026/sga2453.doc.htm",
+        "publication_at": "2026-11-30T16:35:54Z",
+        "title": "Secretary-General Appoints Elisabeth Waechter Director, United Nations Information Service in Vienna",
+        "url": "https://press.un.org/en/2026/sga2453.doc.htm"
       },
       {
         "candidate": false,
@@ -128909,16 +128881,44 @@
         "publication_at": "2026-11-25T21:38:01Z",
         "title": "Every Contribution Matters, Secretary-General Says, Honouring Volunteers on International Day",
         "url": "https://press.un.org/en/2026/sgsm23393.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23394.doc.htm",
+        "publication_at": "2026-11-30T19:12:27Z",
+        "title": "Summon Political Will to Achieve Mine-Free World, Secretary-General Urges in Message for Ottawa Convention Meeting",
+        "url": "https://press.un.org/en/2026/sgsm23394.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23395.doc.htm",
+        "publication_at": "2026-11-30T19:33:44Z",
+        "title": "Strengthen Implementation, Broaden Reach of Nuclear Weapons Prohibition Treaty, Secretary-General Urges First Review Conference",
+        "url": "https://press.un.org/en/2026/sgsm23395.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgt3481.doc.htm",
+        "publication_at": "2026-11-30T22:00:21Z",
+        "title": "Activities of Secretary-General in Philippines, 14-19 November",
+        "url": "https://press.un.org/en/2026/sgt3481.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16520",
+        "publication_at": "2026-11-29T20:36:21Z",
+        "title": "Security Council, 10279th Meeting (AM) Middle East, Palestine",
+        "url": "https://press.un.org/en/blog/sc16520"
       }
     ],
-    "last_success_at": "2026-11-30T09:07:05Z",
-    "latest_publication_at": "2026-11-26T00:26:41Z",
+    "last_success_at": "2026-11-30T22:33:24Z",
+    "latest_publication_at": "2026-11-30T22:00:21Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e",
-    "stale": true,
-    "status": "stale"
+    "source_hash": "ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc",
+    "stale": false,
+    "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
@@ -129235,6 +129235,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-11-30T09:07:05Z",
+  "xml_last_success_at": "2026-11-30T22:33:24Z",
   "xml_status": "review_required"
 }
