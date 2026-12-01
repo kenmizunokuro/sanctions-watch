@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
+  "current_event_id": "f72a44ed63a719f7a3be8aded5f2f812d35249b03feb7f3327b114d109c56d17",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796076074\"",
+      "etag": "W/\"1796084667\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Mon, 30 Nov 2026 22:01:14 GMT",
-      "raw_path": "data/raw/un/ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc.xml.gz",
-      "sha256": "ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc",
+      "last_modified": "Tue, 01 Dec 2026 00:24:27 GMT",
+      "raw_path": "data/raw/un/8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122.xml.gz",
+      "sha256": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF4DABFD942431\"",
+      "etag": "\"0x8DF4F3E63E52FFD\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Sun, 29 Nov 2026 00:01:59 GMT",
-      "raw_path": "data/raw/un/74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e.xml.gz",
-      "sha256": "74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e",
+      "last_modified": "Tue, 01 Dec 2026 00:02:29 GMT",
+      "raw_path": "data/raw/un/f347e09fb73e4d645a9184d0c93fda83abee45ced9028e5d82a54db16bbb8c88.xml.gz",
+      "sha256": "f347e09fb73e4d645a9184d0c93fda83abee45ced9028e5d82a54db16bbb8c88",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96805,6 +96805,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-11-29T01:43:44Z",
+      "event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
+      "parent_event_id": "b9040c2130182b667eb053f017e8918a4ec7836182a7eec1f17256f67cce7569",
+      "removed": [],
+      "source_hash": "74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128587,11 +128599,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-11-29T01:43:44Z",
-      "event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
-      "parent_event_id": "b9040c2130182b667eb053f017e8918a4ec7836182a7eec1f17256f67cce7569",
+      "detected_at": "2026-12-01T11:17:42Z",
+      "event_id": "f72a44ed63a719f7a3be8aded5f2f812d35249b03feb7f3327b114d109c56d17",
+      "parent_event_id": "0f27a269995d787b2937089f639707bdfe2397f7acdda1ed067d8270bd003e25",
       "removed": [],
-      "source_hash": "74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e",
+      "source_hash": "f347e09fb73e4d645a9184d0c93fda83abee45ced9028e5d82a54db16bbb8c88",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128687,7 +128699,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-11-30T22:33:24Z",
+  "last_checked_at": "2026-12-01T11:17:42Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128829,6 +128841,23 @@
         },
         "source_hash": "1959645a71362f42063a5e8e08cc77d1c78bf60d6dd1a5d3053a22508a9d4c6e",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-01T11:17:42Z",
+        "event_id": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16521.doc.htm",
+          "publication_at": "2026-12-01T00:23:31Z",
+          "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
+          "url": "https://press.un.org/en/2026/sc16521.doc.htm"
+        },
+        "source_hash": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -128837,16 +128866,10 @@
       "https://press.un.org/en/2026/sc16512.doc.htm": "30bb246933fc55253f5115d13094e5e1d4a9f0f89f2ac7b15432bc8b61931234",
       "https://press.un.org/en/2026/sc16515.doc.htm": "1a53c647f012b48eb5417f53f573b23bc4b802666d99585eda9e89691ffcb0bb",
       "https://press.un.org/en/2026/sc16516.doc.htm": "882142d7b0f1d994a692d2d2cd55ef953d2ddef58bac9d1536f9f09c4ce5ee03",
-      "https://press.un.org/en/2026/sc16519.doc.htm": "597acd2086935d5a2f93e7d324f79d68914a731f9703bd48acb28c7c5b9876f2"
+      "https://press.un.org/en/2026/sc16519.doc.htm": "597acd2086935d5a2f93e7d324f79d68914a731f9703bd48acb28c7c5b9876f2",
+      "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8"
     },
     "items": [
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261125.doc.htm",
-        "publication_at": "2026-11-25T20:24:42Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261125.doc.htm"
-      },
       {
         "candidate": false,
         "guid": "https://press.un.org/en/2026/db261130.doc.htm",
@@ -128856,10 +128879,24 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/gaef3633.doc.htm",
-        "publication_at": "2026-11-26T00:26:41Z",
-        "title": "Second Committee Concludes Work, Approving Resolutions on Women in Development, International Migration",
-        "url": "https://press.un.org/en/2026/gaef3633.doc.htm"
+        "guid": "https://press.un.org/en/2026/gaab4527.doc.htm",
+        "publication_at": "2026-11-30T22:46:31Z",
+        "title": "UN Staff’s Increased Use of Internal Justice System Straining Internal Justice System’s Limited Resources, Speakers Warns Fifth Committee",
+        "url": "https://press.un.org/en/2026/gaab4527.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16520.doc.htm",
+        "publication_at": "2026-11-30T22:30:31Z",
+        "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza",
+        "url": "https://press.un.org/en/2026/sc16520.doc.htm"
+      },
+      {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16521.doc.htm",
+        "publication_at": "2026-12-01T00:23:31Z",
+        "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
+        "url": "https://press.un.org/en/2026/sc16521.doc.htm"
       },
       {
         "candidate": false,
@@ -128867,20 +128904,6 @@
         "publication_at": "2026-11-30T16:35:54Z",
         "title": "Secretary-General Appoints Elisabeth Waechter Director, United Nations Information Service in Vienna",
         "url": "https://press.un.org/en/2026/sga2453.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23392.doc.htm",
-        "publication_at": "2026-11-25T21:42:18Z",
-        "title": "Marking Centenary of Slavery Convention, Secretary-General Calls for Renewed Push to End Exploitation",
-        "url": "https://press.un.org/en/2026/sgsm23392.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23393.doc.htm",
-        "publication_at": "2026-11-25T21:38:01Z",
-        "title": "Every Contribution Matters, Secretary-General Says, Honouring Volunteers on International Day",
-        "url": "https://press.un.org/en/2026/sgsm23393.doc.htm"
       },
       {
         "candidate": false,
@@ -128898,6 +128921,13 @@
       },
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23396.doc.htm",
+        "publication_at": "2026-11-30T23:27:28Z",
+        "title": "Everyone Benefits When Persons with Disabilities Participate Fully, Secretary-General Stresses in International Day Message",
+        "url": "https://press.un.org/en/2026/sgsm23396.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/2026/sgt3481.doc.htm",
         "publication_at": "2026-11-30T22:00:21Z",
         "title": "Activities of Secretary-General in Philippines, 14-19 November",
@@ -128911,21 +128941,21 @@
         "url": "https://press.un.org/en/blog/sc16520"
       }
     ],
-    "last_success_at": "2026-11-30T22:33:24Z",
-    "latest_publication_at": "2026-11-30T22:00:21Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-01T11:17:42Z",
+    "latest_publication_at": "2026-12-01T00:23:31Z",
+    "new_articles": 1,
+    "new_candidates": 1,
     "revised_articles": 0,
-    "source_hash": "ddfa9e622baefdf4df22ec5ceceb7327d17482787f1d0e5d1f15954e5d7091dc",
+    "source_hash": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "8f5842462065f2bb8626f43065a7828bda323f81fc5070c7d4dec812bb03c1f0",
-  "snapshot_hash": "74be832efb6880a402444b816c2e662117ae54ab72b28e895199af3367147c7e",
-  "source_updated": "2026-11-29T00:00:02.406Z",
+  "snapshot_digest": "fa2e08ee1659e302b991a5ce507f44714392d0e6780b48ba4e4eaf113bc079ce",
+  "snapshot_hash": "f347e09fb73e4d645a9184d0c93fda83abee45ced9028e5d82a54db16bbb8c88",
+  "source_updated": "2026-12-01T00:00:04.055Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129235,6 +129265,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-11-30T22:33:24Z",
+  "xml_last_success_at": "2026-12-01T11:17:42Z",
   "xml_status": "review_required"
 }
