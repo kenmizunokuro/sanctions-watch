@@ -1,79 +1,10 @@
 # 制裁リスト差分レポート
 
-## OFAC　追加 73 / 削除 0 / 変更 0
+## OFAC　追加 4 / 削除 0 / 変更 0
 
 ### 追加
-- `H N B TRADING CO LLC` — 制裁リスト（OFAC：SDN）
-- `GRAND TARGET HEAVY EQUIPMENT AND MACHINERY SPARE PARTS TRADING L.L.C` — 制裁リスト（OFAC：SDN）
-- `جراند تارجیت لتجارة قطع غیار الآلات و المعدات الثقیلة ذ م م` — 制裁リスト（OFAC：SDN）
-- `RECAZ STAR GENERAL TRADING LLC` — 制裁リスト（OFAC：SDN）
-- `ريكاز ستار للتجارة العامة ذ م م` — 制裁リスト（OFAC：SDN）
-- `Rahbar Bazargani Nesim Baharan Qeshm Company` — 制裁リスト（OFAC：SDN）
-- `شرکت راهبر بازرگانی نسیم بهاران قشم` — 制裁リスト（OFAC：SDN）
-- `HEMRAJ TRADING L.L.C` — 制裁リスト（OFAC：SDN）
-- `Mina Fashki and Partners Exchange Company` — 制裁リスト（OFAC：SDN）
-- `شرکت صرافی مینا فشکی و شرکا` — 制裁リスト（OFAC：SDN）
-- `Mina Fashki and Partners General Partnership Company` — 制裁リスト（OFAC：SDN）
-- `شرکت تضامنی صرافی مینا فشکی و شرکا` — 制裁リスト（OFAC：SDN）
-- `OGA GLOBAL GENERAL TRADING L.L.C` — 制裁リスト（OFAC：SDN）
-- `او جي ايه جلوبال للتجارة العامة ذ.م.م` — 制裁リスト（OFAC：SDN）
-- `EWAN AL MADEENA GENERAL TRADING LLC` — 制裁リスト（OFAC：SDN）
-- `ايوان المدينة للتجارة العامة ذ م م` — 制裁リスト（OFAC：SDN）
-- `DEXTEROUS GLOBAL DMCC` — 制裁リスト（OFAC：SDN）
-- `ديكستروس غلوبال م د م س` — 制裁リスト（OFAC：SDN）
-- `Zana International DMCC` — 制裁リスト（OFAC：SDN）
-- `Kalhor Ali` — 制裁リスト（OFAC：SDN）
-- `کلهر علی` — 制裁リスト（OFAC：SDN）
-- `GESPL INTERNATIONAL GENERAL TRADING LLC` — 制裁リスト（OFAC：SDN）
-- `جسبل انترناشونال للتجارة العامة ش. ذ م م` — 制裁リスト（OFAC：SDN）
-- `MEETHALE RAW MATERIALS TRADING COMPANY LLC` — 制裁リスト（OFAC：SDN）
-- `ميطيل لتجارة الخامات والمواد الاولية شركة الشخص الواحد ذ م م` — 制裁リスト（OFAC：SDN）
-- `Hemmati Valiollah` — 制裁リスト（OFAC：SDN）
-- `همتی ولی اله` — 制裁リスト（OFAC：SDN）
-- `Jalali Sayyed Mohammad` — 制裁リスト（OFAC：SDN）
-- `جلالی سید محمد` — 制裁リスト（OFAC：SDN）
-- `Fashki Mina` — 制裁リスト（OFAC：SDN）
-- `فشکی مینا` — 制裁リスト（OFAC：SDN）
-- `Feshki Mina` — 制裁リスト（OFAC：SDN）
-- `Fashki Farzad` — 制裁リスト（OFAC：SDN）
-- `فشکی فرزاد` — 制裁リスト（OFAC：SDN）
-- `Feshki Farzad` — 制裁リスト（OFAC：SDN）
-- `BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI` — 制裁リスト（OFAC：SDN）
-- `BOĞAZİÇİ GÜMRÜKLEME İTHALAT İHRACAT TURİZM PETROL ÜRÜNLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ` — 制裁リスト（OFAC：SDN）
-- `GRANDEZ TRADING LIMITED` — 制裁リスト（OFAC：SDN）
-- `KHORE AL HILAL GOODS WHOLESALERS TRADING LLC` — 制裁リスト（OFAC：SDN）
-- `خور الهلال لتجارة السلع بالجملة ذ.م.م` — 制裁リスト（OFAC：SDN）
-- `Royah Altahabia Trading L.L.C` — 制裁リスト（OFAC：SDN）
-- `Nordic International Trading LLC` — 制裁リスト（OFAC：SDN）
-- `نوردیك انترناشيونال للتجارة ذ م م` — 制裁リスト（OFAC：SDN）
-- `Alam Al Sahra Building Materials Trading Co. L.L.C` — 制裁リスト（OFAC：SDN）
-- `عالم الصحراء لتجارة مواد البناء شرکة الشخص الواحد ذ.م.م` — 制裁リスト（OFAC：SDN）
-- `Berkeley Trading LLC` — 制裁リスト（OFAC：SDN）
-- `بیرکلی للتجارة ذ م م` — 制裁リスト（OFAC：SDN）
-- `Integral Petro Energy Trading LLC` — 制裁リスト（OFAC：SDN）
-- `انتجرال بترو انرجی للتجارة ذ م م` — 制裁リスト（OFAC：SDN）
-- `Integral Petro Energy Company` — 制裁リスト（OFAC：SDN）
-- `Integral Petro Energy Trading EST` — 制裁リスト（OFAC：SDN）
-- `Robust Trading LLC` — 制裁リスト（OFAC：SDN）
-- `روبست للتجارة ذ م م` — 制裁リスト（OFAC：SDN）
-- `Iran Center for Exchange of Currency and Gold` — 制裁リスト（OFAC：SDN）
-- `شرکت مرکز مبادله ارز و طلای ایران` — 制裁リスト（OFAC：SDN）
-- `Mellat Exchange Company` — 制裁リスト（OFAC：SDN）
-- `شرکت صرافی ملت` — 制裁リスト（OFAC：SDN）
-- `Akhlaghi Mahmoud` — 制裁リスト（OFAC：SDN）
-- `اخلاقی محمود` — 制裁リスト（OFAC：SDN）
-- `Fazlju Parviz` — 制裁リスト（OFAC：SDN）
-- `فضلجو پرویز` — 制裁リスト（OFAC：SDN）
-- `Abbasi Mohammad Hossein` — 制裁リスト（OFAC：SDN）
-- `عباسی محمد حسین` — 制裁リスト（OFAC：SDN）
-- `KALHOR, Ali` — 制裁リスト（OFAC：SDN）
-- `HEMMATI, Valiollah` — 制裁リスト（OFAC：SDN）
-- `JALALI, Sayyed Mohammad` — 制裁リスト（OFAC：SDN）
-- `FASHKI, Mina` — 制裁リスト（OFAC：SDN）
-- `FASHKI, Farzad` — 制裁リスト（OFAC：SDN）
-- `AKHLAGHI, Mahmoud` — 制裁リスト（OFAC：SDN）
-- `FAZLJU, Parviz` — 制裁リスト（OFAC：SDN）
-- `ABBASI, Mohammad Hossein` — 制裁リスト（OFAC：SDN）
-- `FESHKI, Mina` — 制裁リスト（OFAC：SDN）
-- `FESHKI, Farzad` — 制裁リスト（OFAC：SDN）
+- `Butt Omer Farooq` — 制裁リスト（OFAC：SDN）
+- `Butt Umar Farooq` — 制裁リスト（OFAC：SDN）
+- `BUTT, Omer Farooq` — 制裁リスト（OFAC：SDN）
+- `BUTT, Umar Farooq` — 制裁リスト（OFAC：SDN）
 
