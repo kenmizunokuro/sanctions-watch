@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "fc38e7ad0707972160996b00abe6b737ea79aed8b72fede713f82ee5aaefadb7",
+  "current_event_id": "6149a66811db1f8848aa47f1e97be85c2a0e2cd6d595aaff12fd4d6c6b551f4f",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796084667\"",
+      "etag": "W/\"1796249804\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Tue, 01 Dec 2026 00:24:27 GMT",
-      "raw_path": "data/raw/un/8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122.xml.gz",
-      "sha256": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
+      "last_modified": "Wed, 02 Dec 2026 22:16:44 GMT",
+      "raw_path": "data/raw/un/9c21fdda93e0d78f77072ff8d0faa0c42d178fb0711055c7eba01ae03c5d7227.xml.gz",
+      "sha256": "9c21fdda93e0d78f77072ff8d0faa0c42d178fb0711055c7eba01ae03c5d7227",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF50078F2DB9AF\"",
+      "etag": "\"0x8DF50D0B0616D03\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Wed, 02 Dec 2026 00:02:30 GMT",
-      "raw_path": "data/raw/un/cba2fd34adca020749ccb81583b8c85d2777b9696b3e405bd48eb424145eebe2.xml.gz",
-      "sha256": "cba2fd34adca020749ccb81583b8c85d2777b9696b3e405bd48eb424145eebe2",
+      "last_modified": "Thu, 03 Dec 2026 00:02:15 GMT",
+      "raw_path": "data/raw/un/94f597b6c0fc7ac92373ebb1d9a28a2a0873223950534c980c7551404c95fc2b.xml.gz",
+      "sha256": "94f597b6c0fc7ac92373ebb1d9a28a2a0873223950534c980c7551404c95fc2b",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96829,6 +96829,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-02T09:16:24Z",
+      "event_id": "fc38e7ad0707972160996b00abe6b737ea79aed8b72fede713f82ee5aaefadb7",
+      "parent_event_id": "f72a44ed63a719f7a3be8aded5f2f812d35249b03feb7f3327b114d109c56d17",
+      "removed": [],
+      "source_hash": "cba2fd34adca020749ccb81583b8c85d2777b9696b3e405bd48eb424145eebe2",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128611,11 +128623,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-02T09:16:24Z",
-      "event_id": "fc38e7ad0707972160996b00abe6b737ea79aed8b72fede713f82ee5aaefadb7",
-      "parent_event_id": "f72a44ed63a719f7a3be8aded5f2f812d35249b03feb7f3327b114d109c56d17",
+      "detected_at": "2026-12-03T11:56:14Z",
+      "event_id": "6149a66811db1f8848aa47f1e97be85c2a0e2cd6d595aaff12fd4d6c6b551f4f",
+      "parent_event_id": "fc38e7ad0707972160996b00abe6b737ea79aed8b72fede713f82ee5aaefadb7",
       "removed": [],
-      "source_hash": "cba2fd34adca020749ccb81583b8c85d2777b9696b3e405bd48eb424145eebe2",
+      "source_hash": "94f597b6c0fc7ac92373ebb1d9a28a2a0873223950534c980c7551404c95fc2b",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128709,15 +128721,9 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
-    },
-    {
-      "error_type": "UNSchemaError",
-      "http_status": 200,
-      "message": "Invalid official press RSS: RSS article URL changed or not official",
-      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-02T09:16:24Z",
+  "last_checked_at": "2026-12-03T11:56:14Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128754,7 +128760,6 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
-    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -128891,90 +128896,90 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261130.doc.htm",
-        "publication_at": "2026-11-30T20:23:01Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261130.doc.htm"
+        "guid": "https://press.un.org/en/2026/261201_sc.doc.htm",
+        "publication_at": "2026-12-01T23:12:36Z",
+        "title": "Press Conference by Security Council President on Work Programme for December",
+        "url": "https://press.un.org/en/2026/261201_sc.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/gaab4527.doc.htm",
-        "publication_at": "2026-11-30T22:46:31Z",
-        "title": "UN Staff’s Increased Use of Internal Justice System Straining Internal Justice System’s Limited Resources, Speakers Warns Fifth Committee",
-        "url": "https://press.un.org/en/2026/gaab4527.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261202.doc.htm",
+        "publication_at": "2026-12-02T21:06:02Z",
+        "title": "Daily Press Briefing by the Office of the Spokesman for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261202.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16520.doc.htm",
-        "publication_at": "2026-11-30T22:30:31Z",
-        "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza",
-        "url": "https://press.un.org/en/2026/sc16520.doc.htm"
-      },
-      {
-        "candidate": true,
-        "guid": "https://press.un.org/en/2026/sc16521.doc.htm",
-        "publication_at": "2026-12-01T00:23:31Z",
-        "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
-        "url": "https://press.un.org/en/2026/sc16521.doc.htm"
+        "guid": "https://press.un.org/en/2026/ga12811.doc.htm",
+        "publication_at": "2026-12-01T23:01:39Z",
+        "title": "General Assembly Adopts Resolutions Urging Action to Peacefully Settle Question of Palestine, Demanding Israel Withdraw from Occupied Syrian Golan",
+        "url": "https://press.un.org/en/2026/ga12811.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sga2453.doc.htm",
-        "publication_at": "2026-11-30T16:35:54Z",
-        "title": "Secretary-General Appoints Elisabeth Waechter Director, United Nations Information Service in Vienna",
-        "url": "https://press.un.org/en/2026/sga2453.doc.htm"
+        "guid": "https://press.un.org/en/2026/ga12812.doc.htm",
+        "publication_at": "2026-12-02T21:17:25Z",
+        "title": "Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly",
+        "url": "https://press.un.org/en/2026/ga12812.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23394.doc.htm",
-        "publication_at": "2026-11-30T19:12:27Z",
-        "title": "Summon Political Will to Achieve Mine-Free World, Secretary-General Urges in Message for Ottawa Convention Meeting",
-        "url": "https://press.un.org/en/2026/sgsm23394.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16523.doc.htm",
+        "publication_at": "2026-12-02T21:44:11Z",
+        "title": "Yemen Peace Efforts Cannot Wait as Fighting Intensifies, Special Envoy Tells Security Council, while Aid Official Warns of Deepening Humanitarian Crisis",
+        "url": "https://press.un.org/en/2026/sc16523.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23395.doc.htm",
-        "publication_at": "2026-11-30T19:33:44Z",
-        "title": "Strengthen Implementation, Broaden Reach of Nuclear Weapons Prohibition Treaty, Secretary-General Urges First Review Conference",
-        "url": "https://press.un.org/en/2026/sgsm23395.doc.htm"
+        "guid": "https://press.un.org/en/2026/sga2454.doc.htm",
+        "publication_at": "2026-12-01T20:58:16Z",
+        "title": "Secretary-General Appoints Fatmata Lovetta Sesay of Sierra Leone United Nations Resident Coordinator in Guinea",
+        "url": "https://press.un.org/en/2026/sga2454.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23396.doc.htm",
-        "publication_at": "2026-11-30T23:27:28Z",
-        "title": "Everyone Benefits When Persons with Disabilities Participate Fully, Secretary-General Stresses in International Day Message",
-        "url": "https://press.un.org/en/2026/sgsm23396.doc.htm"
+        "guid": "https://press.un.org/en/2026/sga2455.doc.htm",
+        "publication_at": "2026-12-02T18:47:42Z",
+        "title": "Secretary-General Appoints Etleva Kadilli of Albania Deputy Executive Director, Humanitarian Action and Supply Operations, United Nations Children’s Fund",
+        "url": "https://press.un.org/en/2026/sga2455.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgt3481.doc.htm",
-        "publication_at": "2026-11-30T22:00:21Z",
-        "title": "Activities of Secretary-General in Philippines, 14-19 November",
-        "url": "https://press.un.org/en/2026/sgt3481.doc.htm"
+        "guid": "https://press.un.org/en/2026/sgsm23399.doc.htm",
+        "publication_at": "2026-12-02T17:52:33Z",
+        "title": "As World Counts on UN Development Programme to Deliver, Secretary-General Urges Global Leadership Forum to Provide Strong Support, Financing for 2030 Agenda",
+        "url": "https://press.un.org/en/2026/sgsm23399.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16520",
-        "publication_at": "2026-11-29T20:36:21Z",
-        "title": "Security Council, 10279th Meeting (AM) Middle East, Palestine",
-        "url": "https://press.un.org/en/blog/sc16520"
+        "guid": "https://press.un.org/en/2026/sgt3482.doc.htm",
+        "publication_at": "2026-12-02T20:55:29Z",
+        "title": "Activities of Secretary-General in Barbados, 22-23 November",
+        "url": "https://press.un.org/en/2026/sgt3482.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16523",
+        "publication_at": "2026-12-02T12:49:32Z",
+        "title": "Security Council, 10281st Meeting (AM) Yemen",
+        "url": "https://press.un.org/en/blog/sc16523"
       }
     ],
-    "last_success_at": "2026-12-01T11:17:42Z",
-    "latest_publication_at": "2026-12-01T00:23:31Z",
-    "new_articles": 1,
+    "last_success_at": "2026-12-03T11:56:14Z",
+    "latest_publication_at": "2026-12-02T21:44:11Z",
+    "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
+    "source_hash": "9c21fdda93e0d78f77072ff8d0faa0c42d178fb0711055c7eba01ae03c5d7227",
     "stale": false,
-    "status": "error"
+    "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "91d4c7722494a4455ab4efde2e2a45be6a175d8ee22a0d4d7e59d8a7ef128c33",
-  "snapshot_hash": "cba2fd34adca020749ccb81583b8c85d2777b9696b3e405bd48eb424145eebe2",
-  "source_updated": "2026-12-02T00:00:04.893Z",
+  "snapshot_digest": "771799db26e7302c149d71b22e289142cce2829d59fba94d3b8e8149212701a8",
+  "snapshot_hash": "94f597b6c0fc7ac92373ebb1d9a28a2a0873223950534c980c7551404c95fc2b",
+  "source_updated": "2026-12-03T00:00:03.389Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129284,6 +129289,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-02T09:16:24Z",
+  "xml_last_success_at": "2026-12-03T11:56:14Z",
   "xml_status": "review_required"
 }
