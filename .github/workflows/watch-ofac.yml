@@ -12,6 +12,8 @@ on:
       - 'src/ofac_pending.py'
       - 'src/ofac_alias_history.py'
       - 'data/review/approved_volta_alias_history_20261110.json'
+      - 'data/review/ofac_party_removal_approvals.csv'
+      - 'data/review/ofac_alias_removal_approvals.csv'
       - '.github/scripts/apply-approved-volta-alias-history.sh'
       - 'src/dashboard.py'
   schedule:

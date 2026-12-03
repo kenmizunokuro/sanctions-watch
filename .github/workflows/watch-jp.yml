@@ -2,6 +2,8 @@ name: watch-jp
 
 # 財務省の公式リストを6時間ごとに監視する。経産省は手動監視へ移行する。
 # OFAC と分の位置をずらして、同じ concurrency グループでの待ちを減らす。
+# GitHub Actions の schedule 遅延・ドロップに備え、watch-ofac 完了時にも
+# 経過時間ガード付きで補完実行する。
 on:
   # Run the exact production path after changes to the MOF monitor itself,
   # instead of waiting for the next scheduled poll after a repair.
@@ -14,28 +16,62 @@ on:
       - 'src/master.py'
       - 'src/integrity_legacy.py'
       - 'src/rebuild_status.py'
+  workflow_run:
+    workflows: [watch-ofac]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: "37 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: sanctions-watch-commit
-  cancel-in-progress: false
-  queue: max
+  contents: read
 
 jobs:
+  check_due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.guard.outputs.due }}
+    steps:
+      - uses: actions/checkout@v6
+        if: github.event_name == 'workflow_run'
+        with:
+          ref: main
+          persist-credentials: false
+      - name: 財務省の実行要否を判定
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" != "workflow_run" ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 -m src.mof_schedule_guard --write-github-output
+
   watch:
+    needs: check_due
+    if: needs.check_due.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: sanctions-watch-commit
+      cancel-in-progress: false
+      queue: max
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
+      - name: キュー待ち後に財務省の補完実行要否を再確認
+        id: recheck
+        if: github.event_name == 'workflow_run'
+        run: python3 -m src.mof_schedule_guard --write-github-output
       - uses: ./.github/actions/run-watch
         id: monitor
+        if: github.event_name != 'workflow_run' || steps.recheck.outputs.due == 'true'
         with:
           sources: mof
           slack-webhook: ${{ secrets.SLACK_WEBHOOK_URL }}
