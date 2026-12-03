@@ -1,0 +1,2 @@
+list,snapshot_sha256,party_id,match_key,alias_name,decision,approved_by,approved_at,official_url,notes
+SDN,1a58dd210db4b67670a10ba1d5f84173fd9590ad96f32f8f6797b3bd4c24ccbf,10902,ndranghetaorganization,'NDRANGHETA ORGANIZATION,RETAIN,kenmizuno-cpu,2026-12-03T05:03:16Z,https://ofac.treasury.gov/recent-actions/20261119,User explicitly approved RETAIN in chat on 2026-12-03: OFAC 2026-11-19 notice renamed 'NDRANGHETA ORGANIZATION to 'NDRANGHETA (FixedRef 10902 remains actively sanctioned under SDNTK and ILLICIT-DRUGS-EO14059); keep historical name active for screening

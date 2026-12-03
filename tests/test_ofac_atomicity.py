@@ -60,6 +60,20 @@ def record(label: str, fmt: str) -> dict:
 
 class OfacAtomicityTest(unittest.TestCase):
 
+    def setUp(self):
+        td = tempfile.TemporaryDirectory()
+        self.addCleanup(td.cleanup)
+        review_dir = Path(td.name)
+        for attr, filename in (
+            ("OFAC_REMOVAL_QUEUE", "ofac_party_removal_queue.csv"),
+            ("OFAC_REMOVAL_APPROVALS", "ofac_party_removal_approvals.csv"),
+            ("OFAC_ALIAS_REMOVAL_QUEUE", "ofac_alias_removal_queue.csv"),
+            ("OFAC_ALIAS_REMOVAL_APPROVALS", "ofac_alias_removal_approvals.csv"),
+        ):
+            patcher = patch.object(watch, attr, review_dir / filename)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
     def test_unchanged_primary_still_checks_alias_and_advanced(self):
         def make_state(key):
             return {
