@@ -1,6 +1,6 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "1e11ec1747aad486662df5bf61e7150c077456c5414db84a1d2c4b1d1980ec1f",
+  "current_event_id": "60387b25644e152188ff3150185b0653e0429ef1d86e4b80fd68273015ad319a",
   "documents": {
     "press_rss": {
       "etag": "W/\"1796413738\"",
@@ -12,12 +12,12 @@
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5199E5A39FAC\"",
+      "etag": "\"0x8DF52630AD00450\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Fri, 04 Dec 2026 00:02:33 GMT",
-      "raw_path": "data/raw/un/fff246488943a1ea3649e5ba4a02ce08995d30d6df6b8674d5b97527026bd4d2.xml.gz",
-      "sha256": "fff246488943a1ea3649e5ba4a02ce08995d30d6df6b8674d5b97527026bd4d2",
+      "last_modified": "Sat, 05 Dec 2026 00:02:24 GMT",
+      "raw_path": "data/raw/un/9e63bc546e1e99c0eaf14119e12c1add543c18fcd035d19e5c8d44eca7474754.xml.gz",
+      "sha256": "9e63bc546e1e99c0eaf14119e12c1add543c18fcd035d19e5c8d44eca7474754",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96853,6 +96853,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-04T07:33:02Z",
+      "event_id": "1e11ec1747aad486662df5bf61e7150c077456c5414db84a1d2c4b1d1980ec1f",
+      "parent_event_id": "6149a66811db1f8848aa47f1e97be85c2a0e2cd6d595aaff12fd4d6c6b551f4f",
+      "removed": [],
+      "source_hash": "fff246488943a1ea3649e5ba4a02ce08995d30d6df6b8674d5b97527026bd4d2",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128635,11 +128647,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-04T07:33:02Z",
-      "event_id": "1e11ec1747aad486662df5bf61e7150c077456c5414db84a1d2c4b1d1980ec1f",
-      "parent_event_id": "6149a66811db1f8848aa47f1e97be85c2a0e2cd6d595aaff12fd4d6c6b551f4f",
+      "detected_at": "2026-12-05T04:51:12Z",
+      "event_id": "60387b25644e152188ff3150185b0653e0429ef1d86e4b80fd68273015ad319a",
+      "parent_event_id": "1e11ec1747aad486662df5bf61e7150c077456c5414db84a1d2c4b1d1980ec1f",
       "removed": [],
-      "source_hash": "fff246488943a1ea3649e5ba4a02ce08995d30d6df6b8674d5b97527026bd4d2",
+      "source_hash": "9e63bc546e1e99c0eaf14119e12c1add543c18fcd035d19e5c8d44eca7474754",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128735,7 +128747,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-04T23:35:54Z",
+  "last_checked_at": "2026-12-05T04:51:12Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128977,7 +128989,7 @@
         "url": "https://press.un.org/en/blog/sc16524"
       }
     ],
-    "last_success_at": "2026-12-04T23:35:54Z",
+    "last_success_at": "2026-12-05T04:51:12Z",
     "latest_publication_at": "2026-12-04T19:48:25Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -128989,9 +129001,9 @@
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "01d1ef011bd09f0954433f1f561d116d6fba41222291c7e83fff727877b49db0",
-  "snapshot_hash": "fff246488943a1ea3649e5ba4a02ce08995d30d6df6b8674d5b97527026bd4d2",
-  "source_updated": "2026-12-04T00:00:07.102Z",
+  "snapshot_digest": "f129e3571bbae52668786e62399485e9df4bd4bfb37153646357654d519b465b",
+  "snapshot_hash": "9e63bc546e1e99c0eaf14119e12c1add543c18fcd035d19e5c8d44eca7474754",
+  "source_updated": "2026-12-05T00:00:02.286Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129301,6 +129313,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-04T23:35:54Z",
+  "xml_last_success_at": "2026-12-05T04:51:12Z",
   "xml_status": "review_required"
 }
