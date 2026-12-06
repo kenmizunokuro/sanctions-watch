@@ -3,10 +3,10 @@
   "current_event_id": "d2f1a0f26c108b089dbd4e28ce17be6475abb2ca65692e09d0d77937bd9d266d",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796413738\"",
+      "etag": "W/\"1796578124\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 04 Dec 2026 19:48:58 GMT",
+      "last_modified": "Sun, 06 Dec 2026 17:28:44 GMT",
       "raw_path": "data/raw/un/4a2849e1295f6f3585ff929e1e79aaa79019b5b18042374576fb9fc601dfc948.xml.gz",
       "sha256": "4a2849e1295f6f3585ff929e1e79aaa79019b5b18042374576fb9fc601dfc948",
       "url": "https://press.un.org/en/rss.xml"
@@ -128759,7 +128759,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-06T11:32:14Z",
+  "last_checked_at": "2026-12-06T19:40:19Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129001,7 +129001,7 @@
         "url": "https://press.un.org/en/blog/sc16524"
       }
     ],
-    "last_success_at": "2026-12-06T11:32:14Z",
+    "last_success_at": "2026-12-06T19:40:19Z",
     "latest_publication_at": "2026-12-04T19:48:25Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -129325,6 +129325,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-06T11:32:14Z",
+  "xml_last_success_at": "2026-12-06T19:40:19Z",
   "xml_status": "review_required"
 }
