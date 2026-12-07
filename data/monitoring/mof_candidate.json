@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "run_id": "47700238126",
+  "run_id": "47736255314",
   "run_attempt": "1",
-  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/47700238126",
-  "checked_at": "2026-12-06T20:57:57Z",
+  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/47736255314",
+  "checked_at": "2026-12-07T02:42:23Z",
   "sha256": "01e6141505b7733ad2ff07a0acd312c11d7abb55bd57607db74390b195c2ce21",
   "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/shisantouketsu20261120.csv",
   "raw_path": "data/raw/mof/20261121T134227Z__shisantouketsu20261120.csv.gz",
