@@ -1,4 +1,76 @@
 検知日時,出所,種別,受取人名,変更前,変更後
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ZARIC Simo,制裁リスト（OFAC：SDN）; FixedRef=7814; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,VISCAYA LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7295; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,URANUS,制裁リスト（OFAC：SDN）; FixedRef=54799; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,UNIDAS S.A.,制裁リスト（OFAC：SDN）; FixedRef=7600; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,TORRES FELIX Manuel,制裁リスト（OFAC：SDN）; FixedRef=12751; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,TODOBOLSAS Y COLSOBRES,制裁リスト（OFAC：SDN）; FixedRef=7631; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,RUIZ CASTANO Maria Helena,制裁リスト（OFAC：SDN）; FixedRef=7316; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,RODRIGUEZ OLIVERA Miguel,制裁リスト（OFAC：SDN）; FixedRef=12487; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,REYES ENRIQUEZ Luis,制裁リスト（OFAC：SDN）; FixedRef=11948; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,PENA MENDOZA Sergio,制裁リスト（OFAC：SDN）; FixedRef=11920; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,PAVKOVIC Nebojsa,制裁リスト（OFAC：SDN）; FixedRef=7766; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,Oquist Kelley Paul Herbert,制裁リスト（OFAC：SDN）; FixedRef=29670; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S.,制裁リスト（OFAC：SDN）; FixedRef=7294; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,OCCIDENTAL DE PAPELES LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7595; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,NALETILIC Mladen,制裁リスト（OFAC：SDN）; FixedRef=7753; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MORINA Xhavit,制裁リスト（OFAC：SDN）; FixedRef=7745; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MONTOYA SANCHEZ Juan Carlos,制裁リスト（OFAC：SDN）; FixedRef=7314; relation=alias_removed; event_id=bf2805e5f549974b35d5f1b1edae4cd396951e557f95dfe584a2424f1780d3d1; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MONTOYA SANCHEZ Eugenio,制裁リスト（OFAC：SDN）; FixedRef=7313; relation=alias_removed; event_id=d0219c3f621a9ff460f0afbb58e1fcf54db2ad8f11fd3e24bab92b99b78c0a89; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MONTOYA LUNA E HIJOS Y CIA. S.C.S.,制裁リスト（OFAC：SDN）; FixedRef=7293; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MOLANO TORRES Deysi Yamile,制裁リスト（OFAC：SDN）; FixedRef=12416; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,MIRA E.U.,制裁リスト（OFAC：SDN）; FixedRef=7593; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,LADRILLERA LA CANDELARIA LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7292; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,Kurdos,制裁リスト（OFAC：SDN）; FixedRef=56549; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,KUJUNDZIC Predrag,制裁リスト（OFAC：SDN）; FixedRef=8118; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,KHURAN,制裁リスト（OFAC：SDN）; FixedRef=25355; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL,制裁リスト（OFAC：SDN）; FixedRef=12440; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INVERSIONES MACARNIC PATINO Y CIA S.C.S.,制裁リスト（OFAC：SDN）; FixedRef=10001; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INVERSIONES LA QUINTA Y CIA. LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7291; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INMOBILIARIA PASADENA LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7290; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INMOBILIARIA LINARES LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7289; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,INMOBILIARIA EL ESCORIAL LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7288; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,HURTADO ROMERO Jairo Jose,制裁リスト（OFAC：SDN）; FixedRef=7308; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,HADZIHASANOVIC Enver,制裁リスト（OFAC：SDN）; FixedRef=7688; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GUERRERO CASTILLO Pedro Oliveiro,制裁リスト（OFAC：SDN）; FixedRef=11833; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ MARIN LTDA.,制裁リスト（OFAC：SDN）; FixedRef=10003; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ JARAMILLO Olga Cecilia,制裁リスト（OFAC：SDN）; FixedRef=7304; relation=alias_removed; event_id=2c019448267893f37c3def5efd143b3424a546b23a69528eeadcceaeb1e8016d; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ GOMEZ Viviana,制裁リスト（OFAC：SDN）; FixedRef=7303; relation=alias_removed; event_id=b6b9a0818c7d027b4ed371eaff7bcd49a3f5010cb8294344482b5188226329a2; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ BUSTAMANTE Wilmer de Jesus,制裁リスト（OFAC：SDN）; FixedRef=9990; relation=alias_removed; event_id=2d6ee0aabaa80033246ee058b2a9bde89f9fe71b33c675df9d604ec5fbc114eb; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ BUSTAMANTE Luis Alfonso,制裁リスト（OFAC：SDN）; FixedRef=9996; relation=alias_removed; event_id=6c426d433726343e9a4a650794abbec7aa8b7cb57247faae17e0ea23e383ee06; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,別名削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GOMEZ APONTE Laura Victoria,制裁リスト（OFAC：SDN）; FixedRef=7302; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GLOBAL STAR,制裁リスト（OFAC：SDN）; FixedRef=53889; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GAVIOTAS LTDA.,制裁リスト（OFAC：SDN）; FixedRef=10004; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GANADERIAS BILBAO LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7287; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,GANADERIA EL VERGEL LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7286; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,FELICITA,制裁リスト（OFAC：SDN）; FixedRef=57016; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA,制裁リスト（OFAC：SDN）; FixedRef=11868; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,DRAGADOS Y MUELLES GAVIOTA LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7585; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,DORIA CASTILLO Danit Dario,制裁リスト（OFAC：SDN）; FixedRef=12423; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,DIVINE POWER,制裁リスト（OFAC：SDN）; FixedRef=50101; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,DIAS DE MENDONCA Leonardo,制裁リスト（OFAC：SDN）; FixedRef=7819; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,DIANA,制裁リスト（OFAC：SDN）; FixedRef=56644; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CRIADERO LA LUISA E.U.,制裁リスト（OFAC：SDN）; FixedRef=7584; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CREDISA S.A.,制裁リスト（OFAC：SDN）; FixedRef=7583; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CONTRERAS NOVOA Hector,制裁リスト（OFAC：SDN）; FixedRef=11700; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CONSTRUCCIONES PROGRESO DEL PUERTO S.A.,制裁リスト（OFAC：SDN）; FixedRef=7581; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,COMPANIA DE FOMENTO MERCANTIL S.A.,制裁リスト（OFAC：SDN）; FixedRef=7580; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CASTREJON PENA Victor Nazario,制裁リスト（OFAC：SDN）; FixedRef=11926; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CARDENAS GUILLEN Ezequiel,制裁リスト（OFAC：SDN）; FixedRef=11530; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,CANO ALZATE Yolanda Sofia,制裁リスト（OFAC：SDN）; FixedRef=9993; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,BRDJANIN Radoslav,制裁リスト（OFAC：SDN）; FixedRef=7665; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,BELTRAN LEYVA Marcos Arturo,制裁リスト（OFAC：SDN）; FixedRef=10899; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,BELTRAN LEYVA Hector,制裁リスト（OFAC：SDN）; FixedRef=11726; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,BANANERA AGRICOLA S.A.,制裁リスト（OFAC：SDN）; FixedRef=7576; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AZZA AIR TRANSPORT COMPANY LTD.,制裁リスト（OFAC：SDN）; FixedRef=10369; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ALVAREZ ZEPEDA Alfredo,制裁リスト（OFAC：SDN）; FixedRef=12309; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AL DIAB II,制裁リスト（OFAC：SDN）; FixedRef=56839; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGROPECUARIA MIRALINDO S.A.,制裁リスト（OFAC：SDN）; FixedRef=7284; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7283; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ABD EL-RAHMAN Suhayl Salim,制裁リスト（OFAC：SDN）; FixedRef=13367; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-08 00:18:44,OFAC,追加,Olga GOMEZ JARAMILLO Cecilia,,制裁リスト（OFAC：SDN）
+2026-12-08 00:18:44,OFAC,追加,Juan MONTOYA SANCHEZ Carlos,,制裁リスト（OFAC：SDN）
+2026-12-08 00:18:44,OFAC,追加,Luis GOMEZ BUSTAMANTE Alfonso,,制裁リスト（OFAC：SDN）
 2026-12-03 14:31:46,OFAC,掲載終了,ABBAS Abdul Hussein,制裁リスト（OFAC：SDN）,制裁リスト
 2026-12-03 14:31:46,OFAC,掲載終了,Abdel-Salam Abdel-Rahman ALAWI,制裁リスト（OFAC：SDN）,制裁リスト
 2026-12-03 14:31:46,OFAC,掲載終了,Abdul Hameed ABDULMALIK,制裁リスト（OFAC：SDN）,制裁リスト
@@ -5679,75 +5751,3 @@ OFAC船名履歴: NEDAS → ESPERANZA（2026-11-05公表時点）。旧名を保
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TORRES SOSA Benjamin,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MATEO LAUREANO Ignacio,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MEDINA RIOJAS Eleazar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GONZALEZ MARTINEZ Erick,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MEDINA ROJAS Eleazar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LOPEZ TREJO Fernando,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RUIZ TLAPANCO Sergio Enrique,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VALENZUELA ZUNIGA Ruben Alejandro,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MURO GONZALEZ Proceso Arturo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,REYES ENRIQUEZ Luis,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SOTO PARUA Miguel Angel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SOTO PARRA Miguel Angel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,PEREZ MANCILLA Alejandro,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GUERRA RAMIREZ Rogelio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MENDEZ SANTIAGO Flavio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GONZALEZ CASTRO Gustavo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VERA CALVA Carlos,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GERESANO ESCRIBANO Gonzalo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ESTRADA GONZALEZ Eduardo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ROMO LOPEZ Martin de Jesus,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ROMO LOPEZ Martin,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MONTES SERMENO Gabriel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MONTES Juan Gabriel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MONTES ZERMENO Gabriel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MONTES SERMENO Juan Gabriel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VAZQUEZ MIRELES Victor Manuel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VASQUEZ MIRELES Victor Manuel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,DIAZ LOPEZ Mateo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GONZALEZ DURAN Jaime,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SAUCEDA GAMBOA Gregorio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SELEK Atilla,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Mohammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AZHAR Mohammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAHAZAR Maulawi Mohammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Maulana Hakim Mohammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Molavi Muhammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZAR Maulana,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Molana,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Hakim,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Hakeem Mohammad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZAR Hakim Muhammed,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MAZHAR Mohammed,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RAHIM Mufti Abdur,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RAHEEM Mufti Abdul,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HALIM Mufti Muabdul,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RAHIM Mufti Abdul,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NA TCHUTE Jose Americo Bubo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NA TCHUTO Jose Americo Bubo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,CAMARA Ibrahima Papa,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,CAMARA Ibraima Papa,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TANGANDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NTANGANDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NTANGANA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NTAGENDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,BAGANDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TAGANDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NTAGANDA Jean Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NTAGANDA Bosco,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,DYILO Thomas Lubanga,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LUBANGA Thomas,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,KATANGA Germain,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NGUDJOLO CHUI Mathieu,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TCHUI Mathieu Ngudjolo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NGUDJOLO Mathieu,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NGUDJOLO Cui Cui,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NGUDJOLO Matthieu Cui,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUTEBUSI Jules,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUTEBUZI Jules,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUTEBUTSI Jules,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA CORDON Eliu Elixander,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA CORDON Haroldo Jeremias,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA CORDON Haroldo Geremias,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA CORDON Valdemar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA CORDON Waldemar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORENZANA LIMA Valdemar,,制裁リスト（OFAC：SDN）
