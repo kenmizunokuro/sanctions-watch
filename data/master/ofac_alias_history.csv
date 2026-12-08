@@ -62333,8 +62333,8 @@ SDN,49495,Швенк Инна Владимировна,швенкиннавла�
 SDN,49496,CNCFORM GRUP MAKINA METAL INSAAT HIRDAYAT GIDA NAKLIYE OTOMOTIV ITHALAT IHRACAT SANAYI VE TICARET LIMITED SIRKETI,cncformgrupmakinametalinsaathirdayatgidanakliyeotomotivithalatihracatsanayiveticaretlimitedsirketi,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,49497,"NAGORNY, Nikita Vladimirovich",nikitavladimirovichnagorny,1788483946814,1788483946814,1,1,classic_csv,0,0
 SDN,49497,Nagorny Nikita Vladimirovich,nagornynikitavladimirovich,1788483946814,1788483946814,1,1,advanced_xml_v3,1,0
-SDN,49498,3NOD DIGITAL HONG KONG LIMITED,3noddigitalhongkonglimited,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
-SDN,49498,三諾數字(香港)有限公司,三諾數字(香港)有限公司,1788483946814,1788483946814,1,1,advanced_xml_v3,1,0
+SDN,49498,3NOD DIGITAL HONG KONG LIMITED,3noddigitalhongkonglimited,1788483946814,1796743599387,0,0,advanced_xml_v3;classic_csv,1,0
+SDN,49498,三諾數字(香港)有限公司,三諾數字(香港)有限公司,1788483946814,1796743599387,0,0,advanced_xml_v3,1,0
 SDN,49499,BEIJING DEEPCOOL INDUSTRIES CO LTD,beijingdeepcoolindustriescoltd,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,49499,BEIJING XINQUANSHENG TECHNOLOGY CO LTD,beijingxinquanshengtechnologycoltd,1788483946814,1788483946814,1,1,classic_csv,0,0
 SDN,49499,Beijing Xinquansheng Technology Co Ltd,beijingxinquanshengtechnologycoltd,1788483946814,1788483946814,1,1,advanced_xml_v3,0,0
@@ -77645,8 +77645,8 @@ SDN,58735,Vora Nisarg Samir,voranisargsamir,1791481869597,1791481869597,1,1,adva
 SDN,58736,"EDIFIKA DESARROLLOS BAJA, S. DE R.L. DE C.V.","edifikadesarrollosbaja,s.der.l.dec.v.",1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,58737,"THE WOODS BAR, S. DE R.L. DE C.V.","thewoodsbar,s.der.l.dec.v.",1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,58738,RAES RESTAURANTE S. DE R.L. DE C.V.,raesrestaurantes.der.l.dec.v.,1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,1,0
-SDN,58739,DISTRIBUIDORA Y COMERCIALIZADORA ATAF,distribuidoraycomercializadoraataf,1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,1,0
-SDN,58739,DISTRIBUIDORA Y COMERCIALIZADORA ATAF S.A.S.,distribuidoraycomercializadoraatafs.a.s.,1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,0,0
+SDN,58739,DISTRIBUIDORA Y COMERCIALIZADORA ATAF,distribuidoraycomercializadoraataf,1790715150580,1796743599387,0,0,advanced_xml_v3;classic_csv,1,0
+SDN,58739,DISTRIBUIDORA Y COMERCIALIZADORA ATAF S.A.S.,distribuidoraycomercializadoraatafs.a.s.,1790715150580,1796743599387,0,0,advanced_xml_v3;classic_csv,0,0
 SDN,58740,"PUBLICIDAD E IMAGEN INTEGRAL ENLA-C, S. DE R.L. DE C.V.","publicidadeimagenintegralenla-c,s.der.l.dec.v.",1790715150580,1790715150580,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,58741,TUTER PLASTIC INDUSTRY AND TRADE LTD. CO,tuterplasticindustryandtradeltd.co,1791481869597,1791481869597,1,1,classic_csv,0,0
 SDN,58741,TUTER PLASTIK SANAYI VE TICARET LIMITED SIRKETI,tuterplastiksanayiveticaretlimitedsirketi,1791481869597,1791481869597,1,1,classic_csv,0,0
@@ -78317,6 +78317,107 @@ SDN,59253,"SERVATI, Mohammadhossein",mohammadhosseinservati,1795267463826,179526
 SDN,59253,Sarvati Mohammad Hosein,sarvatimohammadhosein,1795267463826,1795267463826,1,1,advanced_xml_v3,0,0
 SDN,59253,ثروتی محمدحسین,ثروتیمحمدحسین,1795267463826,1795267463826,1,1,advanced_xml_v3,1,0
 SDN,593,CUBAN CIGARS TRADE,cubancigarstrade,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59310,SAPPHIRE MARITIME LIMITED,sapphiremaritimelimited,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59310,SAPPHIRE MARITIME LTD,sapphiremaritimeltd,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59310,Sapphire Maritime LTD,sapphiremaritimeltd,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59310,Sapphire Maritime Limited,sapphiremaritimelimited,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59311,"IVANOV, Mykhailo",mykhailoivanov,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59311,"IVANOV, Mykhailo Igorevich",mykhailoigorevichivanov,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59311,Ivanov Mykhailo,ivanovmykhailo,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59311,Ivanov Mykhailo Igorevich,ivanovmykhailoigorevich,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59312,HAO FAN,haofan,1796743599387,1796743599387,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59314,POWERFUL SUPER LIMITED,powerfulsuperlimited,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59314,Powerful Super Limited,powerfulsuperlimited,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59315,ZINGER SHIPPING LLC FZ,zingershippingllcfz,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59315,Zinger Shipping LLC FZ,zingershippingllcfz,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59315,زنجر شيبينج ش ذ م م م ح,زنجرشيبينجشذمممح,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59316,SALUTE LEGEND,salutelegend,1796743599387,1796743599387,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59317,ALLIED CHARTERING S.A.,alliedcharterings.a.,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59317,Allied Chartering S.A.,alliedcharterings.a.,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59318,"KUZNETSOV, Oleksii",oleksiikuznetsov,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59318,Kuznetsov Oleksii,kuznetsovoleksii,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59322,"ROMANOVSCAIA, Ludmila",ludmilaromanovscaia,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59322,Romanovscaia Ludmila,romanovscaialudmila,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59325,MRK SHIPMANAGEMENT SRL,mrkshipmanagementsrl,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59325,MRK Shipmanagement SRL,mrkshipmanagementsrl,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59325,SOCIETATEA CU RĂSPUNDERE LIMITATĂ MRK SHIPMANAGEMENT,societateacurăspunderelimitatămrkshipmanagement,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59326,"BARANSKY, Victor Sergeevich",victorsergeevichbaransky,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59326,"BARANSKY, Viktor Sergeevich",viktorsergeevichbaransky,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59326,"BARANSKYI, Viktor",viktorbaranskyi,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59326,Baransky Victor Sergeevich,baranskyvictorsergeevich,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59326,Baransky Viktor Sergeevich,baranskyviktorsergeevich,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59326,Baranskyi Viktor,baranskyiviktor,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59326,Баранський Віктор,баранськийвіктор,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59328,EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.,equusmareshippingandtradingco.pte.ltd.,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59328,Equus Mare Shipping and Trading Co. PTE. LTD.,equusmareshippingandtradingco.pte.ltd.,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59329,"STERGIOPOULOS, Alexandros",alexandrosstergiopoulos,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59329,Stergiopoulos Alexandros,stergiopoulosalexandros,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59330,Societatea cu Răspundere Limitată ZOLOS SHIPPING,societateacurăspunderelimitatăzolosshipping,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59330,ZOLOS MARITIME,zolosmaritime,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59330,ZOLOS SHIPPING SRL,zolosshippingsrl,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59330,Zolos Maritime,zolosmaritime,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59330,Zolos Shipping SRL,zolosshippingsrl,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59332,"ROMANOVSCAIA, Alina",alinaromanovscaia,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59332,Romanovscaia Alina,romanovscaiaalina,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59332,"SAMSON, Alina",alinasamson,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59332,Samson Alina,samsonalina,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59334,OCEAN WIND SHIPPING LTD,oceanwindshippingltd,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59334,Ocean Wind Shipping LTD,oceanwindshippingltd,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59335,"FLOURIS, Ioannis",ioannisflouris,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59335,Flouris Ioannis,flourisioannis,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59335,Flouris John,flourisjohn,1796743599387,1796743599387,1,1,advanced_xml_v3,0,1
+SDN,59338,"HAMED, Karim Mohamed Osman",karimmohamedosmanhamed,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59338,"HAMID, Karim Muhammad Uthman",karimmuhammaduthmanhamid,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59338,Hamed Karim Mohamed Osman,hamedkarimmohamedosman,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59338,Hamid Karim Muhammad Uthman,hamidkarimmuhammaduthman,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59338,حامد كريم محمد عثمان,حامدكريممحمدعثمان,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59339,"CHRISTOFORIDI, Labrini",labrinichristoforidi,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59339,"CHRISTOFORIDI, Lamprini",lamprinichristoforidi,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59339,Christoforidi Labrini,christoforidilabrini,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59339,Christoforidi Lamprini,christoforidilamprini,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59340,ARADAS ENERGY DMCC,aradasenergydmcc,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59340,ARADAS ENERGY FZCO,aradasenergyfzco,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59340,Aradas Energy DMCC,aradasenergydmcc,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59340,Aradas Energy FZCO,aradasenergyfzco,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59340,أراداس إنرجي ش م ح,أراداسإنرجيشمح,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59341,AMSTRAD MARITIME LP,amstradmaritimelp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59341,Amstrad Maritime LP,amstradmaritimelp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59342,"IALAIA, Ariadne",ariadneialaia,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59342,"IALAIA, Arina",arinaialaia,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59342,Ialaia Ariadne,ialaiaariadne,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59342,Ialaia Arina,ialaiaarina,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59343,DOMINION SHIP SERVICES LP,dominionshipserviceslp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59343,Dominion Ship Services LP,dominionshipserviceslp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59344,EVERLOADING LP,everloadinglp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59344,Everloading LP,everloadinglp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59345,OLIMA SHIP SERVICES LP,olimashipserviceslp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59345,Olima Ship Services LP,olimashipserviceslp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59346,"AVERIN, Kirill Vladimirovich",kirillvladimirovichaverin,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59346,Averin Kirill Vladimirovich,averinkirillvladimirovich,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59347,PORTO SHIPPING LP,portoshippinglp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59347,Porto Shipping LP,portoshippinglp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59348,PROGRESSIVE TANKERS LP,progressivetankerslp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59348,Progressive Tankers LP,progressivetankerslp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59350,SELMA SHIPPING LP,selmashippinglp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59350,Selma Shipping LP,selmashippinglp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59351,NAEMA TRADING LP,naematradinglp,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59351,Naema Trading LP,naematradinglp,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59354,VICTORIA SHIPPING VENTURES LLC FZ,victoriashippingventuresllcfz,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59354,Victoria Shipping Ventures LLC FZ,victoriashippingventuresllcfz,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59354,فيكتوريا شيبنغ فينتشرز ش ذ م م منطقة حرة,فيكتورياشيبنغفينتشرزشذمممنطقةحرة,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59355,"AMSTRAD MARITIME CO., LIMITED",limitedamstradmaritimeco.,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59355,"Amstrad Maritime Co., Limited",limitedamstradmaritimeco.,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59356,SOCIETATEA CU RĂSPUNDERE LIMITATĂ SYNC SOLUTION,societateacurăspunderelimitatăsyncsolution,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59356,"SYNC SOLUTION, SRL",srlsyncsolution,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59356,"Sync Solution, SRL",srlsyncsolution,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59357,BUREVESTMARIN LLC,burevestmarinllc,1796743599387,1796743599387,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59357,"БУРЕВЕСТМАРИН, ООО",оообуревестмарин,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59359,LAKAN PRISON,lakanprison,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59359,LAKAN RASHT PRISON,lakanrashtprison,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59359,Lakan Prison,lakanprison,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59359,Lakan Rasht Prison,lakanrashtprison,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59359,RASHT CENTRAL PRISON,rashtcentralprison,1796743599387,1796743599387,1,1,classic_csv,0,0
+SDN,59359,Rasht Central Prison,rashtcentralprison,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
 SDN,621,CUBANATUR,cubanatur,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,622,CUBATABACO,cubatabaco,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,636,"CUMEXINT, S.A.","cumexint,s.a.",1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0

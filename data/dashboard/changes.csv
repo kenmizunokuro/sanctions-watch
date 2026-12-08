@@ -1,4 +1,6 @@
 検知日時,出所,種別,受取人名,変更前,変更後
+2026-12-09 00:26:39,OFAC,掲載終了候補（要確認）,DISTRIBUIDORA Y COMERCIALIZADORA ATAF,制裁リスト（OFAC：SDN）; FixedRef=58739; event_id=9255d92019807a32f94d1ba1049fb303a8eef153f6148905daa32027bfd3cc6d; SHA256=dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-09 00:26:39,OFAC,掲載終了候補（要確認）,3NOD DIGITAL HONG KONG LIMITED,制裁リスト（OFAC：SDN）; FixedRef=49498; event_id=9255d92019807a32f94d1ba1049fb303a8eef153f6148905daa32027bfd3cc6d; SHA256=dcf6574bd0fd8e922df1e5ad7710a4effb085048aff8c6fd71539d8e63b45321,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ZARIC Simo,制裁リスト（OFAC：SDN）; FixedRef=7814; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,VISCAYA LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7295; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,URANUS,制裁リスト（OFAC：SDN）; FixedRef=54799; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
@@ -68,6 +70,80 @@
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGROPECUARIA MIRALINDO S.A.,制裁リスト（OFAC：SDN）; FixedRef=7284; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7283; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ABD EL-RAHMAN Suhayl Salim,制裁リスト（OFAC：SDN）; FixedRef=13367; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-09 00:27:00,OFAC,追加,Sapphire Maritime LTD,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Sapphire Maritime Limited,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Ivanov Mykhailo,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Ivanov Mykhailo Igorevich,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,HAO FAN,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Powerful Super Limited,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Zinger Shipping LLC FZ,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,زنجر شيبينج ش ذ م م م ح,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,SALUTE LEGEND,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Allied Chartering S.A.,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Kuznetsov Oleksii,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Romanovscaia Ludmila,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,MRK Shipmanagement SRL,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,SOCIETATEA CU RĂSPUNDERE LIMITATĂ MRK SHIPMANAGEMENT,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Baranskyi Viktor,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Баранський Віктор,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Baransky Viktor Sergeevich,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Baransky Victor Sergeevich,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Equus Mare Shipping and Trading Co. PTE. LTD.,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Stergiopoulos Alexandros,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Zolos Shipping SRL,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Societatea cu Răspundere Limitată ZOLOS SHIPPING,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Zolos Maritime,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Samson Alina,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Romanovscaia Alina,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Ocean Wind Shipping LTD,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Flouris Ioannis,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Hamed Karim Mohamed Osman,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,حامد كريم محمد عثمان,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Hamid Karim Muhammad Uthman,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Christoforidi Labrini,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Christoforidi Lamprini,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Aradas Energy FZCO,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,أراداس إنرجي ش م ح,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Aradas Energy DMCC,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Amstrad Maritime LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Ialaia Ariadne,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Ialaia Arina,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Dominion Ship Services LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Everloading LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Olima Ship Services LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Averin Kirill Vladimirovich,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Porto Shipping LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Progressive Tankers LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Selma Shipping LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Naema Trading LP,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Victoria Shipping Ventures LLC FZ,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,فيكتوريا شيبنغ فينتشرز ش ذ م م منطقة حرة,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"Amstrad Maritime Co., Limited",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"Sync Solution, SRL",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,SOCIETATEA CU RĂSPUNDERE LIMITATĂ SYNC SOLUTION,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,BUREVESTMARIN LLC,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"БУРЕВЕСТМАРИН, ООО",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Lakan Prison,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Rasht Central Prison,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,Lakan Rasht Prison,,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"IVANOV, Mykhailo",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"KUZNETSOV, Oleksii",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"ROMANOVSCAIA, Ludmila",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"BARANSKYI, Viktor",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"STERGIOPOULOS, Alexandros",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"SAMSON, Alina",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"FLOURIS, Ioannis",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"HAMED, Karim Mohamed Osman",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"CHRISTOFORIDI, Labrini",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"IALAIA, Ariadne",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"AVERIN, Kirill Vladimirovich",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"IVANOV, Mykhailo Igorevich",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"BARANSKY, Viktor Sergeevich",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"BARANSKY, Victor Sergeevich",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"ROMANOVSCAIA, Alina",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"HAMID, Karim Muhammad Uthman",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"CHRISTOFORIDI, Lamprini",,制裁リスト（OFAC：SDN）
+2026-12-09 00:27:00,OFAC,追加,"IALAIA, Arina",,制裁リスト（OFAC：SDN）
 2026-12-08 00:18:44,OFAC,追加,Olga GOMEZ JARAMILLO Cecilia,,制裁リスト（OFAC：SDN）
 2026-12-08 00:18:44,OFAC,追加,Juan MONTOYA SANCHEZ Carlos,,制裁リスト（OFAC：SDN）
 2026-12-08 00:18:44,OFAC,追加,Luis GOMEZ BUSTAMANTE Alfonso,,制裁リスト（OFAC：SDN）
@@ -5675,79 +5751,3 @@ OFAC船名履歴: NEDAS → ESPERANZA（2026-11-05公表時点）。旧名を保
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GUTIERREZ HERNANDEZ Javier Mauricio,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MOLINA CUBILLOS Alba Judith,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LONDONO ZAPATA Jesus Antonio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,JEREZ GALEANO Jaime,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GUTIERREZ Dolis,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,OSPINA MURILLO Wilmer,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GUERRERO CASTILLO Pedro Oliveiro,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GUTIERREZ GARAVITO Armando,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,BUSTOS SUAREZ Danilo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,BARRERA BARRERA Daniel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-DULAYMI Ahmad Khalaf Shabib al'Issawi,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ALDOLEMY Ahmad Khalaf Shebab,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHABIB Ahmad Khalaf,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-DULAYMI Ahmad Shabib,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-ISAWI Ahmad Khalaf Abd Shabib,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-ISSAWI Ahmad Khalaf Shabib,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHADID Ahkmad Kalaf,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHABIB Ahmad Khalaf Abd,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-DULAYMI Ahmad Khalaf Shabib al-Asafi,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-DULAYMI Ahmad Khalaf Shabib,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SANCHEZ GONZALEZ Arnulfo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MEJIA VALENCIA Gonzalo Alberto,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,NEGRETE LUNA Jose Maria,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MANCO TORRES Jhon Freddy,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,OCAMPO MORALES Jorge Eliecer,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,Dairo USUGA DAVID Antonio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RENDON HERRERA Freddy Enrique,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELASQUEZ CABALLERO Daniel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELAZQUEZ CABALLERO Juan Daniel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELASQUEZ CABALLERO Juan Daniel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SANCHEZ CASTILLO Efrain,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,CANO FLORES Aurelio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,BARRAGAN BALDERAS Gilberto,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MEJIA GONZALEZ Juan Reyes,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,PENA MENDOZA Sergio Arturo Sanchez,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,PENA SOLIS Sergio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MENDOZA PENA Sergio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SOLIS Rene Carlos,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LOPEZ Antonio Santiago,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,PENA MENDOZA Sergio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RAMIREZ TREVINO Mario Armando,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RAMIREZ TREVINO Mario,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELAZQUEZ CABALLERO Ivan,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELAZQUES CABALLERO Ivan,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VELASQUEZ CABALLERO Ivan,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,Omar TREVINO MORALES Alejandro,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,Oscar TREVINO MORALES Omar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GONZALEZ RODRIGUEZ Dimas,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,CASTREJON PENA Victor Nazario,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SANCHEZ ESTEBAN Alvaro,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ACOSTA IBARRA Ruben,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,FLORES SOTO Mario Alberto,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,FLORES SOTO Mario,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,VARGAS GARCIA Nabor,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LECHUGA LICONA Alfonso,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LARMENDEZ PITALUA Omar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORMENDEZ PATALUA Omar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORMENDES PITALUA Omar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,LORMENDEZ PITALUA Omar,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,IBARRA YEPIZ Prisciliano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,IBARRA YEPIS Priciliano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,YBARRA YEPIS Priciliano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,IBARRA YEPIS Prisciliano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TORRES HERNANDEZ Antonio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RUBIO CONDE David,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,DAVILA LOPEZ Jose Ramon,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HERNANDEZ LECHUGA Raul Lucio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HERNANDEZ LECHUGA Luciano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HERNANDEZ LECHUGA Lucio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RANGEL BUENDIA Alfredo,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GALARZA CORONADO Antonio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GALARZA CORONADO Jose Antonio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,RIVERA TORRES Javier,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MENDOZA CONTRERAS Cipriano,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,GONZALEZ DIAZ Juan,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,PEREZ ROJAS Daniel,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,TORRES SOSA Benjamin,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MATEO LAUREANO Ignacio,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MEDINA RIOJAS Eleazar,,制裁リスト（OFAC：SDN）

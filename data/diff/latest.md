@@ -1,9 +1,80 @@
 # 制裁リスト差分レポート
 
-## OFAC　追加 3 / 削除 0 / 変更 0
+## OFAC　追加 74 / 削除 0 / 変更 0
 
 ### 追加
-- `Olga GOMEZ JARAMILLO Cecilia` — 制裁リスト（OFAC：SDN）
-- `Juan MONTOYA SANCHEZ Carlos` — 制裁リスト（OFAC：SDN）
-- `Luis GOMEZ BUSTAMANTE Alfonso` — 制裁リスト（OFAC：SDN）
+- `Sapphire Maritime LTD` — 制裁リスト（OFAC：SDN）
+- `Sapphire Maritime Limited` — 制裁リスト（OFAC：SDN）
+- `Ivanov Mykhailo` — 制裁リスト（OFAC：SDN）
+- `Ivanov Mykhailo Igorevich` — 制裁リスト（OFAC：SDN）
+- `HAO FAN` — 制裁リスト（OFAC：SDN）
+- `Powerful Super Limited` — 制裁リスト（OFAC：SDN）
+- `Zinger Shipping LLC FZ` — 制裁リスト（OFAC：SDN）
+- `زنجر شيبينج ش ذ م م م ح` — 制裁リスト（OFAC：SDN）
+- `SALUTE LEGEND` — 制裁リスト（OFAC：SDN）
+- `Allied Chartering S.A.` — 制裁リスト（OFAC：SDN）
+- `Kuznetsov Oleksii` — 制裁リスト（OFAC：SDN）
+- `Romanovscaia Ludmila` — 制裁リスト（OFAC：SDN）
+- `MRK Shipmanagement SRL` — 制裁リスト（OFAC：SDN）
+- `SOCIETATEA CU RĂSPUNDERE LIMITATĂ MRK SHIPMANAGEMENT` — 制裁リスト（OFAC：SDN）
+- `Baranskyi Viktor` — 制裁リスト（OFAC：SDN）
+- `Баранський Віктор` — 制裁リスト（OFAC：SDN）
+- `Baransky Viktor Sergeevich` — 制裁リスト（OFAC：SDN）
+- `Baransky Victor Sergeevich` — 制裁リスト（OFAC：SDN）
+- `Equus Mare Shipping and Trading Co. PTE. LTD.` — 制裁リスト（OFAC：SDN）
+- `Stergiopoulos Alexandros` — 制裁リスト（OFAC：SDN）
+- `Zolos Shipping SRL` — 制裁リスト（OFAC：SDN）
+- `Societatea cu Răspundere Limitată ZOLOS SHIPPING` — 制裁リスト（OFAC：SDN）
+- `Zolos Maritime` — 制裁リスト（OFAC：SDN）
+- `Samson Alina` — 制裁リスト（OFAC：SDN）
+- `Romanovscaia Alina` — 制裁リスト（OFAC：SDN）
+- `Ocean Wind Shipping LTD` — 制裁リスト（OFAC：SDN）
+- `Flouris Ioannis` — 制裁リスト（OFAC：SDN）
+- `Hamed Karim Mohamed Osman` — 制裁リスト（OFAC：SDN）
+- `حامد كريم محمد عثمان` — 制裁リスト（OFAC：SDN）
+- `Hamid Karim Muhammad Uthman` — 制裁リスト（OFAC：SDN）
+- `Christoforidi Labrini` — 制裁リスト（OFAC：SDN）
+- `Christoforidi Lamprini` — 制裁リスト（OFAC：SDN）
+- `Aradas Energy FZCO` — 制裁リスト（OFAC：SDN）
+- `أراداس إنرجي ش م ح` — 制裁リスト（OFAC：SDN）
+- `Aradas Energy DMCC` — 制裁リスト（OFAC：SDN）
+- `Amstrad Maritime LP` — 制裁リスト（OFAC：SDN）
+- `Ialaia Ariadne` — 制裁リスト（OFAC：SDN）
+- `Ialaia Arina` — 制裁リスト（OFAC：SDN）
+- `Dominion Ship Services LP` — 制裁リスト（OFAC：SDN）
+- `Everloading LP` — 制裁リスト（OFAC：SDN）
+- `Olima Ship Services LP` — 制裁リスト（OFAC：SDN）
+- `Averin Kirill Vladimirovich` — 制裁リスト（OFAC：SDN）
+- `Porto Shipping LP` — 制裁リスト（OFAC：SDN）
+- `Progressive Tankers LP` — 制裁リスト（OFAC：SDN）
+- `Selma Shipping LP` — 制裁リスト（OFAC：SDN）
+- `Naema Trading LP` — 制裁リスト（OFAC：SDN）
+- `Victoria Shipping Ventures LLC FZ` — 制裁リスト（OFAC：SDN）
+- `فيكتوريا شيبنغ فينتشرز ش ذ م م منطقة حرة` — 制裁リスト（OFAC：SDN）
+- `Amstrad Maritime Co., Limited` — 制裁リスト（OFAC：SDN）
+- `Sync Solution, SRL` — 制裁リスト（OFAC：SDN）
+- `SOCIETATEA CU RĂSPUNDERE LIMITATĂ SYNC SOLUTION` — 制裁リスト（OFAC：SDN）
+- `BUREVESTMARIN LLC` — 制裁リスト（OFAC：SDN）
+- `БУРЕВЕСТМАРИН, ООО` — 制裁リスト（OFAC：SDN）
+- `Lakan Prison` — 制裁リスト（OFAC：SDN）
+- `Rasht Central Prison` — 制裁リスト（OFAC：SDN）
+- `Lakan Rasht Prison` — 制裁リスト（OFAC：SDN）
+- `IVANOV, Mykhailo` — 制裁リスト（OFAC：SDN）
+- `KUZNETSOV, Oleksii` — 制裁リスト（OFAC：SDN）
+- `ROMANOVSCAIA, Ludmila` — 制裁リスト（OFAC：SDN）
+- `BARANSKYI, Viktor` — 制裁リスト（OFAC：SDN）
+- `STERGIOPOULOS, Alexandros` — 制裁リスト（OFAC：SDN）
+- `SAMSON, Alina` — 制裁リスト（OFAC：SDN）
+- `FLOURIS, Ioannis` — 制裁リスト（OFAC：SDN）
+- `HAMED, Karim Mohamed Osman` — 制裁リスト（OFAC：SDN）
+- `CHRISTOFORIDI, Labrini` — 制裁リスト（OFAC：SDN）
+- `IALAIA, Ariadne` — 制裁リスト（OFAC：SDN）
+- `AVERIN, Kirill Vladimirovich` — 制裁リスト（OFAC：SDN）
+- `IVANOV, Mykhailo Igorevich` — 制裁リスト（OFAC：SDN）
+- `BARANSKY, Viktor Sergeevich` — 制裁リスト（OFAC：SDN）
+- `BARANSKY, Victor Sergeevich` — 制裁リスト（OFAC：SDN）
+- `ROMANOVSCAIA, Alina` — 制裁リスト（OFAC：SDN）
+- `HAMID, Karim Muhammad Uthman` — 制裁リスト（OFAC：SDN）
+- `CHRISTOFORIDI, Lamprini` — 制裁リスト（OFAC：SDN）
+- `IALAIA, Arina` — 制裁リスト（OFAC：SDN）
 
