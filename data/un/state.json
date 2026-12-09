@@ -3,12 +3,12 @@
   "current_event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796758319\"",
+      "etag": "W/\"1796854197\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Tue, 08 Dec 2026 19:31:59 GMT",
-      "raw_path": "data/raw/un/15d90b064f01e619c2a0d514ede113b9403ac91fe58ade3c1a25a8a86f359c96.xml.gz",
-      "sha256": "15d90b064f01e619c2a0d514ede113b9403ac91fe58ade3c1a25a8a86f359c96",
+      "last_modified": "Wed, 09 Dec 2026 22:09:57 GMT",
+      "raw_path": "data/raw/un/5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3.xml.gz",
+      "sha256": "5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128781,15 +128781,9 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
-    },
-    {
-      "error_type": "UNSchemaError",
-      "http_status": 200,
-      "message": "Invalid official press RSS: RSS article URL changed or not official",
-      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-09T06:59:46Z",
+  "last_checked_at": "2026-12-09T22:13:43Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128826,7 +128820,6 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
-    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -128963,83 +128956,83 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261208.doc.htm",
-        "publication_at": "2026-12-08T19:31:57Z",
+        "guid": "https://press.un.org/en/2026/db261209.doc.htm",
+        "publication_at": "2026-12-09T20:24:04Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261208.doc.htm"
+        "url": "https://press.un.org/en/2026/db261209.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2072.doc.htm",
-        "publication_at": "2026-12-08T07:51:50Z",
-        "title": "Underscoring Water Is Central to All Life, World Leaders Urge Action to Secure Safe Access for Everyone, as 2026 Water Conference Opens in Abu Dhabi",
-        "url": "https://press.un.org/en/2026/envdev2072.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2075.doc.htm",
+        "publication_at": "2026-12-09T08:46:43Z",
+        "title": "As Severe Droughts, Floods Wreak Havoc Worldwide, Speakers at Water Conference Urge Greater Investment in Climate-Resilient Infrastructure",
+        "url": "https://press.un.org/en/2026/envdev2075.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2073.doc.htm",
-        "publication_at": "2026-12-08T07:51:53Z",
-        "title": "Bolstering Shared Water Governance Is Investment in Development, Peace, Resilience, Speakers Say at Conference’s First Interactive Dialogue",
-        "url": "https://press.un.org/en/2026/envdev2073.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2076.doc.htm",
+        "publication_at": "2026-12-09T08:46:46Z",
+        "title": "South Africa’s Water Minister Recalls Life without Water in Her Village, as Interactive Dialogue Explores Greater Investment",
+        "url": "https://press.un.org/en/2026/envdev2076.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2074.doc.htm",
-        "publication_at": "2026-12-08T07:51:55Z",
-        "title": "Participants At Abu Dhabi Conference’s Second Interactive Dialogue Urge Foundational Shift in Financing, Management of World’s Water Resources",
-        "url": "https://press.un.org/en/2026/envdev2074.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2077.doc.htm",
+        "publication_at": "2026-12-09T08:46:48Z",
+        "title": "Put Equity at Centre of Decision-Making on Water, Speakers Stress at Fourth Dialogue, Urging Greater Access, Support for Vulnerable Communities",
+        "url": "https://press.un.org/en/2026/envdev2077.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/ga12814.doc.htm",
-        "publication_at": "2026-12-07T23:57:33Z",
-        "title": "General Assembly Adopts Over 30 Fourth Committee Drafts, 2 Decisions, Including Texts on UNWRA Immunities, Western Sahara, UN Global Communications",
-        "url": "https://press.un.org/en/2026/ga12814.doc.htm"
+        "guid": "https://press.un.org/en/2026/ga12815.doc.htm",
+        "publication_at": "2026-12-09T00:04:36Z",
+        "title": "General Assembly Adopts Three Texts Concerning Global Ocean Governance",
+        "url": "https://press.un.org/en/2026/ga12815.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/org1759.doc.htm",
-        "publication_at": "2026-12-08T16:51:30Z",
-        "title": "Meeting of Panel of External Auditors, 7-8 December",
-        "url": "https://press.un.org/en/2026/org1759.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16530.doc.htm",
+        "publication_at": "2026-12-08T21:40:33Z",
+        "title": "As Cocaine Seizures in Africa Rise Twentyfold in a Decade, Senior UN Official Warns Security Council That Drug Trade Fuels Conflict, Threatens Peace",
+        "url": "https://press.un.org/en/2026/sc16530.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16527.doc.htm",
-        "publication_at": "2026-12-08T16:23:56Z",
-        "title": "Security Council Remains Divided on Iranian Nuclear Issue",
-        "url": "https://press.un.org/en/2026/sc16527.doc.htm"
+        "guid": "https://press.un.org/en/2026/sga2456.doc.htm",
+        "publication_at": "2026-12-08T23:44:12Z",
+        "title": "Secretary-General Appoints Adam Abdelmoula of Sudan Acting Executive Director of UNAIDS",
+        "url": "https://press.un.org/en/2026/sga2456.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16529.doc.htm",
-        "publication_at": "2026-12-08T16:06:06Z",
-        "title": "Security Council 2653 Committee Concerning Haiti Receives Briefing from OCHA on Behalf of Emergency Relief Coordinator in Pursuance of Resolution 2664 (2022)",
-        "url": "https://press.un.org/en/2026/sc16529.doc.htm"
+        "guid": "https://press.un.org/en/2026/sgsm23407.doc.htm",
+        "publication_at": "2026-12-08T22:29:19Z",
+        "title": "Human Rights Are Our ‘Moral Compass’ for Securing Justice, Peace, Secretary-General Stresses in Message for International Day",
+        "url": "https://press.un.org/en/2026/sgsm23407.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23406.doc.htm",
-        "publication_at": "2026-12-08T16:31:31Z",
-        "title": "Secretary-General Urges Accelerated Action to Protect ‘Humanity’s Common Denominator’ in Remarks to Water Conference",
-        "url": "https://press.un.org/en/2026/sgsm23406.doc.htm"
+        "guid": "https://press.un.org/en/blog/sc16531",
+        "publication_at": "2026-12-08T22:38:47Z",
+        "title": "Security Council, 10288th Meeting (AM) MONUSCO",
+        "url": "https://press.un.org/en/blog/sc16531"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16530",
-        "publication_at": "2026-12-08T08:55:43Z",
-        "title": "Security Council, 10286th Meeting (AM) Drug Trafficking in Africa",
-        "url": "https://press.un.org/en/blog/sc16530"
+        "guid": "https://press.un.org/en/blog/sc16532",
+        "publication_at": "2026-12-08T22:43:59Z",
+        "title": "Security Council, 10289th Meeting (PM) IRMCT",
+        "url": "https://press.un.org/en/blog/sc16532"
       }
     ],
-    "last_success_at": "2026-12-08T22:17:06Z",
-    "latest_publication_at": "2026-12-08T19:31:57Z",
+    "last_success_at": "2026-12-09T22:13:43Z",
+    "latest_publication_at": "2026-12-09T20:24:04Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "15d90b064f01e619c2a0d514ede113b9403ac91fe58ade3c1a25a8a86f359c96",
+    "source_hash": "5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3",
     "stale": false,
-    "status": "error"
+    "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
@@ -129356,6 +129349,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-09T06:59:46Z",
+  "xml_last_success_at": "2026-12-09T22:13:43Z",
   "xml_status": "review_required"
 }
