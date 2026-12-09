@@ -38736,7 +38736,8 @@ SDN,35937,"NIIME, AO",aoniime,1788483946814,1788483946814,1,1,advanced_xml_v3;cl
 SDN,35937,Nauchno Issledovatelski Institut Molekulyarnoi Elektroniki AO,nauchnoissledovatelskiinstitutmolekulyarnoielektronikiao,1788483946814,1788483946814,1,1,advanced_xml_v3,0,0
 SDN,35939,FLORES MENDOZA Severo,floresmendozasevero,1788483946814,1788483946814,1,1,advanced_xml_v3,1,0
 SDN,35939,"FLORES MENDOZA, Severo",severofloresmendoza,1788483946814,1788483946814,1,1,classic_csv,0,0
-SDN,35939,REY MAGO,reymago,1788483946814,1788483946814,1,1,advanced_xml_v3,0,1
+SDN,35939,REY MAGO,reymago,1788483946814,1796828837444,0,1,advanced_xml_v3,0,1
+SDN,35939,Rey Mago,reymago,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
 SDN,35956,"SARAJLIC, Asim",asimsarajlic,1788483946814,1788483946814,1,1,classic_csv,0,0
 SDN,35956,Sarajlic Asim,sarajlicasim,1788483946814,1788483946814,1,1,advanced_xml_v3,1,0
 SDN,35957,"FRANK, Ksenia Gennadevna",kseniagennadevnafrank,1788483946814,1788483946814,1,1,classic_csv,0,0
@@ -77890,6 +77891,11 @@ SDN,58873,WHALES DIAMOND,whalesdiamond,1792605067335,1792605067335,1,1,classic_c
 SDN,58873,Whales Diamond,whalesdiamond,1792605067335,1792605067335,1,1,advanced_xml_v3,1,0
 SDN,58874,WHALES PEARL,whalespearl,1792605067335,1792605067335,1,1,classic_csv,0,0
 SDN,58874,Whales Pearl,whalespearl,1792605067335,1792605067335,1,1,advanced_xml_v3,1,0
+SDN,58877,"GUTIERREZ AGUIRRE, Susana",susanagutierrezaguirre,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,58877,Susana GUTIERREZ AGUIRRE,susanagutierrezaguirre,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,58878,ASADERO RANCHO ELIZABETH,asaderoranchoelizabeth,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,0,0
+SDN,58878,RANCHO ELIZABETH,ranchoelizabeth,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,58878,RANCHO ELIZABETH ASADERO CAMPESTRE Y MARISCOS,ranchoelizabethasaderocampestreymariscos,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,0,0
 SDN,58879,FIRST FINANCIAL AND TECHNICAL DEVELOPMENT CENTER,firstfinancialandtechnicaldevelopmentcenter,1793197883257,1793197883257,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,58880,"KIM, Kyo'ng-chu",kyo'ng-chukim,1793197883257,1793197883257,1,1,classic_csv,0,0
 SDN,58880,"KIM, Kyong Ju",kyongjukim,1793197883257,1793197883257,1,1,classic_csv,0,0
@@ -78064,9 +78070,20 @@ SDN,58991,شرکت تجارت گستراطلس پارسیان کیش,شرکتت�
 SDN,58992,FARZANEGAN ENERGY PARS COMPANY,farzaneganenergyparscompany,1792085450706,1792085450706,1,1,classic_csv,0,0
 SDN,58992,Farzanegan Energy Pars Company,farzaneganenergyparscompany,1792085450706,1792085450706,1,1,advanced_xml_v3,1,0
 SDN,58992,شرکت فرزانگان انرژی پارس,شرکتفرزانگانانرژیپارس,1792085450706,1792085450706,1,1,advanced_xml_v3,1,0
+SDN,58994,"BERRELLEZ PELAYO, Edgar Ruben",edgarrubenberrellezpelayo,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,58994,Edgar Ruben Berrellez Pelayo,edgarrubenberrellezpelayo,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,58995,Alberto Caballero Brousset,albertocaballerobrousset,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,58995,"CABALLERO BROUSSET, Alberto",albertocaballerobrousset,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,58996,Daniel Esperon Otero,danielesperonotero,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,58996,"ESPERON OTERO, Daniel",danielesperonotero,1796828837444,1796828837444,1,1,classic_csv,0,0
 SDN,58997,BANCO INTERNACIONAL DE COMERCIO S.A.,bancointernacionaldecomercios.a.,1792085450706,1792085450706,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,58997,BICSA,bicsa,1792085450706,1792085450706,1,1,advanced_xml_v3,0,1
+SDN,58998,CUSTODIA REVENUE,custodiarevenue,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,590,CUBACANCUN CIGARS AND GIFT SHOPS,cubacancuncigarsandgiftshops,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59000,"HOSPEDAJE MXMAR, S.A. DE C.V.","hospedajemxmar,s.a.dec.v.",1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59001,"KVY LA CRUZ, S.A. DE C.V.","kvylacruz,s.a.dec.v.",1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59002,"SERVICIOS DLMAR, S.A. DE C.V.","serviciosdlmar,s.a.dec.v.",1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59003,"VACACIONES VG, S.A. DE C.V.","vacacionesvg,s.a.dec.v.",1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,59031,LOS MENDOZA DRUG TRAFFICKING ORGANIZATION,losmendozadrugtraffickingorganization,1794806857331,1794806857331,1,1,classic_csv,0,0
 SDN,59031,Los Mendoza Drug Trafficking Organization,losmendozadrugtraffickingorganization,1794806857331,1794806857331,1,1,advanced_xml_v3,1,0
 SDN,59050,FUGO AVIATION,fugoaviation,1793815886530,1793815886530,1,1,classic_csv,0,0
@@ -78289,7 +78306,63 @@ SDN,59189,"SHUMAN, Afif Abd-Al-Rida",afifabd-al-ridashuman,1795267463826,1795267
 SDN,59189,Shuman Afif Abd-Al-Rida,shumanafifabd-al-rida,1795267463826,1795267463826,1,1,advanced_xml_v3,0,0
 SDN,59189,al-Fadl Abu,al-fadlabu,1795267463826,1795267463826,1,1,advanced_xml_v3,0,0
 SDN,59189,شومان عفيف عبد الرضا,شومانعفيفعبدالرضا,1795267463826,1795267463826,1,1,advanced_xml_v3,1,0
+SDN,59190,MEDRANO PALOMERA Roberto,medranopalomeraroberto,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59190,"MEDRANO PALOMERA, Roberto",robertomedranopalomera,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59191,CUEVA COVARRUBIAS Gabriel,cuevacovarrubiasgabriel,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59191,"CUEVA COVARRUBIAS, Gabriel",gabrielcuevacovarrubias,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59191,Gorilla,gorilla,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59192,CENTRO CAMBIARIO TIO SAM S.A. DE C.V.,centrocambiariotiosams.a.dec.v.,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59192,DOLARES BARATOS GDL,dolaresbaratosgdl,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,0,0
+SDN,59193,SIDERCO S.A. DE C.V.,sidercos.a.dec.v.,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59194,GORILLA CROWN,gorillacrown,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,0,0
+SDN,59194,GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.,grupoempresarialgorillacrowns.a.dec.v.,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59195,MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.,maranatharancholoscuevas.dep.r.der.l.,1796828837444,1796828837444,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59196,Fresa,fresa,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59196,MORIN FLORES Raul,morinfloresraul,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59196,"MORIN FLORES, Raul",raulmorinflores,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59197,MACHUCA BAILON Jose Antonio,machucabailonjoseantonio,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59197,"MACHUCA BAILON, Jose Antonio",joseantoniomachucabailon,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59197,Vallarta,vallarta,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59198,OLAZABA RAZO Fernando Antonio,olazabarazofernandoantonio,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59198,"OLAZABA RAZO, Fernando Antonio",fernandoantonioolazabarazo,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59198,Peque,peque,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59199,ROJAS GARCIA Jose Manuel,rojasgarciajosemanuel,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59199,"ROJAS GARCIA, Jose Manuel",josemanuelrojasgarcia,1796828837444,1796828837444,1,1,classic_csv,0,0
 SDN,592,CUBAFRUTAS,cubafrutas,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59200,MURILLO PINEDA Jose Ranferi,murillopinedajoseranferi,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59200,"MURILLO PINEDA, Jose Ranferi",joseranferimurillopineda,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59200,Pepino,pepino,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59200,Sierra 1,sierra1,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59201,ARELLANO SANCHEZ Eduardo,arellanosanchezeduardo,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59201,"ARELLANO SANCHEZ, Eduardo",eduardoarellanosanchez,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59202,Junior,junior,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59202,MURILLO PINEDA Ranferi Eduardo,murillopinedaranferieduardo,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59202,"MURILLO PINEDA, Ranferi Eduardo",ranferieduardomurillopineda,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59204,MACHAIN CHAVARIN Hector Ivan,machainchavarinhectorivan,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59204,"MACHAIN CHAVARIN, Hector Ivan",hectorivanmachainchavarin,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59205,CONEJO CHAVEZ Virginio,conejochavezvirginio,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59205,"CONEJO CHAVEZ, Virginio",virginioconejochavez,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59205,Don Vicky,donvicky,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59206,GARCIA ROJAS Conrrado,garciarojasconrrado,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59206,"GARCIA ROJAS, Conrrado",conrradogarciarojas,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59207,DOMINGUEZ AGRAZ Maclovio,dominguezagrazmaclovio,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59207,"DOMINGUEZ AGRAZ, Maclovio",macloviodominguezagraz,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59208,MEZA ESPINOSA Carlos Vidal,mezaespinosacarlosvidal,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59208,"MEZA ESPINOSA, Carlos Vidal",carlosvidalmezaespinosa,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59209,Chavillo,chavillo,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59209,PARRA MARMOLEJO Salvador Ulises,parramarmolejosalvadorulises,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59209,"PARRA MARMOLEJO, Salvador Ulises",salvadorulisesparramarmolejo,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59210,ISIORDIA MARQUEZ Jorge Luis,isiordiamarquezjorgeluis,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59210,"ISIORDIA MARQUEZ, Jorge Luis",jorgeluisisiordiamarquez,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59210,Jordi,jordi,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59210,Yorsh,yorsh,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59211,LARIOS GARCIA Martin,lariosgarciamartin,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59211,"LARIOS GARCIA, Martin",martinlariosgarcia,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59211,Manotas,manotas,1796828837444,1796828837444,1,1,advanced_xml_v3,0,1
+SDN,59212,MARMOLEJO CARMONA Edgar Eduardo,marmolejocarmonaedgareduardo,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59212,"MARMOLEJO CARMONA, Edgar Eduardo",edgareduardomarmolejocarmona,1796828837444,1796828837444,1,1,classic_csv,0,0
+SDN,59213,RIVERA NAVARRO Nicolas,riveranavarronicolas,1796828837444,1796828837444,1,1,advanced_xml_v3,1,0
+SDN,59213,"RIVERA NAVARRO, Nicolas",nicolasriveranavarro,1796828837444,1796828837444,1,1,classic_csv,0,0
 SDN,59230,MELLAT EXCHANGE COMPANY,mellatexchangecompany,1795455485272,1795455485272,1,1,classic_csv,0,0
 SDN,59230,Mellat Exchange Company,mellatexchangecompany,1795455485272,1795455485272,1,1,advanced_xml_v3,1,0
 SDN,59230,شرکت صرافی ملت,شرکتصرافیملت,1795455485272,1795455485272,1,1,advanced_xml_v3,1,0
