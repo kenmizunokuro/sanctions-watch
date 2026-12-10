@@ -78491,6 +78491,16 @@ SDN,59359,Lakan Prison,lakanprison,1796743599387,1796743599387,1,1,advanced_xml_
 SDN,59359,Lakan Rasht Prison,lakanrashtprison,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
 SDN,59359,RASHT CENTRAL PRISON,rashtcentralprison,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59359,Rasht Central Prison,rashtcentralprison,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
+SDN,59360,"AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif",sa'dmuhammad'ali'atifal-'atiqial-'awlaqi,1796918880809,1796918880809,1,1,classic_csv,0,0
+SDN,59360,"AL-AWLAKI, Sa'ad bin Atef",sa'adbinatefal-awlaki,1796918880809,1796918880809,1,1,classic_csv,0,0
+SDN,59360,al-'Atiqi al-'Awlaqi Sa'd Muhammad 'Ali 'Atif,al-'atiqial-'awlaqisa'dmuhammad'ali'atif,1796918880809,1796918880809,1,1,advanced_xml_v3,0,0
+SDN,59360,al-Awlaki Sa'ad bin Atef,al-awlakisa'adbinatef,1796918880809,1796918880809,1,1,advanced_xml_v3,1,0
+SDN,59360,العولقي سعد بن عاطف,العولقيسعدبنعاطف,1796918880809,1796918880809,1,1,advanced_xml_v3,1,0
+SDN,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",ibrahimahmedmahmoudal-qosi,1796918880809,1796918880809,1,1,classic_csv,0,0
+SDN,59361,al-Qosi Ibrahim Ahmed Mahmoud,al-qosiibrahimahmedmahmoud,1796918880809,1796918880809,1,1,advanced_xml_v3,1,0
+SDN,59361,al-Sudani Abu Khubaib,al-sudaniabukhubaib,1796918880809,1796918880809,1,1,advanced_xml_v3,0,1
+SDN,59361,al-Sudani Khubayb,al-sudanikhubayb,1796918880809,1796918880809,1,1,advanced_xml_v3,0,1
+SDN,59361,القوصي إبراهيم أحمد محمود,القوصيإبراهيمأحمدمحمود,1796918880809,1796918880809,1,1,advanced_xml_v3,1,0
 SDN,621,CUBANATUR,cubanatur,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,622,CUBATABACO,cubatabaco,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,636,"CUMEXINT, S.A.","cumexint,s.a.",1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0

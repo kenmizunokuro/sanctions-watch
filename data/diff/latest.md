@@ -1,62 +1,14 @@
 # 制裁リスト差分レポート
 
-## OFAC　追加 56 / 削除 0 / 変更 0
+## OFAC　追加 8 / 削除 0 / 変更 0
 
 ### 追加
-- `Susana GUTIERREZ AGUIRRE` — 制裁リスト（OFAC：SDN）
-- `RANCHO ELIZABETH` — 制裁リスト（OFAC：SDN）
-- `RANCHO ELIZABETH ASADERO CAMPESTRE Y MARISCOS` — 制裁リスト（OFAC：SDN）
-- `ASADERO RANCHO ELIZABETH` — 制裁リスト（OFAC：SDN）
-- `Edgar Ruben Berrellez Pelayo` — 制裁リスト（OFAC：SDN）
-- `Alberto Caballero Brousset` — 制裁リスト（OFAC：SDN）
-- `Daniel Esperon Otero` — 制裁リスト（OFAC：SDN）
-- `CUSTODIA REVENUE` — 制裁リスト（OFAC：SDN）
-- `HOSPEDAJE MXMAR, S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `KVY LA CRUZ, S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `SERVICIOS DLMAR, S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `VACACIONES VG, S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `MEDRANO PALOMERA Roberto` — 制裁リスト（OFAC：SDN）
-- `CUEVA COVARRUBIAS Gabriel` — 制裁リスト（OFAC：SDN）
-- `CENTRO CAMBIARIO TIO SAM S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `DOLARES BARATOS GDL` — 制裁リスト（OFAC：SDN）
-- `SIDERCO S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.` — 制裁リスト（OFAC：SDN）
-- `GORILLA CROWN` — 制裁リスト（OFAC：SDN）
-- `MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.` — 制裁リスト（OFAC：SDN）
-- `MORIN FLORES Raul` — 制裁リスト（OFAC：SDN）
-- `MACHUCA BAILON Jose Antonio` — 制裁リスト（OFAC：SDN）
-- `OLAZABA RAZO Fernando Antonio` — 制裁リスト（OFAC：SDN）
-- `ROJAS GARCIA Jose Manuel` — 制裁リスト（OFAC：SDN）
-- `MURILLO PINEDA Jose Ranferi` — 制裁リスト（OFAC：SDN）
-- `ARELLANO SANCHEZ Eduardo` — 制裁リスト（OFAC：SDN）
-- `MURILLO PINEDA Ranferi Eduardo` — 制裁リスト（OFAC：SDN）
-- `MACHAIN CHAVARIN Hector Ivan` — 制裁リスト（OFAC：SDN）
-- `CONEJO CHAVEZ Virginio` — 制裁リスト（OFAC：SDN）
-- `GARCIA ROJAS Conrrado` — 制裁リスト（OFAC：SDN）
-- `DOMINGUEZ AGRAZ Maclovio` — 制裁リスト（OFAC：SDN）
-- `MEZA ESPINOSA Carlos Vidal` — 制裁リスト（OFAC：SDN）
-- `PARRA MARMOLEJO Salvador Ulises` — 制裁リスト（OFAC：SDN）
-- `ISIORDIA MARQUEZ Jorge Luis` — 制裁リスト（OFAC：SDN）
-- `LARIOS GARCIA Martin` — 制裁リスト（OFAC：SDN）
-- `MARMOLEJO CARMONA Edgar Eduardo` — 制裁リスト（OFAC：SDN）
-- `RIVERA NAVARRO Nicolas` — 制裁リスト（OFAC：SDN）
-- `MEDRANO PALOMERA, Roberto` — 制裁リスト（OFAC：SDN）
-- `CUEVA COVARRUBIAS, Gabriel` — 制裁リスト（OFAC：SDN）
-- `MORIN FLORES, Raul` — 制裁リスト（OFAC：SDN）
-- `MACHUCA BAILON, Jose Antonio` — 制裁リスト（OFAC：SDN）
-- `OLAZABA RAZO, Fernando Antonio` — 制裁リスト（OFAC：SDN）
-- `ROJAS GARCIA, Jose Manuel` — 制裁リスト（OFAC：SDN）
-- `MURILLO PINEDA, Jose Ranferi` — 制裁リスト（OFAC：SDN）
-- `ARELLANO SANCHEZ, Eduardo` — 制裁リスト（OFAC：SDN）
-- `MURILLO PINEDA, Ranferi Eduardo` — 制裁リスト（OFAC：SDN）
-- `MACHAIN CHAVARIN, Hector Ivan` — 制裁リスト（OFAC：SDN）
-- `CONEJO CHAVEZ, Virginio` — 制裁リスト（OFAC：SDN）
-- `GARCIA ROJAS, Conrrado` — 制裁リスト（OFAC：SDN）
-- `DOMINGUEZ AGRAZ, Maclovio` — 制裁リスト（OFAC：SDN）
-- `MEZA ESPINOSA, Carlos Vidal` — 制裁リスト（OFAC：SDN）
-- `PARRA MARMOLEJO, Salvador Ulises` — 制裁リスト（OFAC：SDN）
-- `ISIORDIA MARQUEZ, Jorge Luis` — 制裁リスト（OFAC：SDN）
-- `LARIOS GARCIA, Martin` — 制裁リスト（OFAC：SDN）
-- `MARMOLEJO CARMONA, Edgar Eduardo` — 制裁リスト（OFAC：SDN）
-- `RIVERA NAVARRO, Nicolas` — 制裁リスト（OFAC：SDN）
+- `al-Awlaki Sa'ad bin Atef` — 制裁リスト（OFAC：SDN）
+- `العولقي سعد بن عاطف` — 制裁リスト（OFAC：SDN）
+- `al-'Atiqi al-'Awlaqi Sa'd Muhammad 'Ali 'Atif` — 制裁リスト（OFAC：SDN）
+- `al-Qosi Ibrahim Ahmed Mahmoud` — 制裁リスト（OFAC：SDN）
+- `القوصي إبراهيم أحمد محمود` — 制裁リスト（OFAC：SDN）
+- `AL-AWLAKI, Sa'ad bin Atef` — 制裁リスト（OFAC：SDN）
+- `AL-QOSI, Ibrahim Ahmed Mahmoud` — 制裁リスト（OFAC：SDN）
+- `AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif` — 制裁リスト（OFAC：SDN）
 

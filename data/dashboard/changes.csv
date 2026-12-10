@@ -71,6 +71,14 @@
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGROPECUARIA MIRALINDO S.A.,制裁リスト（OFAC：SDN）; FixedRef=7284; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.,制裁リスト（OFAC：SDN）; FixedRef=7283; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
 2026-12-08 00:18:14,OFAC,掲載終了候補（要確認）,ABD EL-RAHMAN Suhayl Salim,制裁リスト（OFAC：SDN）; FixedRef=13367; event_id=a7e200716b1d4e26f3deeea16587f5cc5723a4d80daacd6f4f1989cd217b9d44; SHA256=60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86,削除承認待ち（名簿は有効のまま・削除未反映）
+2026-12-11 01:08:29,OFAC,追加,al-Awlaki Sa'ad bin Atef,,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,العولقي سعد بن عاطف,,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,al-'Atiqi al-'Awlaqi Sa'd Muhammad 'Ali 'Atif,,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,al-Qosi Ibrahim Ahmed Mahmoud,,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,القوصي إبراهيم أحمد محمود,,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,"AL-AWLAKI, Sa'ad bin Atef",,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,"AL-QOSI, Ibrahim Ahmed Mahmoud",,制裁リスト（OFAC：SDN）
+2026-12-11 01:08:29,OFAC,追加,"AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif",,制裁リスト（OFAC：SDN）
 2026-12-10 00:07:46,OFAC,追加,Susana GUTIERREZ AGUIRRE,,制裁リスト（OFAC：SDN）
 2026-12-10 00:07:46,OFAC,追加,RANCHO ELIZABETH,,制裁リスト（OFAC：SDN）
 2026-12-10 00:07:46,OFAC,追加,RANCHO ELIZABETH ASADERO CAMPESTRE Y MARISCOS,,制裁リスト（OFAC：SDN）
@@ -5743,11 +5751,3 @@ OFAC船名履歴: NEDAS → ESPERANZA（2026-11-05公表時点）。旧名を保
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,QALAF Fuad Mohamed,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,KALAF Fuad Mohammed,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,KALAF Fuad Mohamed,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,KHALIF Fuad Mohammed,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,KHALAF Fuad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHONGALE Fuad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHONGOLE Fuad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHANGOLE Fuad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SONGALE Fuad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHONGALE Fouad,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,SHONGOLE Fuad Muhammad Khalaf,,制裁リスト（OFAC：SDN）
