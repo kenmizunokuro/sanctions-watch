@@ -1,6 +1,6 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
+  "current_event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
   "documents": {
     "press_rss": {
       "etag": "W/\"1796854197\"",
@@ -12,12 +12,12 @@
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5587AFAA8FDF\"",
+      "etag": "\"0x8DF569390797EEB\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Wed, 09 Dec 2026 00:02:16 GMT",
-      "raw_path": "data/raw/un/2fd80cbfcf70192cf2d97b9b812400256c9866b0041d3b4da0aa99c9f45ac868.xml.gz",
-      "sha256": "2fd80cbfcf70192cf2d97b9b812400256c9866b0041d3b4da0aa99c9f45ac868",
+      "last_modified": "Thu, 10 Dec 2026 07:59:49 GMT",
+      "raw_path": "data/raw/un/a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5.xml.gz",
+      "sha256": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96901,6 +96901,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-09T06:59:46Z",
+      "event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
+      "parent_event_id": "ea0fdfe3ad2738756248ad8626162bbb5bd2688ea24e1eb17de7900c645ed124",
+      "removed": [],
+      "source_hash": "2fd80cbfcf70192cf2d97b9b812400256c9866b0041d3b4da0aa99c9f45ac868",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -105706,7 +105718,7 @@
           "reference": "KPi.006"
         },
         {
-          "after_fingerprint": "fc2eaee05b6e93525e62a51c64bf3beef2b64d4da328bd98b0e0f5bbc9ecd38d",
+          "after_fingerprint": "6e928194db240e4fd4e59d598632a8059f087554e07a5f3b7e9999ec82b0181a",
           "after_name": "CHANG MYONG-CHIN",
           "after_names": [
             {
@@ -106461,7 +106473,7 @@
           "reference": "KPi.041"
         },
         {
-          "after_fingerprint": "2f820d1b0603dfa6323b7ed30433ab9098a701db31b8fd26fa99d906ad15abfd",
+          "after_fingerprint": "724880bdd129debb50ae6caa134a25ecf180f1573525639bd94b69adc38363ab",
           "after_name": "CHOE HWI",
           "after_names": [
             {
@@ -106898,7 +106910,7 @@
           "reference": "KPi.063"
         },
         {
-          "after_fingerprint": "0bfada89bd1ed7c7848181d608716186030a4bda43677e9b011f82db45ad665c",
+          "after_fingerprint": "18983bdcea185f70b5ae76baddaab22390c1d228ace6229b2f1a4d6dbbec65a4",
           "after_name": "CH'OE SO’K MIN",
           "after_names": [
             {
@@ -116389,7 +116401,7 @@
           "reference": "QDi.266"
         },
         {
-          "after_fingerprint": "3dd06546ac37d82a9a3163629ab16ee0bb1a1f7910db3f72708d88b42523126c",
+          "after_fingerprint": "c174f73677c2878ef30022a47a70376f2d107ecdcdb467cde5247e2173b0d483",
           "after_name": "ABDUL HAQ",
           "after_names": [
             {
@@ -118612,7 +118624,7 @@
           "reference": "QDi.329"
         },
         {
-          "after_fingerprint": "355354ecd7ac10df454695e5687b5dcd7e0c6f2dc13f2ff115c7981092d00734",
+          "after_fingerprint": "8acccfd8fa30edddf270f0b48f4edfe3b76b90ecf7ac3cbba8d91803a800f66a",
           "after_name": "AZZAM ABDULLAH ZUREIK AL-MAULID AL-SUBHI",
           "after_names": [
             {
@@ -119035,7 +119047,7 @@
           "reference": "QDi.339"
         },
         {
-          "after_fingerprint": "5c81dc5df5c8fff973150795099e219675d2dd7d376211374525c823f35c3cd9",
+          "after_fingerprint": "168dd4679376658a665aab24791d532fd1079cdbe69f98d498fc79ff55ea99f0",
           "after_name": "EMILIE EDWIGE KONIG",
           "after_names": [
             {
@@ -122056,7 +122068,7 @@
           "reference": "QDi.435"
         },
         {
-          "after_fingerprint": "9cd84871bc6a5c9eff9548759c55836b94d54b6df284602f9a97b8b167b2b9c1",
+          "after_fingerprint": "8452dec4bf8f0242a1f6bb9b2afc8ab1d5395b2abcdd80f5e37fa516c0f665cf",
           "after_name": "ABUBAKAR SWALLEH",
           "after_names": [
             {
@@ -122087,7 +122099,7 @@
           "reference": "QDi.436"
         },
         {
-          "after_fingerprint": "75d0bb491f83ece3110b44c37aae4653b5f751997012e01b236f8f751a9ef2bd",
+          "after_fingerprint": "4789a972c983442a69d5b9b439939d08728916fd75be69c223db142c0176de31",
           "after_name": "SAMI JASIM MUHAMMAD JAATA AL-JABURI",
           "after_names": [
             {
@@ -122154,7 +122166,7 @@
           "reference": "QDi.438"
         },
         {
-          "after_fingerprint": "bdaef337ab2df67057ac22d5f7a7e99859270d6d512cbda017586878c4a9dc35",
+          "after_fingerprint": "7172074988686a8168300e6445bb9d1fe60e1932e2ef47bbf411cfdff91f16bd",
           "after_name": "HAMIDA NABAGGALA",
           "after_names": [
             {
@@ -128682,12 +128694,22 @@
         }
       ],
       "baseline": false,
-      "changed": [],
-      "detected_at": "2026-12-09T06:59:46Z",
-      "event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
-      "parent_event_id": "ea0fdfe3ad2738756248ad8626162bbb5bd2688ea24e1eb17de7900c645ed124",
+      "changed": [
+        "KPi.007",
+        "KPi.042",
+        "KPi.064",
+        "QDi.268",
+        "QDi.330",
+        "QDi.340",
+        "QDi.436",
+        "QDi.437",
+        "QDi.439"
+      ],
+      "detected_at": "2026-12-10T10:29:01Z",
+      "event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
+      "parent_event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
       "removed": [],
-      "source_hash": "2fd80cbfcf70192cf2d97b9b812400256c9866b0041d3b4da0aa99c9f45ac868",
+      "source_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128781,9 +128803,15 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
+    },
+    {
+      "error_type": "UNSchemaError",
+      "http_status": 200,
+      "message": "Invalid official press RSS: RSS article URL changed or not official",
+      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-09T22:13:43Z",
+  "last_checked_at": "2026-12-10T10:29:01Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128820,6 +128848,7 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
+    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -129032,14 +129061,14 @@
     "revised_articles": 0,
     "source_hash": "5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3",
     "stale": false,
-    "status": "coverage_gap"
+    "status": "error"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "9d6b66501a2abfa817099073122b64bd18f86b56d519f38788f24bc1c66d08f8",
-  "snapshot_hash": "2fd80cbfcf70192cf2d97b9b812400256c9866b0041d3b4da0aa99c9f45ac868",
-  "source_updated": "2026-12-09T00:00:07.030Z",
+  "snapshot_digest": "cc5283e052e8a7c8c4de5cc6ad269cbe30f908b20391908f2f095023b87a931a",
+  "snapshot_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
+  "source_updated": "2026-12-10T07:57:58.389Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129349,6 +129378,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-09T22:13:43Z",
+  "xml_last_success_at": "2026-12-10T10:29:01Z",
   "xml_status": "review_required"
 }
