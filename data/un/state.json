@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
+  "current_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796854197\"",
+      "etag": "W/\"1796944168\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Wed, 09 Dec 2026 22:09:57 GMT",
-      "raw_path": "data/raw/un/5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3.xml.gz",
-      "sha256": "5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3",
+      "last_modified": "Thu, 10 Dec 2026 23:09:28 GMT",
+      "raw_path": "data/raw/un/51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9.xml.gz",
+      "sha256": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF569390797EEB\"",
+      "etag": "\"0x8DF5719EDA61E29\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Thu, 10 Dec 2026 07:59:49 GMT",
-      "raw_path": "data/raw/un/a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5.xml.gz",
-      "sha256": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
+      "last_modified": "Fri, 11 Dec 2026 00:01:38 GMT",
+      "raw_path": "data/raw/un/dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199.xml.gz",
+      "sha256": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96913,6 +96913,28 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [
+        "KPi.007",
+        "KPi.042",
+        "KPi.064",
+        "QDi.268",
+        "QDi.330",
+        "QDi.340",
+        "QDi.436",
+        "QDi.437",
+        "QDi.439"
+      ],
+      "detected_at": "2026-12-10T10:29:01Z",
+      "event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
+      "parent_event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
+      "removed": [],
+      "source_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -112594,7 +112616,7 @@
           "reference": "QDi.060"
         },
         {
-          "after_fingerprint": "bec970e2abfbb86be4cbe5f8a6d8accd725726c0c8c2bcea9d12145d118054bc",
+          "after_fingerprint": "7a406f7cc75210002e1b60528f17fa36d8b1baee6cba0a36d1d25c46197900be",
           "after_name": "MOHAMED LAKHAL",
           "after_names": [
             {
@@ -113995,7 +114017,7 @@
           "reference": "QDi.141"
         },
         {
-          "after_fingerprint": "6756d8d20d22e13a5fd09eb41dfd7f57ce7f79e598ef5996546db91b98edbbcb",
+          "after_fingerprint": "1a063cbcafc202e4fbe14bb93f9a9fa896f2fcb04d57cb5d02b6fe0e0196827d",
           "after_name": "RADI ABD EL SAMIE ABOU EL YAZID EL AYASHI",
           "after_names": [
             {
@@ -114057,7 +114079,7 @@
           "reference": "QDi.143"
         },
         {
-          "after_fingerprint": "0bb82e9433b291deeccf188cb65f9b3c1fb580e4ca1d97cb56751b1854849906",
+          "after_fingerprint": "054f1eeb5423eb4f25e3006a16664c2c4fb8e0ae08dd056bcfbde2168c0c2ce3",
           "after_name": "MOHAMMAD TAHIR HAMMID HUSSEIN",
           "after_names": [
             {
@@ -114730,7 +114752,7 @@
           "reference": "QDi.196"
         },
         {
-          "after_fingerprint": "f2010d88d300c9fef8ce28c82e0c102a657c959b334f31329e0e5328d0b98c04",
+          "after_fingerprint": "9fce29dd4bbb027b7f98fdc3a0dadc064c7b179589f20bcfd16cb65c52f820ce",
           "after_name": "HANI AL-SAYYID AL-SEBAI YUSIF",
           "after_names": [
             {
@@ -114821,7 +114843,7 @@
           "reference": "QDi.198"
         },
         {
-          "after_fingerprint": "4df76a1130a8ee0f5c6d5b10907840a513fcdbc749b173df7a22f3e8b68e1f73",
+          "after_fingerprint": "a77d23867e5832540795a7e1e5075d808595b5c8b79f4c8e02277ab5ec414289",
           "after_name": "FARHAD KANABI AHMAD",
           "after_names": [
             {
@@ -114842,11 +114864,6 @@
             {
               "kind": "alias",
               "name": "Kawa Hamawandi",
-              "weak": false
-            },
-            {
-              "kind": "alias",
-              "name": "Kawa Omar Ahmed",
               "weak": false
             }
           ],
@@ -116615,7 +116632,7 @@
           "reference": "QDi.273"
         },
         {
-          "after_fingerprint": "a71b8fb56600619f2ab6704cbbf53f81b77d4004192e284b136770c503f8e2ad",
+          "after_fingerprint": "7a8d140a3e6dce0dfaffc9da38ec1866ef6cedce707579b2f260f0b93a5be2d4",
           "after_name": "AKRAM TURKI HISHAN AL-MAZIDIH",
           "after_names": [
             {
@@ -116651,7 +116668,7 @@
           "reference": "QDi.276"
         },
         {
-          "after_fingerprint": "4811f8d91b8fd12ad414352be0b13182e8e606124c0602c2c0144f51dadc75e4",
+          "after_fingerprint": "f997d0f5b292572fc05a768182cd31e92713be6833034ab4040a8b06a18a14e9",
           "after_name": "GHAZY FEZZA HISHAN AL-MAZIDIH",
           "after_names": [
             {
@@ -118019,7 +118036,7 @@
           "reference": "QDi.316"
         },
         {
-          "after_fingerprint": "9aaa8d0e6b032c23c3729a65f73fcdc54abc503125ce7774c6f04c72da36b7f8",
+          "after_fingerprint": "44365884bb13869de0cc21c234b07746c3363040b30ff4e610af8d32c654d840",
           "after_name": "MUHAMMAD JAMAL ABD-AL RAHIM AHMAD AL-KASHIF",
           "after_names": [
             {
@@ -118624,7 +118641,7 @@
           "reference": "QDi.329"
         },
         {
-          "after_fingerprint": "8acccfd8fa30edddf270f0b48f4edfe3b76b90ecf7ac3cbba8d91803a800f66a",
+          "after_fingerprint": "c492a5b04c21300dfd155bd11d118e93dbe3cf40ab602a5a1674d2c11a10cc7d",
           "after_name": "AZZAM ABDULLAH ZUREIK AL-MAULID AL-SUBHI",
           "after_names": [
             {
@@ -118971,12 +118988,17 @@
           "reference": "QDi.337"
         },
         {
-          "after_fingerprint": "28f23d099ae450710dabcf2b455ba5714d13ffe7fd1097a745f9e3c902664574",
-          "after_name": "‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+          "after_fingerprint": "994f9c6bb585051a1103b86e41bcd3391a06f959451ba53ee6887cbf59745717",
+          "after_name": "‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR",
           "after_names": [
             {
               "kind": "primary",
-              "name": "‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+              "name": "‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR",
+              "weak": false
+            },
+            {
+              "kind": "original",
+              "name": "عبد الرحمن محمد مصطفى عبد القادر قدو أل شیخلار",
               "weak": false
             },
             {
@@ -119037,6 +119059,86 @@
             {
               "kind": "alias",
               "name": "Abu Zayna",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli",
+              "weak": false
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Ala’a",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Eman",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Hajji Eman",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Sayyid Dakhil",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Zaynab",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Hajji Taha",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abdallah Rashid al-Baghdadi",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Hasan Qardash",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Ala’a Al-Anbari",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Suhayb al-Iraqi",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Mus’ab al-Shami",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Ala al-Durr al-Islam",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Ubayda",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Alaa al-Afri",
+              "weak": true
+            },
+            {
+              "kind": "alias",
+              "name": "Haji Imam",
               "weak": true
             }
           ],
@@ -119932,7 +120034,7 @@
           "reference": "QDi.369"
         },
         {
-          "after_fingerprint": "6ffcff71caff612f75eb76f9c485c8a23c9996eba749c61cf6e3b215849b50f8",
+          "after_fingerprint": "fb306dad8ac79743e3f1582ee19bd95ed79f0d7533cb6248738d9a394f32a438",
           "after_name": "TARAD MOHAMMAD Alnori Alfares ALJARBA",
           "after_names": [
             {
@@ -120771,7 +120873,7 @@
           "reference": "QDi.401"
         },
         {
-          "after_fingerprint": "6ddbdb01b05c90358c541e78050ada1be1dec699923e7bb7d4f1987b238e18f1",
+          "after_fingerprint": "de21838606145ceb3c36e1cac1a5e277cb012283c13f47e417073d4a89f20f96",
           "after_name": "FARED SAAL",
           "after_names": [
             {
@@ -121990,7 +122092,7 @@
           "reference": "QDi.431"
         },
         {
-          "after_fingerprint": "fb642df98101073bc6da8f2fc6a4c7edfb183cdb411a32e512540c007dd0db36",
+          "after_fingerprint": "656d8458d38b7a8401af7ea39068dab2b98997cead095181f31662d94be05f92",
           "after_name": "ASHRAF AL-QIZANI",
           "after_names": [
             {
@@ -122021,6 +122123,11 @@
             {
               "kind": "alias",
               "name": "Achraf Ben Fathi Ben Mabrouk Guizani",
+              "weak": false
+            },
+            {
+              "kind": "alias",
+              "name": "Abu Obeida El Kefi",
               "weak": false
             }
           ],
@@ -128695,21 +128802,25 @@
       ],
       "baseline": false,
       "changed": [
-        "KPi.007",
-        "KPi.042",
-        "KPi.064",
-        "QDi.268",
+        "QDi.062",
+        "QDi.142",
+        "QDi.144",
+        "QDi.198",
+        "QDi.203",
+        "QDi.276",
+        "QDi.277",
+        "QDi.318",
         "QDi.330",
-        "QDi.340",
-        "QDi.436",
-        "QDi.437",
-        "QDi.439"
+        "QDi.339",
+        "QDi.370",
+        "QDi.403",
+        "QDi.432"
       ],
-      "detected_at": "2026-12-10T10:29:01Z",
-      "event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
-      "parent_event_id": "e448a22f94d631849363295ebdb1fc923d5f2c4d5f8309a5b7bd825d0d7d2af4",
+      "detected_at": "2026-12-11T03:49:39Z",
+      "event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
+      "parent_event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
       "removed": [],
-      "source_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
+      "source_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128803,15 +128914,9 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
-    },
-    {
-      "error_type": "UNSchemaError",
-      "http_status": 200,
-      "message": "Invalid official press RSS: RSS article URL changed or not official",
-      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-10T10:29:01Z",
+  "last_checked_at": "2026-12-11T03:49:39Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -128848,7 +128953,6 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
-    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -128971,6 +129075,23 @@
         },
         "source_hash": "8e4990db130ac1cde77dcfbe11a2516fd8f0157cbae8b10b147c2c074c781122",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-11T03:49:39Z",
+        "event_id": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16535.doc.htm",
+          "publication_at": "2026-12-10T22:40:07Z",
+          "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List",
+          "url": "https://press.un.org/en/2026/sc16535.doc.htm"
+        },
+        "source_hash": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -128980,95 +129101,96 @@
       "https://press.un.org/en/2026/sc16515.doc.htm": "1a53c647f012b48eb5417f53f573b23bc4b802666d99585eda9e89691ffcb0bb",
       "https://press.un.org/en/2026/sc16516.doc.htm": "882142d7b0f1d994a692d2d2cd55ef953d2ddef58bac9d1536f9f09c4ce5ee03",
       "https://press.un.org/en/2026/sc16519.doc.htm": "597acd2086935d5a2f93e7d324f79d68914a731f9703bd48acb28c7c5b9876f2",
-      "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8"
+      "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8",
+      "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9"
     },
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261209.doc.htm",
-        "publication_at": "2026-12-09T20:24:04Z",
+        "guid": "https://press.un.org/en/2026/db261210.doc.htm",
+        "publication_at": "2026-12-10T20:17:24Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261209.doc.htm"
+        "url": "https://press.un.org/en/2026/db261210.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2075.doc.htm",
-        "publication_at": "2026-12-09T08:46:43Z",
-        "title": "As Severe Droughts, Floods Wreak Havoc Worldwide, Speakers at Water Conference Urge Greater Investment in Climate-Resilient Infrastructure",
-        "url": "https://press.un.org/en/2026/envdev2075.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2078.doc.htm",
+        "publication_at": "2026-12-10T07:30:03Z",
+        "title": "‘We Broke Out of the Water Bubble’, Host Country Says, as Abu Dhabi Conference Ends With Cross-Border, Sector Plans to Create Water-Secure, Accessible World for All",
+        "url": "https://press.un.org/en/2026/envdev2078.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2076.doc.htm",
-        "publication_at": "2026-12-09T08:46:46Z",
-        "title": "South Africa’s Water Minister Recalls Life without Water in Her Village, as Interactive Dialogue Explores Greater Investment",
-        "url": "https://press.un.org/en/2026/envdev2076.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2079.doc.htm",
+        "publication_at": "2026-12-10T07:30:05Z",
+        "title": "Protecting Ecosystems, Investing in Disaster Prevention Crucial to Tackling Climate Change, Biodiversity Loss, Speakers Stress at Interactive Dialogue",
+        "url": "https://press.un.org/en/2026/envdev2079.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2077.doc.htm",
-        "publication_at": "2026-12-09T08:46:48Z",
-        "title": "Put Equity at Centre of Decision-Making on Water, Speakers Stress at Fourth Dialogue, Urging Greater Access, Support for Vulnerable Communities",
-        "url": "https://press.un.org/en/2026/envdev2077.doc.htm"
+        "guid": "https://press.un.org/en/2026/envdev2080.doc.htm",
+        "publication_at": "2026-12-10T07:30:06Z",
+        "title": "Conference Dialogue Weighs ‘House of Water’ as Standing Mechanism for Global Action",
+        "url": "https://press.un.org/en/2026/envdev2080.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/ga12815.doc.htm",
-        "publication_at": "2026-12-09T00:04:36Z",
-        "title": "General Assembly Adopts Three Texts Concerning Global Ocean Governance",
-        "url": "https://press.un.org/en/2026/ga12815.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16532.doc.htm",
+        "publication_at": "2026-12-10T16:34:39Z",
+        "title": "Security Council Discusses Preservation of Legacy, Essential Functions While Considering Future of International Criminal Tribunals Mechanism",
+        "url": "https://press.un.org/en/2026/sc16532.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16530.doc.htm",
-        "publication_at": "2026-12-08T21:40:33Z",
-        "title": "As Cocaine Seizures in Africa Rise Twentyfold in a Decade, Senior UN Official Warns Security Council That Drug Trade Fuels Conflict, Threatens Peace",
-        "url": "https://press.un.org/en/2026/sc16530.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16533.doc.htm",
+        "publication_at": "2026-12-10T21:06:30Z",
+        "title": "Security Council Told Restrictions on Women Undermining Afghanistan’s Future",
+        "url": "https://press.un.org/en/2026/sc16533.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sga2456.doc.htm",
-        "publication_at": "2026-12-08T23:44:12Z",
-        "title": "Secretary-General Appoints Adam Abdelmoula of Sudan Acting Executive Director of UNAIDS",
-        "url": "https://press.un.org/en/2026/sga2456.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16534.doc.htm",
+        "publication_at": "2026-12-10T19:51:57Z",
+        "title": "Security Council 2653 Committee Concerning Haiti Receives Briefing from Representative of Government of Haiti",
+        "url": "https://press.un.org/en/2026/sc16534.doc.htm"
+      },
+      {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16535.doc.htm",
+        "publication_at": "2026-12-10T22:40:07Z",
+        "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List",
+        "url": "https://press.un.org/en/2026/sc16535.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23407.doc.htm",
-        "publication_at": "2026-12-08T22:29:19Z",
-        "title": "Human Rights Are Our ‘Moral Compass’ for Securing Justice, Peace, Secretary-General Stresses in Message for International Day",
-        "url": "https://press.un.org/en/2026/sgsm23407.doc.htm"
+        "guid": "https://press.un.org/en/2026/sgsm23409.doc.htm",
+        "publication_at": "2026-12-10T20:03:25Z",
+        "title": "Accountability Helps United Nations Maintain Public Trust, Secretary-General Tells Oversight Committee Representatives",
+        "url": "https://press.un.org/en/2026/sgsm23409.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16531",
-        "publication_at": "2026-12-08T22:38:47Z",
-        "title": "Security Council, 10288th Meeting (AM) MONUSCO",
-        "url": "https://press.un.org/en/blog/sc16531"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16532",
-        "publication_at": "2026-12-08T22:43:59Z",
-        "title": "Security Council, 10289th Meeting (PM) IRMCT",
-        "url": "https://press.un.org/en/blog/sc16532"
+        "guid": "https://press.un.org/en/2026/sgsm23410.doc.htm",
+        "publication_at": "2026-12-10T20:46:15Z",
+        "title": "As More Migrants Die or Go Missing despite Fewer Arrivals, Secretary-General Calls for Cooperation to Protect Lives, Uphold Rights in International Day Message",
+        "url": "https://press.un.org/en/2026/sgsm23410.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-09T22:13:43Z",
-    "latest_publication_at": "2026-12-09T20:24:04Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-11T03:49:39Z",
+    "latest_publication_at": "2026-12-10T22:40:07Z",
+    "new_articles": 1,
+    "new_candidates": 1,
     "revised_articles": 0,
-    "source_hash": "5205be1b341144418adcb0268df4d1f10e5a00b80e8910bc97e140e35e1c0ea3",
+    "source_hash": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
     "stale": false,
-    "status": "error"
+    "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "cc5283e052e8a7c8c4de5cc6ad269cbe30f908b20391908f2f095023b87a931a",
-  "snapshot_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
-  "source_updated": "2026-12-10T07:57:58.389Z",
+  "snapshot_digest": "8cb7f2d6947d1a1ca3e813b3436324c32a781f3990a75d21f133927537aa4cd1",
+  "snapshot_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
+  "source_updated": "2026-12-11T00:00:05.405Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129378,6 +129500,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-10T10:29:01Z",
+  "xml_last_success_at": "2026-12-11T03:49:39Z",
   "xml_status": "review_required"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:57:58.389Z",
+  "generated_at": "2026-12-11T00:00:05.405Z",
   "parties": {
     "CDe.001": {
       "committee": "1533",
@@ -144485,7 +144485,7 @@
           [
             "COMMENTS1",
             [],
-            "Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Professor of Chemistry. Deported from Italy to Tunisia on 27 Aug. 2006. Legally changed family name from Aouani to Lakhal in 2014. Arrested in Tunis, Tunisia in May 2021. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -144577,6 +144577,12 @@
                 "VALUE",
                 [],
                 "2023-10-30",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -144794,7 +144800,7 @@
               [
                 "COUNTRY",
                 [],
-                "",
+                "Tunisia",
                 []
               ]
             ]
@@ -144882,7 +144888,7 @@
           ]
         ]
       ],
-      "fingerprint": "bec970e2abfbb86be4cbe5f8a6d8accd725726c0c8c2bcea9d12145d118054bc",
+      "fingerprint": "7a406f7cc75210002e1b60528f17fa36d8b1baee6cba0a36d1d25c46197900be",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2002-04-24",
@@ -158804,7 +158810,7 @@
           [
             "COMMENTS1",
             [],
-            "Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. In custody in Italy. Due for release on 6 Jan. 2012. Subject to expulsion from Italy after serving the sentence INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. He was in custody in Italy and due for release on 6 Jan. 2012. On 27 July 2012, he was deported from Italy and as of August 2026 he was in Egypt. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -158885,6 +158891,12 @@
                 [],
                 "2022-11-08",
                 []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
+                []
               ]
             ]
           ],
@@ -158944,27 +158956,9 @@
             "",
             [
               [
-                "STREET",
-                [],
-                "Via Cilea 40",
-                []
-              ],
-              [
-                "CITY",
-                [],
-                "Milan",
-                []
-              ],
-              [
                 "COUNTRY",
                 [],
-                "Italy",
-                []
-              ],
-              [
-                "NOTE",
-                [],
-                "Domicile",
+                "Egypt",
                 []
               ]
             ]
@@ -159027,7 +159021,7 @@
           ]
         ]
       ],
-      "fingerprint": "6756d8d20d22e13a5fd09eb41dfd7f57ce7f79e598ef5996546db91b98edbbcb",
+      "fingerprint": "1a063cbcafc202e4fbe14bb93f9a9fa896f2fcb04d57cb5d02b6fe0e0196827d",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2003-11-12",
@@ -159617,6 +159611,12 @@
                 [],
                 "2022-11-08",
                 []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
+                []
               ]
             ]
           ],
@@ -159676,9 +159676,9 @@
             "",
             [
               [
-                "CITY",
+                "STATE_PROVINCE",
                 [],
-                "Sulaymaniya",
+                "Sulaymaniya Governorate",
                 []
               ],
               [
@@ -159704,6 +159704,25 @@
                 "DATE",
                 [],
                 "1975-11-01",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_DATE_OF_BIRTH",
+            [],
+            "",
+            [
+              [
+                "TYPE_OF_DATE",
+                [],
+                "EXACT",
+                []
+              ],
+              [
+                "DATE",
+                [],
+                "1974-11-01",
                 []
               ]
             ]
@@ -159747,7 +159766,7 @@
           ]
         ]
       ],
-      "fingerprint": "0bb82e9433b291deeccf188cb65f9b3c1fb580e4ca1d97cb56751b1854849906",
+      "fingerprint": "054f1eeb5423eb4f25e3006a16664c2c4fb8e0ae08dd056bcfbde2168c0c2ce3",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2003-11-12",
@@ -166313,6 +166332,12 @@
                 [],
                 "2026-11-20",
                 []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
+                []
               ]
             ]
           ],
@@ -166676,9 +166701,9 @@
             "",
             [
               [
-                "CITY",
+                "STATE_PROVINCE",
                 [],
-                "Qaylubiyah",
+                "Qaylubiyah Governorate",
                 []
               ],
               [
@@ -166709,7 +166734,7 @@
           ]
         ]
       ],
-      "fingerprint": "f2010d88d300c9fef8ce28c82e0c102a657c959b334f31329e0e5328d0b98c04",
+      "fingerprint": "9fce29dd4bbb027b7f98fdc3a0dadc064c7b179589f20bcfd16cb65c52f820ce",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2005-09-29",
@@ -166935,12 +166960,6 @@
               [
                 "VALUE",
                 [],
-                "2015-12-10",
-                []
-              ],
-              [
-                "VALUE",
-                [],
                 "2019-05-01",
                 []
               ],
@@ -166948,6 +166967,12 @@
                 "VALUE",
                 [],
                 "2022-11-08",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -167028,25 +167053,6 @@
             ]
           ],
           [
-            "INDIVIDUAL_ALIAS",
-            [],
-            "",
-            [
-              [
-                "QUALITY",
-                [],
-                "Good",
-                []
-              ],
-              [
-                "ALIAS_NAME",
-                [],
-                "Kawa Omar Ahmed",
-                []
-              ]
-            ]
-          ],
-          [
             "INDIVIDUAL_ADDRESS",
             [],
             "",
@@ -167054,7 +167060,19 @@
               [
                 "STREET",
                 [],
-                "Arbil – Qushtuba – house no. SH 11, alley 5380",
+                "House no. SH 11, Alley 5380",
+                []
+              ],
+              [
+                "CITY",
+                [],
+                "Qushtupa",
+                []
+              ],
+              [
+                "STATE_PROVINCE",
+                [],
+                "Erbil Governorate",
                 []
               ],
               [
@@ -167142,7 +167160,7 @@
           ]
         ]
       ],
-      "fingerprint": "4df76a1130a8ee0f5c6d5b10907840a513fcdbc749b173df7a22f3e8b68e1f73",
+      "fingerprint": "a77d23867e5832540795a7e1e5075d808595b5c8b79f4c8e02277ab5ec414289",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2005-12-06",
@@ -167165,11 +167183,6 @@
         {
           "kind": "alias",
           "name": "Kawa Hamawandi",
-          "weak": false
-        },
-        {
-          "kind": "alias",
-          "name": "Kawa Omar Ahmed",
           "weak": false
         }
       ],
@@ -183458,6 +183471,19 @@
             []
           ],
           [
+            "NATIONALITY",
+            [],
+            "",
+            [
+              [
+                "VALUE",
+                [],
+                "Syrian Arab Republic",
+                []
+              ]
+            ]
+          ],
+          [
             "LIST_TYPE",
             [],
             "",
@@ -183497,6 +183523,12 @@
                 "VALUE",
                 [],
                 "2022-11-08",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -183686,7 +183718,7 @@
           ]
         ]
       ],
-      "fingerprint": "a71b8fb56600619f2ab6704cbbf53f81b77d4004192e284b136770c503f8e2ad",
+      "fingerprint": "7a8d140a3e6dce0dfaffc9da38ec1866ef6cedce707579b2f260f0b93a5be2d4",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2010-03-11",
@@ -183806,6 +183838,19 @@
             []
           ],
           [
+            "NATIONALITY",
+            [],
+            "",
+            [
+              [
+                "VALUE",
+                [],
+                "Syrian Arab Republic",
+                []
+              ]
+            ]
+          ],
+          [
             "LIST_TYPE",
             [],
             "",
@@ -183839,6 +183884,12 @@
                 "VALUE",
                 [],
                 "2022-11-08",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -184041,7 +184092,7 @@
           ]
         ]
       ],
-      "fingerprint": "4811f8d91b8fd12ad414352be0b13182e8e606124c0602c2c0144f51dadc75e4",
+      "fingerprint": "f997d0f5b292572fc05a768182cd31e92713be6833034ab4040a8b06a18a14e9",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2010-03-11",
@@ -196377,7 +196428,7 @@
           [
             "COMMENTS1",
             [],
-            "rained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. Imprisoned in Egypt pending trial as of Sep. 2013. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Trained in Afghanistan in the late 1980s with Al-Qaida (QDe.004) to make bombs. Former top military commander of the Egyptian Islamic Jihad (QDe.003). Since 2011, established Muhammad Jamal Network (MJN) (QDe.136) and terrorist training camps in Egypt and Libya. Conducted MJN’s terrorist activities with support from Al-Qaida in the Arabian Peninsula (AQAP) (QDe.129). Reported to be involved in the attack on the United States Mission in Benghazi, Libya, on 11 Sep. 2012. Headed Nasr City terrorist cell in Egypt in 2012. Linked to Aiman al-Zawahiri (QDi.006) and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov. 2012. He was convicted and sentenced to life imprisonment and as of August 2026 he was serving his prison sentence in Egypt. Wife’s name is Samah ‘Ali Al-Dahabani (Yemeni national) INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -196433,6 +196484,12 @@
                 "VALUE",
                 [],
                 "2022-11-08",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -196947,7 +197004,7 @@
           ]
         ]
       ],
-      "fingerprint": "9aaa8d0e6b032c23c3729a65f73fcdc54abc503125ce7774c6f04c72da36b7f8",
+      "fingerprint": "44365884bb13869de0cc21c234b07746c3363040b30ff4e610af8d32c654d840",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2013-10-21",
@@ -201134,7 +201191,7 @@
           [
             "COMMENTS1",
             [],
-            "Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Reportedly deceased as of August 2026. Has ties to numerous senior Al-Qaida (QDe.004) leaders. Wanted by the Saudi Arabian Government for terrorism. Father's name is Abdullah Razeeq al Mouled al Sbhua. Physical description: eye colour: dark; hair colour: dark; complexion: dark. Speaks Arabic. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -201196,6 +201253,12 @@
                 "VALUE",
                 [],
                 "2023-10-30",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -201473,7 +201536,7 @@
           ]
         ]
       ],
-      "fingerprint": "8acccfd8fa30edddf270f0b48f4edfe3b76b90ecf7ac3cbba8d91803a800f66a",
+      "fingerprint": "c492a5b04c21300dfd155bd11d118e93dbe3cf40ab602a5a1674d2c11a10cc7d",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2014-09-23",
@@ -204207,19 +204270,19 @@
           [
             "SECOND_NAME",
             [],
-            "MUHAMMAD",
+            "MOHAMMAD",
             []
           ],
           [
             "THIRD_NAME",
             [],
-            "MUSTAFA",
+            "MUSTAFA ABD AL-QADER",
             []
           ],
           [
             "FOURTH_NAME",
             [],
-            "AL-QADULI",
+            "QADDU AL SHAYKHLAR",
             []
           ],
           [
@@ -204241,9 +204304,15 @@
             []
           ],
           [
+            "NAME_ORIGINAL_SCRIPT",
+            [],
+            "عبد الرحمن محمد مصطفى عبد القادر قدو أل شیخلار",
+            []
+          ],
+          [
             "COMMENTS1",
             [],
-            "Senior Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), official. Reportedly killed in Syria in 2016. Previously served as a representative of AQI to Al-Qaida (QDe.004) senior leadership in Pakistan INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "He was a senior member of Al-Qaida (QDe.004), serving as the representative of AQI to Al-Qaida’s (QDe.004) senior leadership in Pakistan. He later joined and pledged allegiance to Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (AQI) (QDe.115), as a senior official. Reportedly killed in Syria on 24 March 2016. His mother is Fatema Ya’qub Ibrahim. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -204305,6 +204374,12 @@
                 "VALUE",
                 [],
                 "2023-12-14",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -204563,14 +204638,336 @@
             ]
           ],
           [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Good",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli",
+                []
+              ],
+              [
+                "NOTE",
+                [],
+                "formerly listed as",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Ala’a",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Eman",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Hajji Eman",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Sayyid Dakhil",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Zaynab",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Hajji Taha",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abdallah Rashid al-Baghdadi",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Hasan Qardash",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Ala’a Al-Anbari",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Suhayb al-Iraqi",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Mus’ab al-Shami",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Ala al-Durr al-Islam",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Ubayda",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Alaa al-Afri",
+                []
+              ]
+            ]
+          ],
+          [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Low",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Haji Imam",
+                []
+              ]
+            ]
+          ],
+          [
             "INDIVIDUAL_ADDRESS",
             [],
             "",
             [
               [
-                "COUNTRY",
+                "STREET",
                 [],
-                "",
+                "Hay Al-Wahda Neighborhood",
+                []
+              ],
+              [
+                "CITY",
+                [],
+                "Tall 'Afar",
+                []
+              ],
+              [
+                "STATE_PROVINCE",
+                [],
+                "Ninawa",
                 []
               ]
             ]
@@ -204587,9 +204984,9 @@
                 []
               ],
               [
-                "YEAR",
+                "DATE",
                 [],
-                "1959",
+                "1959-10-01",
                 []
               ]
             ]
@@ -204658,14 +205055,19 @@
           ]
         ]
       ],
-      "fingerprint": "28f23d099ae450710dabcf2b455ba5714d13ffe7fd1097a745f9e3c902664574",
+      "fingerprint": "994f9c6bb585051a1103b86e41bcd3391a06f959451ba53ee6887cbf59745717",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2014-09-23",
       "names": [
         {
           "kind": "primary",
-          "name": "‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+          "name": "‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR",
+          "weak": false
+        },
+        {
+          "kind": "original",
+          "name": "عبد الرحمن محمد مصطفى عبد القادر قدو أل شیخلار",
           "weak": false
         },
         {
@@ -204726,6 +205128,86 @@
         {
           "kind": "alias",
           "name": "Abu Zayna",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli",
+          "weak": false
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Ala’a",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Eman",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Hajji Eman",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Sayyid Dakhil",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Zaynab",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Hajji Taha",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abdallah Rashid al-Baghdadi",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Hasan Qardash",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Ala’a Al-Anbari",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Suhayb al-Iraqi",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Mus’ab al-Shami",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Ala al-Durr al-Islam",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Ubayda",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Alaa al-Afri",
+          "weak": true
+        },
+        {
+          "kind": "alias",
+          "name": "Haji Imam",
           "weak": true
         }
       ],
@@ -214468,7 +214950,7 @@
           [
             "COMMENTS1",
             [],
-            "Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Reportedly deceased as of August 2026. Border emir of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115) as of Apr. 2015, and ISIL’s leader for operations outside of the Syrian Arab Republic and Iraq as of mid-2014. Facilitated the travel from Turkey to the Syrian Arab Republic of prospective ISIL fighters from Australia, Europe, and the Middle East. Managed ISIL’s guesthouse in Azaz, Syrian Arabic Republic as of 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -214530,6 +215012,12 @@
                 "VALUE",
                 [],
                 "2023-10-30",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -214706,7 +215194,7 @@
           ]
         ]
       ],
-      "fingerprint": "6ffcff71caff612f75eb76f9c485c8a23c9996eba749c61cf6e3b215849b50f8",
+      "fingerprint": "fb306dad8ac79743e3f1582ee19bd95ed79f0d7533cb6248738d9a394f32a438",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2015-09-29",
@@ -222826,7 +223314,7 @@
           [
             "COMMENTS1",
             [],
-            "German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "German foreign terrorist fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115). Detained in Syria before being transferred to Iraq in early 2026, where he remains in detention. Physical description: eye colour: brown; hair colour: black; height: 178cm; weight: 80kg. European arrest warrant issued by the investigating judge of the German Federal Supreme Court on 13 Aug. 2014 INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -222882,6 +223370,12 @@
                 "VALUE",
                 [],
                 "2022-11-08",
+                []
+              ],
+              [
+                "VALUE",
+                [],
+                "2026-12-10",
                 []
               ]
             ]
@@ -222951,7 +223445,7 @@
               [
                 "COUNTRY",
                 [],
-                "",
+                "Iraq",
                 []
               ]
             ]
@@ -223051,7 +223545,7 @@
           ]
         ]
       ],
-      "fingerprint": "6ddbdb01b05c90358c541e78050ada1be1dec699923e7bb7d4f1987b238e18f1",
+      "fingerprint": "de21838606145ceb3c36e1cac1a5e277cb012283c13f47e417073d4a89f20f96",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2017-06-16",
@@ -235030,7 +235524,7 @@
           [
             "COMMENTS1",
             [],
-            "Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
+            "Senior member of Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115). Recruited for ISIL and instructed individuals to perpetrate terrorist acts via online video. Reportedly deceased in the summer of 2022. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals",
             []
           ],
           [
@@ -235079,7 +235573,7 @@
               [
                 "VALUE",
                 [],
-                "",
+                "2026-12-10",
                 []
               ]
             ]
@@ -235174,6 +235668,25 @@
             ]
           ],
           [
+            "INDIVIDUAL_ALIAS",
+            [],
+            "",
+            [
+              [
+                "QUALITY",
+                [],
+                "Good",
+                []
+              ],
+              [
+                "ALIAS_NAME",
+                [],
+                "Abu Obeida El Kefi",
+                []
+              ]
+            ]
+          ],
+          [
             "INDIVIDUAL_ADDRESS",
             [],
             "",
@@ -235250,6 +235763,31 @@
             ]
           ],
           [
+            "INDIVIDUAL_DOCUMENT",
+            [],
+            "",
+            [
+              [
+                "TYPE_OF_DOCUMENT",
+                [],
+                "Passport",
+                []
+              ],
+              [
+                "NUMBER",
+                [],
+                "R942354",
+                []
+              ],
+              [
+                "ISSUING_COUNTRY",
+                [],
+                "Tunisia",
+                []
+              ]
+            ]
+          ],
+          [
             "SORT_KEY",
             [],
             "",
@@ -235263,7 +235801,7 @@
           ]
         ]
       ],
-      "fingerprint": "fb642df98101073bc6da8f2fc6a4c7edfb183cdb411a32e512540c007dd0db36",
+      "fingerprint": "656d8458d38b7a8401af7ea39068dab2b98997cead095181f31662d94be05f92",
       "kind": "individual",
       "list_type": "Al-Qaida",
       "listed_on": "2021-12-29",
@@ -235296,6 +235834,11 @@
         {
           "kind": "alias",
           "name": "Achraf Ben Fathi Ben Mabrouk Guizani",
+          "weak": false
+        },
+        {
+          "kind": "alias",
+          "name": "Abu Obeida El Kefi",
           "weak": false
         }
       ],
@@ -306718,8 +307261,8 @@
       "reference": "YEi.012"
     }
   },
-  "raw_path": "data/raw/un/a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5.xml.gz",
+  "raw_path": "data/raw/un/dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199.xml.gz",
   "schema_version": 1,
-  "source_hash": "a631dc7eac010a8a00344ca2f8283877438238800afcb95371553f01891a45e5",
+  "source_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
   "source_url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
 }
