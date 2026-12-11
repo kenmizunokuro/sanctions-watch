@@ -3,12 +3,12 @@
   "current_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1796944168\"",
+      "etag": "W/\"1797019899\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 10 Dec 2026 23:09:28 GMT",
-      "raw_path": "data/raw/un/51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9.xml.gz",
-      "sha256": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
+      "last_modified": "Fri, 11 Dec 2026 20:11:39 GMT",
+      "raw_path": "data/raw/un/77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d.xml.gz",
+      "sha256": "77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128916,7 +128916,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-11T03:49:39Z",
+  "last_checked_at": "2026-12-11T20:22:18Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129114,13 +129114,6 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2078.doc.htm",
-        "publication_at": "2026-12-10T07:30:03Z",
-        "title": "‘We Broke Out of the Water Bubble’, Host Country Says, as Abu Dhabi Conference Ends With Cross-Border, Sector Plans to Create Water-Secure, Accessible World for All",
-        "url": "https://press.un.org/en/2026/envdev2078.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/envdev2079.doc.htm",
         "publication_at": "2026-12-10T07:30:05Z",
         "title": "Protecting Ecosystems, Investing in Disaster Prevention Crucial to Tackling Climate Change, Biodiversity Loss, Speakers Stress at Interactive Dialogue",
@@ -129174,14 +129167,21 @@
         "publication_at": "2026-12-10T20:46:15Z",
         "title": "As More Migrants Die or Go Missing despite Fewer Arrivals, Secretary-General Calls for Cooperation to Protect Lives, Uphold Rights in International Day Message",
         "url": "https://press.un.org/en/2026/sgsm23410.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16537",
+        "publication_at": "2026-12-10T23:03:17Z",
+        "title": "Security Council, 10293rd Meeting (AM) UNOCA",
+        "url": "https://press.un.org/en/blog/sc16537"
       }
     ],
-    "last_success_at": "2026-12-11T03:49:39Z",
-    "latest_publication_at": "2026-12-10T22:40:07Z",
-    "new_articles": 1,
-    "new_candidates": 1,
+    "last_success_at": "2026-12-11T20:22:18Z",
+    "latest_publication_at": "2026-12-10T23:03:17Z",
+    "new_articles": 0,
+    "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
+    "source_hash": "77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129500,6 +129500,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-11T03:49:39Z",
+  "xml_last_success_at": "2026-12-11T20:22:18Z",
   "xml_status": "review_required"
 }
