@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
+  "current_event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797019899\"",
+      "etag": "W/\"1797033863\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 11 Dec 2026 20:11:39 GMT",
-      "raw_path": "data/raw/un/77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d.xml.gz",
-      "sha256": "77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d",
+      "last_modified": "Sat, 12 Dec 2026 00:04:23 GMT",
+      "raw_path": "data/raw/un/35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640.xml.gz",
+      "sha256": "35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5719EDA61E29\"",
+      "etag": "\"0x8DF57E33414AE20\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Fri, 11 Dec 2026 00:01:38 GMT",
-      "raw_path": "data/raw/un/dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199.xml.gz",
-      "sha256": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
+      "last_modified": "Sat, 12 Dec 2026 00:02:25 GMT",
+      "raw_path": "data/raw/un/3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df.xml.gz",
+      "sha256": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96935,6 +96935,32 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [
+        "QDi.062",
+        "QDi.142",
+        "QDi.144",
+        "QDi.198",
+        "QDi.203",
+        "QDi.276",
+        "QDi.277",
+        "QDi.318",
+        "QDi.330",
+        "QDi.339",
+        "QDi.370",
+        "QDi.403",
+        "QDi.432"
+      ],
+      "detected_at": "2026-12-11T03:49:39Z",
+      "event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
+      "parent_event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
+      "removed": [],
+      "source_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128801,26 +128827,12 @@
         }
       ],
       "baseline": false,
-      "changed": [
-        "QDi.062",
-        "QDi.142",
-        "QDi.144",
-        "QDi.198",
-        "QDi.203",
-        "QDi.276",
-        "QDi.277",
-        "QDi.318",
-        "QDi.330",
-        "QDi.339",
-        "QDi.370",
-        "QDi.403",
-        "QDi.432"
-      ],
-      "detected_at": "2026-12-11T03:49:39Z",
-      "event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
-      "parent_event_id": "1fed0ac1ee061b55aa66774e1c8dd4753d5cc76229399b82cfacfef064c8260e",
+      "changed": [],
+      "detected_at": "2026-12-12T10:46:17Z",
+      "event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
+      "parent_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
       "removed": [],
-      "source_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
+      "source_hash": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128916,7 +128928,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-11T20:22:18Z",
+  "last_checked_at": "2026-12-12T10:46:17Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129092,6 +129104,23 @@
         },
         "source_hash": "51f57309feb9bedddb8d4efc1e1f69f5bce61e35e92eacefba184a16633070a9",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-12T10:46:17Z",
+        "event_id": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16536.doc.htm",
+          "publication_at": "2026-12-11T22:22:15Z",
+          "title": "Underscoring Need to Protect Civilians, Curb Weapons Flow into Sudan, Security Council Unanimously Adopts Resolution 2841 (2026) to Extend Sanctions Regime",
+          "url": "https://press.un.org/en/2026/sc16536.doc.htm"
+        },
+        "source_hash": "35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -129102,7 +129131,8 @@
       "https://press.un.org/en/2026/sc16516.doc.htm": "882142d7b0f1d994a692d2d2cd55ef953d2ddef58bac9d1536f9f09c4ce5ee03",
       "https://press.un.org/en/2026/sc16519.doc.htm": "597acd2086935d5a2f93e7d324f79d68914a731f9703bd48acb28c7c5b9876f2",
       "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8",
-      "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9"
+      "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9",
+      "https://press.un.org/en/2026/sc16536.doc.htm": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f"
     },
     "items": [
       {
@@ -129114,24 +129144,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2079.doc.htm",
-        "publication_at": "2026-12-10T07:30:05Z",
-        "title": "Protecting Ecosystems, Investing in Disaster Prevention Crucial to Tackling Climate Change, Biodiversity Loss, Speakers Stress at Interactive Dialogue",
-        "url": "https://press.un.org/en/2026/envdev2079.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/envdev2080.doc.htm",
-        "publication_at": "2026-12-10T07:30:06Z",
-        "title": "Conference Dialogue Weighs ‘House of Water’ as Standing Mechanism for Global Action",
-        "url": "https://press.un.org/en/2026/envdev2080.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16532.doc.htm",
-        "publication_at": "2026-12-10T16:34:39Z",
-        "title": "Security Council Discusses Preservation of Legacy, Essential Functions While Considering Future of International Criminal Tribunals Mechanism",
-        "url": "https://press.un.org/en/2026/sc16532.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261211.doc.htm",
+        "publication_at": "2026-12-11T20:45:27Z",
+        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261211.doc.htm"
       },
       {
         "candidate": false,
@@ -129141,13 +129157,6 @@
         "url": "https://press.un.org/en/2026/sc16533.doc.htm"
       },
       {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16534.doc.htm",
-        "publication_at": "2026-12-10T19:51:57Z",
-        "title": "Security Council 2653 Committee Concerning Haiti Receives Briefing from Representative of Government of Haiti",
-        "url": "https://press.un.org/en/2026/sc16534.doc.htm"
-      },
-      {
         "candidate": true,
         "guid": "https://press.un.org/en/2026/sc16535.doc.htm",
         "publication_at": "2026-12-10T22:40:07Z",
@@ -129155,11 +129164,18 @@
         "url": "https://press.un.org/en/2026/sc16535.doc.htm"
       },
       {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16536.doc.htm",
+        "publication_at": "2026-12-11T22:22:15Z",
+        "title": "Underscoring Need to Protect Civilians, Curb Weapons Flow into Sudan, Security Council Unanimously Adopts Resolution 2841 (2026) to Extend Sanctions Regime",
+        "url": "https://press.un.org/en/2026/sc16536.doc.htm"
+      },
+      {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23409.doc.htm",
-        "publication_at": "2026-12-10T20:03:25Z",
-        "title": "Accountability Helps United Nations Maintain Public Trust, Secretary-General Tells Oversight Committee Representatives",
-        "url": "https://press.un.org/en/2026/sgsm23409.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16537.doc.htm",
+        "publication_at": "2026-12-11T22:54:45Z",
+        "title": "Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears",
+        "url": "https://press.un.org/en/2026/sc16537.doc.htm"
       },
       {
         "candidate": false,
@@ -129170,27 +129186,41 @@
       },
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23411.doc.htm",
+        "publication_at": "2026-12-11T23:10:12Z",
+        "title": "Highlighting Continuing Foreign Domination, Colonialism, Secretary-General Urges Nations to Root Out Exploitation in World Today",
+        "url": "https://press.un.org/en/2026/sgsm23411.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/blog/sc16537",
         "publication_at": "2026-12-10T23:03:17Z",
         "title": "Security Council, 10293rd Meeting (AM) UNOCA",
         "url": "https://press.un.org/en/blog/sc16537"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16538",
+        "publication_at": "2026-12-10T23:08:18Z",
+        "title": "Security Council, 10294th Meeting (PM) Syria",
+        "url": "https://press.un.org/en/blog/sc16538"
       }
     ],
-    "last_success_at": "2026-12-11T20:22:18Z",
-    "latest_publication_at": "2026-12-10T23:03:17Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-12T10:46:17Z",
+    "latest_publication_at": "2026-12-11T23:10:12Z",
+    "new_articles": 1,
+    "new_candidates": 1,
     "revised_articles": 0,
-    "source_hash": "77672ce97fc4546f2523f48a782f60df513d6857698987b5de269fe31b6b242d",
+    "source_hash": "35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "8cb7f2d6947d1a1ca3e813b3436324c32a781f3990a75d21f133927537aa4cd1",
-  "snapshot_hash": "dd90c494410ab085d7f1fe0b6f9e0d86bee3a9e63d4bcc08b04a9cae2fe1d199",
-  "source_updated": "2026-12-11T00:00:05.405Z",
+  "snapshot_digest": "2c529f48550b7aa52c5ecba8509f636169d570c04910212f49f7350a14dc3021",
+  "snapshot_hash": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
+  "source_updated": "2026-12-12T00:00:03.979Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129500,6 +129530,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-11T20:22:18Z",
+  "xml_last_success_at": "2026-12-12T10:46:17Z",
   "xml_status": "review_required"
 }
