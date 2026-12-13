@@ -1,6 +1,6 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
+  "current_event_id": "9c435fb7ba5f770d431854908b093e9d35c2f6c5ec60b36cc80d76e39acbd347",
   "documents": {
     "press_rss": {
       "etag": "W/\"1797033863\"",
@@ -12,12 +12,12 @@
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF57E33414AE20\"",
+      "etag": "\"0x8DF58AC5718ECBA\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Sat, 12 Dec 2026 00:02:25 GMT",
-      "raw_path": "data/raw/un/3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df.xml.gz",
-      "sha256": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
+      "last_modified": "Sun, 13 Dec 2026 00:02:12 GMT",
+      "raw_path": "data/raw/un/27bee1d70921aa1d3624043705105ae4abd9cc3fea89ec6172d06a6ee2976553.xml.gz",
+      "sha256": "27bee1d70921aa1d3624043705105ae4abd9cc3fea89ec6172d06a6ee2976553",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96961,6 +96961,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-12T10:46:17Z",
+      "event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
+      "parent_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
+      "removed": [],
+      "source_hash": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128828,11 +128840,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-12T10:46:17Z",
-      "event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
-      "parent_event_id": "4fd868cf63be8d76be2204c39cdf15ce8c400e06207214fd4feb4c6063c32b4b",
+      "detected_at": "2026-12-13T02:33:27Z",
+      "event_id": "9c435fb7ba5f770d431854908b093e9d35c2f6c5ec60b36cc80d76e39acbd347",
+      "parent_event_id": "53da378e2e6f462c0809890fadd72631121e23f7ad5b65fa6a22e253c6c55e67",
       "removed": [],
-      "source_hash": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
+      "source_hash": "27bee1d70921aa1d3624043705105ae4abd9cc3fea89ec6172d06a6ee2976553",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128928,7 +128940,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-12T10:46:17Z",
+  "last_checked_at": "2026-12-13T02:33:27Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129206,10 +129218,10 @@
         "url": "https://press.un.org/en/blog/sc16538"
       }
     ],
-    "last_success_at": "2026-12-12T10:46:17Z",
+    "last_success_at": "2026-12-13T02:33:27Z",
     "latest_publication_at": "2026-12-11T23:10:12Z",
-    "new_articles": 1,
-    "new_candidates": 1,
+    "new_articles": 0,
+    "new_candidates": 0,
     "revised_articles": 0,
     "source_hash": "35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640",
     "stale": false,
@@ -129218,9 +129230,9 @@
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "2c529f48550b7aa52c5ecba8509f636169d570c04910212f49f7350a14dc3021",
-  "snapshot_hash": "3f1a89f652b4460a327da575e45d5cde364dda9b3209cc2373f13e2720ec90df",
-  "source_updated": "2026-12-12T00:00:03.979Z",
+  "snapshot_digest": "ebe1c109ab59cc7f1926025fc60602c77f7a35a5aedaeae5c920316fad0b1028",
+  "snapshot_hash": "27bee1d70921aa1d3624043705105ae4abd9cc3fea89ec6172d06a6ee2976553",
+  "source_updated": "2026-12-13T00:00:05.659Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129530,6 +129542,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-12T10:46:17Z",
+  "xml_last_success_at": "2026-12-13T02:33:27Z",
   "xml_status": "review_required"
 }
