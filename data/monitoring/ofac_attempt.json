@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-14T19:05:44Z",
-  "finished_at": "2026-12-14T19:05:51Z",
+  "started_at": "2026-12-14T20:37:46Z",
+  "finished_at": "2026-12-14T20:37:55Z",
   "outcome": "success",
   "exit_code": 0,
   "sources": [
     "ofac"
   ],
-  "run_id": "49367103642",
+  "run_id": "49385538030",
   "run_attempt": "1",
-  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/49367103642"
+  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/49385538030"
 }
