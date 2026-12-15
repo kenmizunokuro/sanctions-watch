@@ -1,4 +1,14 @@
 検知日時,出所,種別,受取人名,変更前,変更後
+2026-12-16 00:35:47,OFAC,追加,"LEAP SOMNANG SECURITY CO., LTD.",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,Sophat Ban,,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,Kimleap Phat,,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"SECURITY RESPONSE CAMBODIA CO., LTD.",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"BEST CAMBODIA SECURITY SERVICE CO., LTD.",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"ZD SECURITY CO., LTD.",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"DARA SECURITY SERVICE CO., LTD.",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,Laos Mobile Communications Sole Co Ltd,,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"SOPHAT, Ban",,制裁リスト（OFAC：SDN）
+2026-12-16 00:35:47,OFAC,追加,"KIMLEAP, Phat",,制裁リスト（OFAC：SDN）
 2026-12-14 11:00:53,OFAC,掲載終了,3NOD DIGITAL HONG KONG LIMITED,制裁リスト（OFAC：SDN）,制裁リスト
 2026-12-14 11:00:53,OFAC,掲載終了,ABD EL-RAHMAN Suhayl Salim,制裁リスト（OFAC：SDN）,制裁リスト
 2026-12-14 11:00:53,OFAC,掲載終了,ABDURAHAMAN Suhayl,制裁リスト（OFAC：SDN）,制裁リスト
@@ -5741,13 +5751,3 @@ OFAC船名履歴: NEDAS → ESPERANZA（2026-11-05公表時点）。旧名を保
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,JAVED Nasir,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,JAVED Qari Naser,,制裁リスト（OFAC：SDN）
 2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,JAVAID Nasir,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AZIZ Mohammad Yahya,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUJAHID Muhammad Yahya,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUJAHID Yahya,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,MUJAHID Mohammed Yahya,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HAMID Mustafa Muhammad 'Atiya,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,ATIYA Mustafa,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-MISRI Abu Walid,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,AL-MASRI Abu al-Walid,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,HAMID Mustafa,,制裁リスト（OFAC：SDN）
-2026-09-04 10:26:50,OFAC,初回同期（Advanced XML）,BIN LADEN Sad,,制裁リスト（OFAC：SDN）

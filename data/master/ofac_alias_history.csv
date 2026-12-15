@@ -78409,8 +78409,11 @@ SDN,59317,ALLIED CHARTERING S.A.,alliedcharterings.a.,1796743599387,179674359938
 SDN,59317,Allied Chartering S.A.,alliedcharterings.a.,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
 SDN,59318,"KUZNETSOV, Oleksii",oleksiikuznetsov,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59318,Kuznetsov Oleksii,kuznetsovoleksii,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59321,"LEAP SOMNANG SECURITY CO., LTD.","leapsomnangsecurityco.,ltd.",1797348929881,1797348929881,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,59322,"ROMANOVSCAIA, Ludmila",ludmilaromanovscaia,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59322,Romanovscaia Ludmila,romanovscaialudmila,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59323,"SOPHAT, Ban",bansophat,1797348929881,1797348929881,1,1,classic_csv,0,0
+SDN,59323,Sophat Ban,sophatban,1797348929881,1797348929881,1,1,advanced_xml_v3,1,0
 SDN,59325,MRK SHIPMANAGEMENT SRL,mrkshipmanagementsrl,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59325,MRK Shipmanagement SRL,mrkshipmanagementsrl,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
 SDN,59325,SOCIETATEA CU RĂSPUNDERE LIMITATĂ MRK SHIPMANAGEMENT,societateacurăspunderelimitatămrkshipmanagement,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
@@ -78421,6 +78424,8 @@ SDN,59326,Baransky Victor Sergeevich,baranskyvictorsergeevich,1796743599387,1796
 SDN,59326,Baransky Viktor Sergeevich,baranskyviktorsergeevich,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
 SDN,59326,Baranskyi Viktor,baranskyiviktor,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
 SDN,59326,Баранський Віктор,баранськийвіктор,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59327,"KIMLEAP, Phat",phatkimleap,1797348929881,1797348929881,1,1,classic_csv,0,0
+SDN,59327,Kimleap Phat,kimleapphat,1797348929881,1797348929881,1,1,advanced_xml_v3,1,0
 SDN,59328,EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.,equusmareshippingandtradingco.pte.ltd.,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59328,Equus Mare Shipping and Trading Co. PTE. LTD.,equusmareshippingandtradingco.pte.ltd.,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
 SDN,59329,"STERGIOPOULOS, Alexandros",alexandrosstergiopoulos,1796743599387,1796743599387,1,1,classic_csv,0,0
@@ -78430,6 +78435,7 @@ SDN,59330,ZOLOS MARITIME,zolosmaritime,1796743599387,1796743599387,1,1,classic_c
 SDN,59330,ZOLOS SHIPPING SRL,zolosshippingsrl,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59330,Zolos Maritime,zolosmaritime,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
 SDN,59330,Zolos Shipping SRL,zolosshippingsrl,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
+SDN,59331,"SECURITY RESPONSE CAMBODIA CO., LTD.","securityresponsecambodiaco.,ltd.",1797348929881,1797348929881,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,59332,"ROMANOVSCAIA, Alina",alinaromanovscaia,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59332,Romanovscaia Alina,romanovscaiaalina,1796743599387,1796743599387,1,1,advanced_xml_v3,0,0
 SDN,59332,"SAMSON, Alina",alinasamson,1796743599387,1796743599387,1,1,classic_csv,0,0
@@ -78439,6 +78445,8 @@ SDN,59334,Ocean Wind Shipping LTD,oceanwindshippingltd,1796743599387,17967435993
 SDN,59335,"FLOURIS, Ioannis",ioannisflouris,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59335,Flouris Ioannis,flourisioannis,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
 SDN,59335,Flouris John,flourisjohn,1796743599387,1796743599387,1,1,advanced_xml_v3,0,1
+SDN,59336,BCS,bcs,1797348929881,1797348929881,1,1,advanced_xml_v3,0,1
+SDN,59336,"BEST CAMBODIA SECURITY SERVICE CO., LTD.","bestcambodiasecurityserviceco.,ltd.",1797348929881,1797348929881,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,59338,"HAMED, Karim Mohamed Osman",karimmohamedosmanhamed,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59338,"HAMID, Karim Muhammad Uthman",karimmuhammaduthmanhamid,1796743599387,1796743599387,1,1,classic_csv,0,0
 SDN,59338,Hamed Karim Mohamed Osman,hamedkarimmohamedosman,1796743599387,1796743599387,1,1,advanced_xml_v3,1,0
@@ -78501,6 +78509,11 @@ SDN,59361,al-Qosi Ibrahim Ahmed Mahmoud,al-qosiibrahimahmedmahmoud,1796918880809
 SDN,59361,al-Sudani Abu Khubaib,al-sudaniabukhubaib,1796918880809,1796918880809,1,1,advanced_xml_v3,0,1
 SDN,59361,al-Sudani Khubayb,al-sudanikhubayb,1796918880809,1796918880809,1,1,advanced_xml_v3,0,1
 SDN,59361,القوصي إبراهيم أحمد محمود,القوصيإبراهيمأحمدمحمود,1796918880809,1796918880809,1,1,advanced_xml_v3,1,0
+SDN,59362,BIC SECURITY,bicsecurity,1797348929881,1797348929881,1,1,advanced_xml_v3,0,1
+SDN,59362,"ZD SECURITY CO., LTD.","zdsecurityco.,ltd.",1797348929881,1797348929881,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59363,"DARA SECURITY SERVICE CO., LTD.","darasecurityserviceco.,ltd.",1797348929881,1797348929881,1,1,advanced_xml_v3;classic_csv,1,0
+SDN,59396,LAOS MOBILE COMMUNICATIONS SOLE CO LTD,laosmobilecommunicationssolecoltd,1797348929881,1797348929881,1,1,classic_csv,0,0
+SDN,59396,Laos Mobile Communications Sole Co Ltd,laosmobilecommunicationssolecoltd,1797348929881,1797348929881,1,1,advanced_xml_v3,1,0
 SDN,621,CUBANATUR,cubanatur,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,622,CUBATABACO,cubatabaco,1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
 SDN,636,"CUMEXINT, S.A.","cumexint,s.a.",1788483946814,1788483946814,1,1,advanced_xml_v3;classic_csv,1,0
