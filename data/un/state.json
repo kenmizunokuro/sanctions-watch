@@ -3,12 +3,12 @@
   "current_event_id": "3834a1e3c7067882331bec7f60b215f2550ade95ef521824c9fd2c30e16848bc",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797298819\"",
+      "etag": "W/\"1797373090\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Tue, 15 Dec 2026 01:40:19 GMT",
-      "raw_path": "data/raw/un/8575f694815bd54534adb67c9be9d7393b7d2a713d971aebdea0b7ac069c7812.xml.gz",
-      "sha256": "8575f694815bd54534adb67c9be9d7393b7d2a713d971aebdea0b7ac069c7812",
+      "last_modified": "Tue, 15 Dec 2026 22:18:10 GMT",
+      "raw_path": "data/raw/un/786b320b5359e85fbed99cec98cccb165a24f8289ace535b785d826d99ee904f.xml.gz",
+      "sha256": "786b320b5359e85fbed99cec98cccb165a24f8289ace535b785d826d99ee904f",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128952,7 +128952,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-15T03:05:53Z",
+  "last_checked_at": "2026-12-15T23:04:09Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129145,6 +129145,23 @@
         },
         "source_hash": "35ed06a3fb00471b593376448dbe023cbeea1ea882373776330701bc153ee640",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-15T23:04:09Z",
+        "event_id": "7bc890fdb5a550f282613b0ec49fd9a1c3cf6086150b0b8fd09eae15b76bd02d",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16541.doc.htm",
+          "publication_at": "2026-12-15T18:01:50Z",
+          "title": "Highlighting Continued Weapons Trafficking, Violence in Haiti, Security Council Calls for Full Implementation of Arms Embargo, Updated Sanctions",
+          "url": "https://press.un.org/en/2026/sc16541.doc.htm"
+        },
+        "source_hash": "786b320b5359e85fbed99cec98cccb165a24f8289ace535b785d826d99ee904f",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -129156,15 +129173,16 @@
       "https://press.un.org/en/2026/sc16519.doc.htm": "597acd2086935d5a2f93e7d324f79d68914a731f9703bd48acb28c7c5b9876f2",
       "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8",
       "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9",
-      "https://press.un.org/en/2026/sc16536.doc.htm": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f"
+      "https://press.un.org/en/2026/sc16536.doc.htm": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f",
+      "https://press.un.org/en/2026/sc16541.doc.htm": "7bc890fdb5a550f282613b0ec49fd9a1c3cf6086150b0b8fd09eae15b76bd02d"
     },
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261214.doc.htm",
-        "publication_at": "2026-12-14T22:50:39Z",
+        "guid": "https://press.un.org/en/2026/db261215.doc.htm",
+        "publication_at": "2026-12-15T19:38:27Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261214.doc.htm"
+        "url": "https://press.un.org/en/2026/db261215.doc.htm"
       },
       {
         "candidate": false,
@@ -129175,38 +129193,24 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/gaab4528.doc.htm",
-        "publication_at": "2026-12-14T21:57:15Z",
-        "title": "Underscoring Need to Preserve Criminal Tribunals Archives, Fifth Committee Highlights Functions of Supervising Sentences, Witness Protection",
-        "url": "https://press.un.org/en/2026/gaab4528.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16540.doc.htm",
+        "publication_at": "2026-12-15T16:46:07Z",
+        "title": "Efforts to Eliminate Chemical Weapons in Syria Reinvigorated under New Government, Security Council Hears",
+        "url": "https://press.un.org/en/2026/sc16540.doc.htm"
+      },
+      {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16541.doc.htm",
+        "publication_at": "2026-12-15T18:01:50Z",
+        "title": "Highlighting Continued Weapons Trafficking, Violence in Haiti, Security Council Calls for Full Implementation of Arms Embargo, Updated Sanctions",
+        "url": "https://press.un.org/en/2026/sc16541.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/org1760.doc.htm",
-        "publication_at": "2026-12-14T18:28:24Z",
-        "title": "Independent Audit Advisory Committee Holds Seventy-Sixth Session, 7-9 December",
-        "url": "https://press.un.org/en/2026/org1760.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16538.doc.htm",
-        "publication_at": "2026-12-14T16:30:48Z",
-        "title": "Security Council Discusses Progress, Challenges in Changed Syria",
-        "url": "https://press.un.org/en/2026/sc16538.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16539.doc.htm",
-        "publication_at": "2026-12-14T22:45:56Z",
-        "title": "As Ukrainian Children Study Underground and Cities Face Winter Power Cuts, Security Council Hears Urgent Appeals for Peace",
-        "url": "https://press.un.org/en/2026/sc16539.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23412.doc.htm",
-        "publication_at": "2026-12-14T17:49:59Z",
-        "title": "Secretary-General Extends Condolences Following Explosions in Serbia",
-        "url": "https://press.un.org/en/2026/sgsm23412.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16542.doc.htm",
+        "publication_at": "2026-12-15T18:01:52Z",
+        "title": "Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council",
+        "url": "https://press.un.org/en/2026/sc16542.doc.htm"
       },
       {
         "candidate": false,
@@ -129217,25 +129221,39 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16539",
-        "publication_at": "2026-12-11T23:34:32Z",
-        "title": "Security Council, 10295th Meeting (AM) Ukraine",
-        "url": "https://press.un.org/en/blog/sc16539"
+        "guid": "https://press.un.org/en/2026/sgsm23414.doc.htm",
+        "publication_at": "2026-12-15T17:18:23Z",
+        "title": "Next Chapter of Digital Future Must Be Written Collectively, Secretary-General Urges Internet Governance Forum",
+        "url": "https://press.un.org/en/2026/sgsm23414.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16540",
-        "publication_at": "2026-12-11T23:59:23Z",
-        "title": "Security Council, 10296th Meeting (PM) Syria",
-        "url": "https://press.un.org/en/blog/sc16540"
+        "guid": "https://press.un.org/en/2026/sgt3483.doc.htm",
+        "publication_at": "2026-12-15T19:52:53Z",
+        "title": "Activities of Secretary-General in Doha, Qatar, 4-6 December",
+        "url": "https://press.un.org/en/2026/sgt3483.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16542",
+        "publication_at": "2026-12-15T03:58:43Z",
+        "title": "Security Council, 10298th Meeting (AM) Libya",
+        "url": "https://press.un.org/en/blog/sc16542"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16543",
+        "publication_at": "2026-12-15T19:22:44Z",
+        "title": "Security Council, 10299th Meeting (PM) Youth, Peace and Security",
+        "url": "https://press.un.org/en/blog/sc16543"
       }
     ],
-    "last_success_at": "2026-12-15T03:05:53Z",
-    "latest_publication_at": "2026-12-15T00:46:19Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-15T23:04:09Z",
+    "latest_publication_at": "2026-12-15T19:52:53Z",
+    "new_articles": 1,
+    "new_candidates": 1,
     "revised_articles": 0,
-    "source_hash": "8575f694815bd54534adb67c9be9d7393b7d2a713d971aebdea0b7ac069c7812",
+    "source_hash": "786b320b5359e85fbed99cec98cccb165a24f8289ace535b785d826d99ee904f",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129554,6 +129572,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-15T03:05:53Z",
+  "xml_last_success_at": "2026-12-15T23:04:09Z",
   "xml_status": "review_required"
 }
