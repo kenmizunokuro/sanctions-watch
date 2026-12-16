@@ -3,12 +3,12 @@
   "current_event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797381561\"",
+      "etag": "W/\"1797450692\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Wed, 16 Dec 2026 00:39:21 GMT",
-      "raw_path": "data/raw/un/83b3f8b4e831ddebc240d17f3b9cf9e53516b7f8de97256818d0547d82f94da4.xml.gz",
-      "sha256": "83b3f8b4e831ddebc240d17f3b9cf9e53516b7f8de97256818d0547d82f94da4",
+      "last_modified": "Wed, 16 Dec 2026 19:51:32 GMT",
+      "raw_path": "data/raw/un/dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40.xml.gz",
+      "sha256": "dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128964,7 +128964,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-16T10:17:51Z",
+  "last_checked_at": "2026-12-16T20:05:14Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129204,13 +129204,6 @@
         "url": "https://press.un.org/en/2026/gaab4529.doc.htm"
       },
       {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16540.doc.htm",
-        "publication_at": "2026-12-15T16:46:07Z",
-        "title": "Efforts to Eliminate Chemical Weapons in Syria Reinvigorated under New Government, Security Council Hears",
-        "url": "https://press.un.org/en/2026/sc16540.doc.htm"
-      },
-      {
         "candidate": true,
         "guid": "https://press.un.org/en/2026/sc16541.doc.htm",
         "publication_at": "2026-12-15T18:01:50Z",
@@ -129223,6 +129216,13 @@
         "publication_at": "2026-12-15T18:01:52Z",
         "title": "Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council",
         "url": "https://press.un.org/en/2026/sc16542.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16543.doc.htm",
+        "publication_at": "2026-12-16T16:25:12Z",
+        "title": "Commitments Made 11 Years Ago Must Be Implemented, Speakers Urge Security Council in Youth, Peace, Security Debate",
+        "url": "https://press.un.org/en/2026/sc16543.doc.htm"
       },
       {
         "candidate": false,
@@ -129247,25 +129247,25 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16542",
-        "publication_at": "2026-12-15T03:58:43Z",
-        "title": "Security Council, 10298th Meeting (AM) Libya",
-        "url": "https://press.un.org/en/blog/sc16542"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/blog/sc16543",
         "publication_at": "2026-12-15T19:22:44Z",
         "title": "Security Council, 10299th Meeting (PM) Youth, Peace and Security",
         "url": "https://press.un.org/en/blog/sc16543"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16544",
+        "publication_at": "2026-12-16T11:04:58Z",
+        "title": "Security Council, 10300th Meeting (AM & PM) Leadership and Partnerships to Prevent a Return to Conflict",
+        "url": "https://press.un.org/en/blog/sc16544"
       }
     ],
-    "last_success_at": "2026-12-16T10:17:51Z",
-    "latest_publication_at": "2026-12-16T00:33:23Z",
+    "last_success_at": "2026-12-16T20:05:14Z",
+    "latest_publication_at": "2026-12-16T16:25:12Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "83b3f8b4e831ddebc240d17f3b9cf9e53516b7f8de97256818d0547d82f94da4",
+    "source_hash": "dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129584,6 +129584,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-16T10:17:51Z",
+  "xml_last_success_at": "2026-12-16T20:05:14Z",
   "xml_status": "review_required"
 }
