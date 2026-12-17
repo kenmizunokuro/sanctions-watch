@@ -3,12 +3,12 @@
   "current_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797483387\"",
+      "etag": "W/\"1797508624\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 17 Dec 2026 04:56:27 GMT",
-      "raw_path": "data/raw/un/f556f83f3fd77992d1a1ab54316f670cd955703c51b22f78de313a094f695a29.xml.gz",
-      "sha256": "f556f83f3fd77992d1a1ab54316f670cd955703c51b22f78de313a094f695a29",
+      "last_modified": "Thu, 17 Dec 2026 11:57:04 GMT",
+      "raw_path": "data/raw/un/030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5.xml.gz",
+      "sha256": "030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128976,7 +128976,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-17T07:51:45Z",
+  "last_checked_at": "2026-12-17T14:47:10Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129252,13 +129252,6 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgt3484.doc.htm",
-        "publication_at": "2026-12-16T00:06:15Z",
-        "title": "Activities of Secretary-General in Jordan, 6-7 December",
-        "url": "https://press.un.org/en/2026/sgt3484.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/sgt3485.doc.htm",
         "publication_at": "2026-12-16T22:28:58Z",
         "title": "Activities of Secretary-General in United Arab Emirates, 7-9 December",
@@ -129270,14 +129263,21 @@
         "publication_at": "2026-12-16T11:04:58Z",
         "title": "Security Council, 10300th Meeting (AM & PM) Leadership and Partnerships to Prevent a Return to Conflict",
         "url": "https://press.un.org/en/blog/sc16544"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16545",
+        "publication_at": "2026-12-17T04:45:04Z",
+        "title": "Security Council, 10302nd Meeting (AM) Middle East, Palestine",
+        "url": "https://press.un.org/en/blog/sc16545"
       }
     ],
-    "last_success_at": "2026-12-17T07:51:45Z",
-    "latest_publication_at": "2026-12-17T04:26:42Z",
+    "last_success_at": "2026-12-17T14:47:10Z",
+    "latest_publication_at": "2026-12-17T04:45:04Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "f556f83f3fd77992d1a1ab54316f670cd955703c51b22f78de313a094f695a29",
+    "source_hash": "030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129596,6 +129596,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-17T07:51:45Z",
+  "xml_last_success_at": "2026-12-17T14:47:10Z",
   "xml_status": "review_required"
 }
