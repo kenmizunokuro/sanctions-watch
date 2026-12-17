@@ -3,12 +3,12 @@
   "current_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797535772\"",
+      "etag": "W/\"1797548189\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 17 Dec 2026 19:29:32 GMT",
-      "raw_path": "data/raw/un/debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3.xml.gz",
-      "sha256": "debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3",
+      "last_modified": "Thu, 17 Dec 2026 22:56:29 GMT",
+      "raw_path": "data/raw/un/069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3.xml.gz",
+      "sha256": "069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128976,7 +128976,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-17T19:34:16Z",
+  "last_checked_at": "2026-12-17T23:08:22Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129210,38 +129210,17 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/ga12819.doc.htm",
-        "publication_at": "2026-12-17T04:26:42Z",
-        "title": "General Assembly Adopts 25 Legal Committee Texts Alongside Resolution Continuing Investigation into Death of Dag Hammarskjöld",
-        "url": "https://press.un.org/en/2026/ga12819.doc.htm"
+        "guid": "https://press.un.org/en/2026/bio5652.doc.htm",
+        "publication_at": "2026-12-17T22:05:26Z",
+        "title": "New Permanent Observer for Asian-African Legal Consultative Organization Presents Letter of Appointment",
+        "url": "https://press.un.org/en/2026/bio5652.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/ga12828.doc.htm",
-        "publication_at": "2026-12-17T00:08:35Z",
-        "title": "General Assembly Condemns Femicide, Glorification of Nazism, Adopting 45 Third Committee Resolutions amid Divisions over Gender, Human Rights",
-        "url": "https://press.un.org/en/2026/ga12828.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/pi2339.doc.htm",
-        "publication_at": "2026-12-16T23:21:03Z",
-        "title": "UN80 Reforms Deliver Leaner Secretariat, Stronger Mandate Discipline and New Ways for UN System to Work Together",
-        "url": "https://press.un.org/en/2026/pi2339.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16543.doc.htm",
-        "publication_at": "2026-12-16T16:25:12Z",
-        "title": "Commitments Made 11 Years Ago Must Be Implemented, Speakers Urge Security Council in Youth, Peace, Security Debate",
-        "url": "https://press.un.org/en/2026/sc16543.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16544.doc.htm",
-        "publication_at": "2026-12-16T23:11:05Z",
-        "title": "Lasting Peace Requires Sustained Engagement beyond Peacekeeping Withdrawals, Speakers Tell Security Council",
-        "url": "https://press.un.org/en/2026/sc16544.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261217.doc.htm",
+        "publication_at": "2026-12-17T19:53:16Z",
+        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261217.doc.htm"
       },
       {
         "candidate": false,
@@ -129252,17 +129231,31 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23415.doc.htm",
-        "publication_at": "2026-12-16T21:49:15Z",
-        "title": "Press Conference by Secretary-General António Guterres at United Nations Headquarters",
-        "url": "https://press.un.org/en/2026/sgsm23415.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16547.doc.htm",
+        "publication_at": "2026-12-17T21:46:32Z",
+        "title": "Security Council Hails Outgoing Secretary-General António Guterres’ Contribution to International Peace amid Deep Instability, Adopting Resolution 2843 (2026)",
+        "url": "https://press.un.org/en/2026/sc16547.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgt3485.doc.htm",
-        "publication_at": "2026-12-16T22:28:58Z",
-        "title": "Activities of Secretary-General in United Arab Emirates, 7-9 December",
-        "url": "https://press.un.org/en/2026/sgt3485.doc.htm"
+        "guid": "https://press.un.org/en/2026/sgsm23416.doc.htm",
+        "publication_at": "2026-12-17T19:58:23Z",
+        "title": "Deeply Concerned by Sudan’s Deteriorating Security Situation, Escalating Tensions in Horn of Africa, Secretary-General Calls for Maximum Restraint",
+        "url": "https://press.un.org/en/2026/sgsm23416.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23417.doc.htm",
+        "publication_at": "2026-12-17T20:02:26Z",
+        "title": "Secretary-General Strongly Condemns Incident in Golan Killing Four Nepali Peacekeepers",
+        "url": "https://press.un.org/en/2026/sgsm23417.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23418.doc.htm",
+        "publication_at": "2026-12-17T22:54:42Z",
+        "title": "Past Decade Has Tested Security Council, Secretary-General Says, Emphasizing That Conflicts Have Multiplied, Become More Complex, Deadly",
+        "url": "https://press.un.org/en/2026/sgsm23418.doc.htm"
       },
       {
         "candidate": false,
@@ -129270,14 +129263,21 @@
         "publication_at": "2026-12-17T04:45:04Z",
         "title": "Security Council, 10302nd Meeting (AM) Middle East, Palestine",
         "url": "https://press.un.org/en/blog/sc16546"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16548",
+        "publication_at": "2026-12-17T19:35:35Z",
+        "title": "Security Council, 10304th Meeting (PM) Peace Operations",
+        "url": "https://press.un.org/en/blog/sc16548"
       }
     ],
-    "last_success_at": "2026-12-17T19:34:16Z",
-    "latest_publication_at": "2026-12-17T19:25:54Z",
+    "last_success_at": "2026-12-17T23:08:22Z",
+    "latest_publication_at": "2026-12-17T22:54:42Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3",
+    "source_hash": "069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129596,6 +129596,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-17T19:34:16Z",
+  "xml_last_success_at": "2026-12-17T23:08:22Z",
   "xml_status": "review_required"
 }
