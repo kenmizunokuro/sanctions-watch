@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
+  "current_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797450692\"",
+      "etag": "W/\"1797466457\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Wed, 16 Dec 2026 19:51:32 GMT",
-      "raw_path": "data/raw/un/dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40.xml.gz",
-      "sha256": "dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40",
+      "last_modified": "Thu, 17 Dec 2026 00:14:17 GMT",
+      "raw_path": "data/raw/un/9ec7f5fc8fe97ead124dffbe2198e403a6157585fd686bf08780c0c179a3628e.xml.gz",
+      "sha256": "9ec7f5fc8fe97ead124dffbe2198e403a6157585fd686bf08780c0c179a3628e",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5B07DD1A3F2A\"",
+      "etag": "\"0x8DF5BD105089CF6\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Wed, 16 Dec 2026 00:02:24 GMT",
-      "raw_path": "data/raw/un/8620d0946ac7168bedca8122af8466fbfb54bc20cb9ff76d23c7d0dbb0965f03.xml.gz",
-      "sha256": "8620d0946ac7168bedca8122af8466fbfb54bc20cb9ff76d23c7d0dbb0965f03",
+      "last_modified": "Thu, 17 Dec 2026 00:02:20 GMT",
+      "raw_path": "data/raw/un/61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1.xml.gz",
+      "sha256": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -96997,6 +96997,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-16T10:17:51Z",
+      "event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
+      "parent_event_id": "3834a1e3c7067882331bec7f60b215f2550ade95ef521824c9fd2c30e16848bc",
+      "removed": [],
+      "source_hash": "8620d0946ac7168bedca8122af8466fbfb54bc20cb9ff76d23c7d0dbb0965f03",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128864,11 +128876,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-16T10:17:51Z",
-      "event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
-      "parent_event_id": "3834a1e3c7067882331bec7f60b215f2550ade95ef521824c9fd2c30e16848bc",
+      "detected_at": "2026-12-17T01:29:35Z",
+      "event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
+      "parent_event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
       "removed": [],
-      "source_hash": "8620d0946ac7168bedca8122af8466fbfb54bc20cb9ff76d23c7d0dbb0965f03",
+      "source_hash": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128964,7 +128976,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-16T20:05:14Z",
+  "last_checked_at": "2026-12-17T01:29:35Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129191,31 +129203,24 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261215.doc.htm",
-        "publication_at": "2026-12-15T19:38:27Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261215.doc.htm"
+        "guid": "https://press.un.org/en/2026/ga12828.doc.htm",
+        "publication_at": "2026-12-17T00:08:35Z",
+        "title": "General Assembly Condemns Femicide, Glorification of Nazism, Adopting 45 Third Committee Resolutions amid Divisions over Gender, Human Rights",
+        "url": "https://press.un.org/en/2026/ga12828.doc.htm"
       },
       {
         "candidate": false,
         "guid": "https://press.un.org/en/2026/gaab4529.doc.htm",
         "publication_at": "2026-12-16T00:33:23Z",
-        "title": "While Highlighting Need for Sufficient Human Rights Funding, Fifth Committee also Rebukes Rights Council for Politicization, Never-ending Investigations",
+        "title": "While Highlighting Need for Sufficient Human Rights Funding, Fifth Committee also Rebukes Rights Council for Politicization, Never-Ending Investigations",
         "url": "https://press.un.org/en/2026/gaab4529.doc.htm"
       },
       {
-        "candidate": true,
-        "guid": "https://press.un.org/en/2026/sc16541.doc.htm",
-        "publication_at": "2026-12-15T18:01:50Z",
-        "title": "Highlighting Continued Weapons Trafficking, Violence in Haiti, Security Council Calls for Full Implementation of Arms Embargo, Updated Sanctions",
-        "url": "https://press.un.org/en/2026/sc16541.doc.htm"
-      },
-      {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16542.doc.htm",
-        "publication_at": "2026-12-15T18:01:52Z",
-        "title": "Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council",
-        "url": "https://press.un.org/en/2026/sc16542.doc.htm"
+        "guid": "https://press.un.org/en/2026/pi2339.doc.htm",
+        "publication_at": "2026-12-16T23:21:03Z",
+        "title": "UN80 Reforms Deliver Leaner Secretariat, Stronger Mandate Discipline and New Ways for UN System to Work Together",
+        "url": "https://press.un.org/en/2026/pi2339.doc.htm"
       },
       {
         "candidate": false,
@@ -129226,10 +129231,17 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23414.doc.htm",
-        "publication_at": "2026-12-15T17:18:23Z",
-        "title": "Next Chapter of Digital Future Must Be Written Collectively, Secretary-General Urges Internet Governance Forum",
-        "url": "https://press.un.org/en/2026/sgsm23414.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16544.doc.htm",
+        "publication_at": "2026-12-16T23:11:05Z",
+        "title": "Lasting Peace Requires Sustained Engagement beyond Peacekeeping Withdrawals, Speakers Tell Security Council",
+        "url": "https://press.un.org/en/2026/sc16544.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23415.doc.htm",
+        "publication_at": "2026-12-16T21:49:15Z",
+        "title": "Press Conference by Secretary-General António Guterres at United Nations Headquarters",
+        "url": "https://press.un.org/en/2026/sgsm23415.doc.htm"
       },
       {
         "candidate": false,
@@ -129247,10 +129259,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16543",
-        "publication_at": "2026-12-15T19:22:44Z",
-        "title": "Security Council, 10299th Meeting (PM) Youth, Peace and Security",
-        "url": "https://press.un.org/en/blog/sc16543"
+        "guid": "https://press.un.org/en/2026/sgt3485.doc.htm",
+        "publication_at": "2026-12-16T22:28:58Z",
+        "title": "Activities of Secretary-General in United Arab Emirates, 7-9 December",
+        "url": "https://press.un.org/en/2026/sgt3485.doc.htm"
       },
       {
         "candidate": false,
@@ -129260,21 +129272,21 @@
         "url": "https://press.un.org/en/blog/sc16544"
       }
     ],
-    "last_success_at": "2026-12-16T20:05:14Z",
-    "latest_publication_at": "2026-12-16T16:25:12Z",
+    "last_success_at": "2026-12-17T01:29:35Z",
+    "latest_publication_at": "2026-12-17T00:08:35Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "dfffefceb2d5f2f6883ef43f10e0035674dfdee4d792f71452fe6e210c016a40",
+    "source_hash": "9ec7f5fc8fe97ead124dffbe2198e403a6157585fd686bf08780c0c179a3628e",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "4d5770a01d53d0b7858e51c62c256bfaf993d626aed8df6ff0f79534a7644ec0",
-  "snapshot_hash": "8620d0946ac7168bedca8122af8466fbfb54bc20cb9ff76d23c7d0dbb0965f03",
-  "source_updated": "2026-12-16T00:00:02.458Z",
+  "snapshot_digest": "48d96cdfbff3ea55fb5d085830c1b3fdba741ef6e9829235bea5fd915430532b",
+  "snapshot_hash": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
+  "source_updated": "2026-12-17T00:00:03.694Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129584,6 +129596,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-16T20:05:14Z",
+  "xml_last_success_at": "2026-12-17T01:29:35Z",
   "xml_status": "review_required"
 }
