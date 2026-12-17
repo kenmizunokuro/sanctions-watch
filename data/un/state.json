@@ -3,12 +3,12 @@
   "current_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797508624\"",
+      "etag": "W/\"1797535772\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 17 Dec 2026 11:57:04 GMT",
-      "raw_path": "data/raw/un/030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5.xml.gz",
-      "sha256": "030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5",
+      "last_modified": "Thu, 17 Dec 2026 19:29:32 GMT",
+      "raw_path": "data/raw/un/debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3.xml.gz",
+      "sha256": "debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128976,7 +128976,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-17T14:47:10Z",
+  "last_checked_at": "2026-12-17T19:34:16Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129203,6 +129203,13 @@
     "items": [
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/bio5651.doc.htm",
+        "publication_at": "2026-12-17T18:46:39Z",
+        "title": "New Special Representative of INTERPOL Presents Letter of Appointment",
+        "url": "https://press.un.org/en/2026/bio5651.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/2026/ga12819.doc.htm",
         "publication_at": "2026-12-17T04:26:42Z",
         "title": "General Assembly Adopts 25 Legal Committee Texts Alongside Resolution Continuing Investigation into Death of Dag Hammarskjöld",
@@ -129214,13 +129221,6 @@
         "publication_at": "2026-12-17T00:08:35Z",
         "title": "General Assembly Condemns Femicide, Glorification of Nazism, Adopting 45 Third Committee Resolutions amid Divisions over Gender, Human Rights",
         "url": "https://press.un.org/en/2026/ga12828.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/gaab4529.doc.htm",
-        "publication_at": "2026-12-16T00:33:23Z",
-        "title": "While Highlighting Need for Sufficient Human Rights Funding, Fifth Committee also Rebukes Rights Council for Politicization, Never-Ending Investigations",
-        "url": "https://press.un.org/en/2026/gaab4529.doc.htm"
       },
       {
         "candidate": false,
@@ -129245,6 +129245,13 @@
       },
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16545.doc.htm",
+        "publication_at": "2026-12-17T19:25:54Z",
+        "title": "Security Council Renews United Nations Disengagement Observer Force Mandate as Delegates Demand Accountability for Deaths of Four Nepali Peacekeepers",
+        "url": "https://press.un.org/en/2026/sc16545.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/2026/sgsm23415.doc.htm",
         "publication_at": "2026-12-16T21:49:15Z",
         "title": "Press Conference by Secretary-General António Guterres at United Nations Headquarters",
@@ -129259,25 +129266,18 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16544",
-        "publication_at": "2026-12-16T11:04:58Z",
-        "title": "Security Council, 10300th Meeting (AM & PM) Leadership and Partnerships to Prevent a Return to Conflict",
-        "url": "https://press.un.org/en/blog/sc16544"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16545",
+        "guid": "https://press.un.org/en/blog/sc16546",
         "publication_at": "2026-12-17T04:45:04Z",
         "title": "Security Council, 10302nd Meeting (AM) Middle East, Palestine",
-        "url": "https://press.un.org/en/blog/sc16545"
+        "url": "https://press.un.org/en/blog/sc16546"
       }
     ],
-    "last_success_at": "2026-12-17T14:47:10Z",
-    "latest_publication_at": "2026-12-17T04:45:04Z",
+    "last_success_at": "2026-12-17T19:34:16Z",
+    "latest_publication_at": "2026-12-17T19:25:54Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "030b403b8d38061cc4b5a5094fd678529b3d8cdc2fe4d2218f1cfae019727ff5",
+    "source_hash": "debba1477d5342354170eb6327d2d4d2032df722fba79c8c71ecb42577be30f3",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129596,6 +129596,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-17T14:47:10Z",
+  "xml_last_success_at": "2026-12-17T19:34:16Z",
   "xml_status": "review_required"
 }
