@@ -1,53 +1,71 @@
 # 制裁リスト差分レポート
 
-## OFAC　追加 47 / 削除 0 / 変更 0
+## OFAC　追加 65 / 削除 0 / 変更 0
 
 ### 追加
-- `Whyms Khadaff Travaldo` — 制裁リスト（OFAC：SDN）
-- `Delancy Domonick Cordell` — 制裁リスト（OFAC：SDN）
-- `Ferguson Darren Arthur` — 制裁リスト（OFAC：SDN）
-- `Scavella Joshua McDonald` — 制裁リスト（OFAC：SDN）
-- `Davis Riccardo Adolphus` — 制裁リスト（OFAC：SDN）
-- `Symonette Prince Albert` — 制裁リスト（OFAC：SDN）
-- `Top Notch Builders Limited` — 制裁リスト（OFAC：SDN）
-- `Top Notch Builders and Heavy Equipment` — 制裁リスト（OFAC：SDN）
-- `PPP INVESTMENTS AND CONSTRUCTION CO. LTD` — 制裁リスト（OFAC：SDN）
-- `PPP INVESTMENTS & CONSTRUCTION CO. LTD` — 制裁リスト（OFAC：SDN）
-- `Hield Samson Robert` — 制裁リスト（OFAC：SDN）
-- `Bowe Alecia Shawjuan` — 制裁リスト（OFAC：SDN）
-- `BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW` — 制裁リスト（OFAC：SDN）
-- `BowePartners & Associates` — 制裁リスト（OFAC：SDN）
-- `BOWEPARTNERS & ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL & ATTORNEYS-AT-LAW` — 制裁リスト（OFAC：SDN）
-- `BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED` — 制裁リスト（OFAC：SDN）
-- `BOWEPARTNERS & ASSOCIATES CORPORATE SERVICES LIMITED` — 制裁リスト（OFAC：SDN）
-- `COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD` — 制裁リスト（OFAC：SDN）
-- `COMPLETE CONSTRUCTION INVESTMENT & DEVELOPMENT CO. LTD` — 制裁リスト（OFAC：SDN）
-- `Bowe Jr. Mario Alexander` — 制裁リスト（OFAC：SDN）
-- `Medina Marmolejo Ricardo` — 制裁リスト（OFAC：SDN）
-- `Oliver Elvis Elkana` — 制裁リスト（OFAC：SDN）
-- `Smith Pedro Vincent` — 制裁リスト（OFAC：SDN）
-- `Ellis Sheikh Vashon` — 制裁リスト（OFAC：SDN）
-- `Davidson Danny` — 制裁リスト（OFAC：SDN）
-- `Seymour Vandyke` — 制裁リスト（OFAC：SDN）
-- `Seymour Raleigh` — 制裁リスト（OFAC：SDN）
-- `Bassett Dwayne Andrew` — 制裁リスト（OFAC：SDN）
-- `C6-JET` — 制裁リスト（OFAC：SDN）
-- `K.W. PAVING LTD.` — 制裁リスト（OFAC：SDN）
-- `WHYMS, Khadaff Travaldo` — 制裁リスト（OFAC：SDN）
-- `DELANCY, Domonick Cordell` — 制裁リスト（OFAC：SDN）
-- `FERGUSON, Darren Arthur` — 制裁リスト（OFAC：SDN）
-- `SCAVELLA, Joshua McDonald` — 制裁リスト（OFAC：SDN）
-- `DAVIS, Riccardo Adolphus` — 制裁リスト（OFAC：SDN）
-- `SYMONETTE, Prince Albert` — 制裁リスト（OFAC：SDN）
-- `HIELD, Samson Robert` — 制裁リスト（OFAC：SDN）
-- `BOWE, Alecia Shawjuan` — 制裁リスト（OFAC：SDN）
-- `BOWE JR., Mario Alexander` — 制裁リスト（OFAC：SDN）
-- `MEDINA MARMOLEJO, Ricardo` — 制裁リスト（OFAC：SDN）
-- `OLIVER, Elvis Elkana` — 制裁リスト（OFAC：SDN）
-- `SMITH, Pedro Vincent` — 制裁リスト（OFAC：SDN）
-- `ELLIS, Sheikh Vashon` — 制裁リスト（OFAC：SDN）
-- `DAVIDSON, Danny` — 制裁リスト（OFAC：SDN）
-- `SEYMOUR, Vandyke` — 制裁リスト（OFAC：SDN）
-- `SEYMOUR, Raleigh` — 制裁リスト（OFAC：SDN）
-- `BASSETT, Dwayne Andrew` — 制裁リスト（OFAC：SDN）
+- `Gustavo Renan Roca Sanchez` — 制裁リスト（OFAC：SDN）
+- `Yuri Corona Chavez` — 制裁リスト（OFAC：SDN）
+- `Roy Luis Recio Carbajal` — 制裁リスト（OFAC：SDN）
+- `Iltaph Khaliq` — 制裁リスト（OFAC：SDN）
+- `Sociedad De Responsabilidad Limitada Multiserf` — 制裁リスト（OFAC：SDN）
+- `MULTISERF SRL` — 制裁リスト（OFAC：SDN）
+- `Multiserf Trade SA` — 制裁リスト（OFAC：SDN）
+- `Leonor de los Dolores Estrada Jimenez` — 制裁リスト（OFAC：SDN）
+- `Interaudit SA` — 制裁リスト（OFAC：SDN）
+- `Consultoria Economica Canec SA` — 制裁リスト（OFAC：SDN）
+- `Consultoria Economica Cienfuegos SA` — 制裁リスト（OFAC：SDN）
+- `Centro Internacional De La Habana SA` — 制裁リスト（OFAC：SDN）
+- `Empresa Mecanica De Transformado Del Acero` — 制裁リスト（OFAC：SDN）
+- `Empresa De Producciones Mecanicas Fabric Aguilar Noriega` — 制裁リスト（OFAC：SDN）
+- `Empresa Planta Mecanica` — 制裁リスト（OFAC：SDN）
+- `SOCIEDAD MERCANTIL ALBUS SA` — 制裁リスト（OFAC：SDN）
+- `Sumai SA` — 制裁リスト（OFAC：SDN）
+- `Shanghai Breeze Shipping Co Ltd` — 制裁リスト（OFAC：SDN）
+- `Aacen Shipping Agencies Private Limited` — 制裁リスト（OFAC：SDN）
+- `KRISHNAMURTHI Gangaikondan Ramasubramaniyan` — 制裁リスト（OFAC：SDN）
+- `Maniac Murder Cult` — 制裁リスト（OFAC：SDN）
+- `Maniacs Murder Cult` — 制裁リスト（OFAC：SDN）
+- `Maniacs: Cult of Killing` — 制裁リスト（OFAC：SDN）
+- `U M KHONA AND CO` — 制裁リスト（OFAC：SDN）
+- `U M Khona and Company` — 制裁リスト（OFAC：SDN）
+- `U M Khona & Co` — 制裁リスト（OFAC：SDN）
+- `Umershi Manshi Khona And Co` — 制裁リスト（OFAC：SDN）
+- `Lapsia Harsh Jayant` — 制裁リスト（OFAC：SDN）
+- `Lapsia Jayant Laxmichand` — 制裁リスト（OFAC：SDN）
+- `Lapsiaa Jayyant` — 制裁リスト（OFAC：SDN）
+- `Lapsia Jayyant` — 制裁リスト（OFAC：SDN）
+- `SARMAYEH BONYAN FARAD COMPANY` — 制裁リスト（OFAC：SDN）
+- `شرکت سرمایه بنیان فاراد` — 制裁リスト（OFAC：SDN）
+- `BHD DIS TICARET ANONIM SIRKETI` — 制裁リスト（OFAC：SDN）
+- `BHD DIŞ TİCARET ANONİM ŞİRKETI` — 制裁リスト（OFAC：SDN）
+- `ARYA POLIMER NIKAN MEHR CO` — 制裁リスト（OFAC：SDN）
+- `شرکت آریا پلیمر نیکان مهر` — 制裁リスト（OFAC：SDN）
+- `Arya Polymer Nikan Mehr Co.` — 制裁リスト（OFAC：SDN）
+- `EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI` — 制裁リスト（OFAC：SDN）
+- `Ekonet Tekstil Ve Ambalaj Sanayi Ti̇caret Anonim şi̇rketi̇` — 制裁リスト（OFAC：SDN）
+- `GULYUVA Kadir Fikret` — 制裁リスト（OFAC：SDN）
+- `GÜLYUVA Kadir Fikret` — 制裁リスト（OFAC：SDN）
+- `QAA ALBAHAR MARINE SERVICES` — 制裁リスト（OFAC：SDN）
+- `GAS CONCEPT` — 制裁リスト（OFAC：SDN）
+- `SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI` — 制裁リスト（OFAC：SDN）
+- `Sonic Petrokimya Ürünleri Sanayi Ve Dis Ticaret Limited Şi̇rketi̇` — 制裁リスト（OFAC：SDN）
+- `Sonic Petrochemical Products Industry and Foreign Trade Limited Company` — 制裁リスト（OFAC：SDN）
+- `AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI` — 制裁リスト（OFAC：SDN）
+- `AGS PARAFİN SANAYİ VE TİCARET ANONİM ŞİRKETİ` — 制裁リスト（OFAC：SDN）
+- `AGS PARAFIN SAN VE TIC. A.S.` — 制裁リスト（OFAC：SDN）
+- `BRIDGE ALNAHDAH UNITED INVESTMENT` — 制裁リスト（OFAC：SDN）
+- `جسر النهضة المتحد للاستثمار` — 制裁リスト（OFAC：SDN）
+- `BRIDGE AL NAHDAH UNITED INVESTMENT LLC` — 制裁リスト（OFAC：SDN）
+- `SALAM AND CO` — 制裁リスト（OFAC：SDN）
+- `SALAM & CO` — 制裁リスト（OFAC：SDN）
+- `EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE` — 制裁リスト（OFAC：SDN）
+- `EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE CAPITAN JESUS SUAREZ GAYOL` — 制裁リスト（OFAC：SDN）
+- `EPEP OCCIDENTE` — 制裁リスト（OFAC：SDN）
+- `WESTERN OIL DRILLING AND EXTRACTION COMPANY` — 制裁リスト（OFAC：SDN）
+- `KRISHNAMURTHI, Gangaikondan Ramasubramaniyan` — 制裁リスト（OFAC：SDN）
+- `LAPSIA, Harsh Jayant` — 制裁リスト（OFAC：SDN）
+- `LAPSIA, Jayant Laxmichand` — 制裁リスト（OFAC：SDN）
+- `GULYUVA, Kadir Fikret` — 制裁リスト（OFAC：SDN）
+- `LAPSIAA, Jayyant` — 制裁リスト（OFAC：SDN）
+- `LAPSIA, Jayyant` — 制裁リスト（OFAC：SDN）
 
