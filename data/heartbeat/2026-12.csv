@@ -729,3 +729,5 @@ checked_at,source,status,content_hash,source_updated,record_count,raw_path
 2026-12-17T22:57:41Z,ofac_cons,unchanged,599771b4fb7363f5f0be0009372bbe23f2e3d39a361ad7d624564656c9c407a0,"Wed, 04 Nov 2026 17:33:12 GMT",3396,
 2026-12-17T23:08:22Z,un_xml,review_required,61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1,2026-12-17T00:00:03.694Z,1008,
 2026-12-17T23:08:22Z,un_press,error,,,0,
+2026-12-18T00:27:14Z,ofac_sdn,review_required,9322fbfb04e7a00224d2a44f085973db206a6d8896a463e226b6b5ffd3ebbfd6,"Thu, 17 Dec 2026 19:33:13 GMT",90192,
+2026-12-18T00:27:14Z,ofac_cons,unchanged,599771b4fb7363f5f0be0009372bbe23f2e3d39a361ad7d624564656c9c407a0,"Wed, 04 Nov 2026 17:33:12 GMT",3396,
