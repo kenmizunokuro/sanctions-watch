@@ -3,12 +3,12 @@
   "current_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797570561\"",
+      "etag": "W/\"1797623354\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 18 Dec 2026 05:09:21 GMT",
-      "raw_path": "data/raw/un/789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939.xml.gz",
-      "sha256": "789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939",
+      "last_modified": "Fri, 18 Dec 2026 19:49:14 GMT",
+      "raw_path": "data/raw/un/9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01.xml.gz",
+      "sha256": "9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128988,7 +128988,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-18T15:23:19Z",
+  "last_checked_at": "2026-12-18T20:00:14Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129222,24 +129222,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261217.doc.htm",
-        "publication_at": "2026-12-17T19:53:16Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261217.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/ga12820.doc.htm",
         "publication_at": "2026-12-18T04:10:33Z",
         "title": "Taking Up Second Committee Reports, General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
         "url": "https://press.un.org/en/2026/ga12820.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16545.doc.htm",
-        "publication_at": "2026-12-17T19:25:54Z",
-        "title": "Security Council Renews United Nations Disengagement Observer Force Mandate as Delegates Demand Accountability for Deaths of Four Nepali Peacekeepers",
-        "url": "https://press.un.org/en/2026/sc16545.doc.htm"
       },
       {
         "candidate": false,
@@ -129257,10 +129243,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23416.doc.htm",
-        "publication_at": "2026-12-17T19:58:23Z",
-        "title": "Deeply Concerned by Sudan’s Deteriorating Security Situation, Escalating Tensions in Horn of Africa, Secretary-General Calls for Maximum Restraint",
-        "url": "https://press.un.org/en/2026/sgsm23416.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16548.doc.htm",
+        "publication_at": "2026-12-18T16:46:07Z",
+        "title": "Security Council Must Stand with Peacekeepers, Speakers Stress in Wake of Deadly Golan Incident",
+        "url": "https://press.un.org/en/2026/sc16548.doc.htm"
       },
       {
         "candidate": false,
@@ -129278,18 +129264,32 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16548",
-        "publication_at": "2026-12-17T19:35:35Z",
-        "title": "Security Council, 10304th Meeting (PM) Peace Operations",
-        "url": "https://press.un.org/en/blog/sc16548"
+        "guid": "https://press.un.org/en/2026/sgsm23419.doc.htm",
+        "publication_at": "2026-12-18T15:56:41Z",
+        "title": "Japan’s Commitment to Peace, Human Security Enriches United Nations, Secretary-General Says, Marking 70 Years of Cooperation",
+        "url": "https://press.un.org/en/2026/sgsm23419.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+        "publication_at": "2026-12-18T18:05:35Z",
+        "title": "Continue Reforming United Nations to Ensure it Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative",
+        "url": "https://press.un.org/en/2026/sgsm23420.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23421.doc.htm",
+        "publication_at": "2026-12-18T17:47:47Z",
+        "title": "Be Ready for Next Outbreak by Implementing Pandemic Agreement, Investing in Strong, Resilient Health Systems, Secretary-General Observance Message Urges",
+        "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-18T15:23:19Z",
-    "latest_publication_at": "2026-12-18T04:10:33Z",
+    "last_success_at": "2026-12-18T20:00:14Z",
+    "latest_publication_at": "2026-12-18T18:05:35Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939",
+    "source_hash": "9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129608,6 +129608,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-18T15:23:19Z",
+  "xml_last_success_at": "2026-12-18T20:00:14Z",
   "xml_status": "review_required"
 }
