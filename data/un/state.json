@@ -3,12 +3,12 @@
   "current_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797623354\"",
+      "etag": "W/\"1797635872\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 18 Dec 2026 19:49:14 GMT",
-      "raw_path": "data/raw/un/9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01.xml.gz",
-      "sha256": "9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01",
+      "last_modified": "Fri, 18 Dec 2026 23:17:52 GMT",
+      "raw_path": "data/raw/un/1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432.xml.gz",
+      "sha256": "1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128988,7 +128988,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-18T20:00:14Z",
+  "last_checked_at": "2026-12-18T23:29:11Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129236,13 +129236,6 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16547.doc.htm",
-        "publication_at": "2026-12-17T21:46:32Z",
-        "title": "Security Council Hails Outgoing Secretary-General António Guterres’ Contribution to International Peace amid Deep Instability, Adopting Resolution 2843 (2026)",
-        "url": "https://press.un.org/en/2026/sc16547.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/sc16548.doc.htm",
         "publication_at": "2026-12-18T16:46:07Z",
         "title": "Security Council Must Stand with Peacekeepers, Speakers Stress in Wake of Deadly Golan Incident",
@@ -129250,10 +129243,17 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23417.doc.htm",
-        "publication_at": "2026-12-17T20:02:26Z",
-        "title": "Secretary-General Strongly Condemns Incident in Golan Killing Four Nepali Peacekeepers",
-        "url": "https://press.un.org/en/2026/sgsm23417.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16549.doc.htm",
+        "publication_at": "2026-12-18T21:29:50Z",
+        "title": "Adopting Resolution 2844 (2026), Security Council Authorizes United Nations Interim Force in Lebanon to Carry Out More Tasks during Its Drawdown, Withdrawal",
+        "url": "https://press.un.org/en/2026/sc16549.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16550.doc.htm",
+        "publication_at": "2026-12-18T23:16:37Z",
+        "title": "Unanimously Adopting Resolution 2845 (2026), Security Council Renews Mandate of Stabilization Mission in Democratic Republic of Congo",
+        "url": "https://press.un.org/en/2026/sc16550.doc.htm"
       },
       {
         "candidate": false,
@@ -129273,7 +129273,7 @@
         "candidate": false,
         "guid": "https://press.un.org/en/2026/sgsm23420.doc.htm",
         "publication_at": "2026-12-18T18:05:35Z",
-        "title": "Continue Reforming United Nations to Ensure it Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative",
+        "title": "Continue Reforming United Nations to Ensure It Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative",
         "url": "https://press.un.org/en/2026/sgsm23420.doc.htm"
       },
       {
@@ -129284,12 +129284,12 @@
         "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-18T20:00:14Z",
-    "latest_publication_at": "2026-12-18T18:05:35Z",
+    "last_success_at": "2026-12-18T23:29:11Z",
+    "latest_publication_at": "2026-12-18T23:16:37Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "9a45fda2702edc5908adf075473f4d5ab173bd0585362d9022af2c3ca6fc8e01",
+    "source_hash": "1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129608,6 +129608,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-18T20:00:14Z",
+  "xml_last_success_at": "2026-12-18T23:29:11Z",
   "xml_status": "review_required"
 }
