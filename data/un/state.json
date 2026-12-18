@@ -3,12 +3,12 @@
   "current_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797553096\"",
+      "etag": "W/\"1797570561\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 18 Dec 2026 00:18:16 GMT",
-      "raw_path": "data/raw/un/4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3.xml.gz",
-      "sha256": "4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3",
+      "last_modified": "Fri, 18 Dec 2026 05:09:21 GMT",
+      "raw_path": "data/raw/un/789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939.xml.gz",
+      "sha256": "789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -128988,7 +128988,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-18T02:19:09Z",
+  "last_checked_at": "2026-12-18T08:36:47Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129215,13 +129215,6 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/bio5651.doc.htm",
-        "publication_at": "2026-12-17T18:46:39Z",
-        "title": "New Special Representative of INTERPOL Presents Letter of Appointment",
-        "url": "https://press.un.org/en/2026/bio5651.doc.htm"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/2026/bio5652.doc.htm",
         "publication_at": "2026-12-17T22:05:26Z",
         "title": "New Permanent Observer for Asian-African Legal Consultative Organization Presents Letter of Appointment",
@@ -129233,6 +129226,13 @@
         "publication_at": "2026-12-17T19:53:16Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
         "url": "https://press.un.org/en/2026/db261217.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/ga12820.doc.htm",
+        "publication_at": "2026-12-18T04:10:33Z",
+        "title": "Taking Up Second Committee Reports, General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
+        "url": "https://press.un.org/en/2026/ga12820.doc.htm"
       },
       {
         "candidate": false,
@@ -129284,12 +129284,12 @@
         "url": "https://press.un.org/en/blog/sc16548"
       }
     ],
-    "last_success_at": "2026-12-18T02:19:09Z",
-    "latest_publication_at": "2026-12-18T00:10:40Z",
+    "last_success_at": "2026-12-18T08:36:47Z",
+    "latest_publication_at": "2026-12-18T04:10:33Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3",
+    "source_hash": "789348184dce2a10c867a78e9bca319debfd6d387531d973111517c11ba4c939",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129608,6 +129608,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-18T02:19:09Z",
+  "xml_last_success_at": "2026-12-18T08:36:47Z",
   "xml_status": "review_required"
 }
