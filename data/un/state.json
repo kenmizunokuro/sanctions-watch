@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
+  "current_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797548189\"",
+      "etag": "W/\"1797553096\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Thu, 17 Dec 2026 22:56:29 GMT",
-      "raw_path": "data/raw/un/069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3.xml.gz",
-      "sha256": "069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3",
+      "last_modified": "Fri, 18 Dec 2026 00:18:16 GMT",
+      "raw_path": "data/raw/un/4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3.xml.gz",
+      "sha256": "4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5BD105089CF6\"",
+      "etag": "\"0x8DF5C9A33F72FF5\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Thu, 17 Dec 2026 00:02:20 GMT",
-      "raw_path": "data/raw/un/61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1.xml.gz",
-      "sha256": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
+      "last_modified": "Fri, 18 Dec 2026 00:02:27 GMT",
+      "raw_path": "data/raw/un/4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625.xml.gz",
+      "sha256": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -97009,6 +97009,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-17T01:29:35Z",
+      "event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
+      "parent_event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
+      "removed": [],
+      "source_hash": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128876,11 +128888,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-17T01:29:35Z",
-      "event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
-      "parent_event_id": "8de9556dc1b4f1bfe80948f60d01da29b61c1684e44547878fb84f048a67b2ec",
+      "detected_at": "2026-12-18T02:19:09Z",
+      "event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
+      "parent_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
       "removed": [],
-      "source_hash": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
+      "source_hash": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128976,7 +128988,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-17T23:08:22Z",
+  "last_checked_at": "2026-12-18T02:19:09Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129231,6 +129243,13 @@
       },
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16546.doc.htm",
+        "publication_at": "2026-12-18T00:10:40Z",
+        "title": "With West Bank Settlements Expanding, Two-State Solution under Constant Threat, Council Emphasizes Need to Fully Implement Historic Resolution",
+        "url": "https://press.un.org/en/2026/sc16546.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/2026/sc16547.doc.htm",
         "publication_at": "2026-12-17T21:46:32Z",
         "title": "Security Council Hails Outgoing Secretary-General António Guterres’ Contribution to International Peace amid Deep Instability, Adopting Resolution 2843 (2026)",
@@ -129259,34 +129278,27 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16546",
-        "publication_at": "2026-12-17T04:45:04Z",
-        "title": "Security Council, 10302nd Meeting (AM) Middle East, Palestine",
-        "url": "https://press.un.org/en/blog/sc16546"
-      },
-      {
-        "candidate": false,
         "guid": "https://press.un.org/en/blog/sc16548",
         "publication_at": "2026-12-17T19:35:35Z",
         "title": "Security Council, 10304th Meeting (PM) Peace Operations",
         "url": "https://press.un.org/en/blog/sc16548"
       }
     ],
-    "last_success_at": "2026-12-17T23:08:22Z",
-    "latest_publication_at": "2026-12-17T22:54:42Z",
+    "last_success_at": "2026-12-18T02:19:09Z",
+    "latest_publication_at": "2026-12-18T00:10:40Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "069a9779139f8abeb6cb6840ad809df600376e8f57d05fd7897391d8062c54f3",
+    "source_hash": "4bc5a1a8dda6705b2b45ae7e63a463ae376b55c29c6229ad481f0f46e41f7df3",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "48d96cdfbff3ea55fb5d085830c1b3fdba741ef6e9829235bea5fd915430532b",
-  "snapshot_hash": "61018950743d1870e332b27f4cc780d3ee58b18e6776c04cc063c30e565d09d1",
-  "source_updated": "2026-12-17T00:00:03.694Z",
+  "snapshot_digest": "f44647a7e32897286eba224309d7b8c07793e8d561980606a7fc19415554ba1f",
+  "snapshot_hash": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
+  "source_updated": "2026-12-18T00:00:06.722Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129596,6 +129608,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-17T23:08:22Z",
+  "xml_last_success_at": "2026-12-18T02:19:09Z",
   "xml_status": "review_required"
 }
