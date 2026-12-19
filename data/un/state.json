@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
+  "current_event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797635872\"",
+      "etag": "W/\"1797637692\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Fri, 18 Dec 2026 23:17:52 GMT",
-      "raw_path": "data/raw/un/1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432.xml.gz",
-      "sha256": "1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432",
+      "last_modified": "Fri, 18 Dec 2026 23:48:12 GMT",
+      "raw_path": "data/raw/un/3b2217c8e1c33ffd77fcc330a2a8f7daf422056541cbaf58809f900ecf3d04e6.xml.gz",
+      "sha256": "3b2217c8e1c33ffd77fcc330a2a8f7daf422056541cbaf58809f900ecf3d04e6",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5C9A33F72FF5\"",
+      "etag": "\"0x8DF5D6361289BE1\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Fri, 18 Dec 2026 00:02:27 GMT",
-      "raw_path": "data/raw/un/4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625.xml.gz",
-      "sha256": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
+      "last_modified": "Sat, 19 Dec 2026 00:02:32 GMT",
+      "raw_path": "data/raw/un/988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c.xml.gz",
+      "sha256": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -97021,6 +97021,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-18T02:19:09Z",
+      "event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
+      "parent_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
+      "removed": [],
+      "source_hash": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128888,11 +128900,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-18T02:19:09Z",
-      "event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
-      "parent_event_id": "076f1371eacc4478f82320a229fea0d3c6388c9c4c8102eeb4321bca5b1381b7",
+      "detected_at": "2026-12-19T02:33:22Z",
+      "event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
+      "parent_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
       "removed": [],
-      "source_hash": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
+      "source_hash": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -128988,7 +129000,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-18T23:29:11Z",
+  "last_checked_at": "2026-12-19T02:33:22Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129215,10 +129227,10 @@
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/bio5652.doc.htm",
-        "publication_at": "2026-12-17T22:05:26Z",
-        "title": "New Permanent Observer for Asian-African Legal Consultative Organization Presents Letter of Appointment",
-        "url": "https://press.un.org/en/2026/bio5652.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261218.doc.htm",
+        "publication_at": "2026-12-18T23:42:33Z",
+        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261218.doc.htm"
       },
       {
         "candidate": false,
@@ -129284,21 +129296,21 @@
         "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-18T23:29:11Z",
-    "latest_publication_at": "2026-12-18T23:16:37Z",
+    "last_success_at": "2026-12-19T02:33:22Z",
+    "latest_publication_at": "2026-12-18T23:42:33Z",
     "new_articles": 0,
     "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "1b4d3a0a90fae7ef5a0084cb2eb57a877a93bd49d51f787fc5310bdb63aa9432",
+    "source_hash": "3b2217c8e1c33ffd77fcc330a2a8f7daf422056541cbaf58809f900ecf3d04e6",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "f44647a7e32897286eba224309d7b8c07793e8d561980606a7fc19415554ba1f",
-  "snapshot_hash": "4bd9773dd0088358b2b24a94793f47d8337d0918d92644cb1ef57c632f31d625",
-  "source_updated": "2026-12-18T00:00:06.722Z",
+  "snapshot_digest": "5ca2115bcad6166c60cb41941ba7b05c35fa51e09166a30de170d5c2b8f751bd",
+  "snapshot_hash": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
+  "source_updated": "2026-12-19T00:00:03.414Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129608,6 +129620,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-18T23:29:11Z",
+  "xml_last_success_at": "2026-12-19T02:33:22Z",
   "xml_status": "review_required"
 }
