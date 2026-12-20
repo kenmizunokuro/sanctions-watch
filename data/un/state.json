@@ -1,6 +1,6 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
+  "current_event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
   "documents": {
     "press_rss": {
       "etag": "W/\"1797637692\"",
@@ -12,12 +12,12 @@
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5D6361289BE1\"",
+      "etag": "\"0x8DF5E2C7B291075\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Sat, 19 Dec 2026 00:02:32 GMT",
-      "raw_path": "data/raw/un/988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c.xml.gz",
-      "sha256": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
+      "last_modified": "Sun, 20 Dec 2026 00:02:04 GMT",
+      "raw_path": "data/raw/un/60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc.xml.gz",
+      "sha256": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -97033,6 +97033,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-19T02:33:22Z",
+      "event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
+      "parent_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
+      "removed": [],
+      "source_hash": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128900,11 +128912,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-19T02:33:22Z",
-      "event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
-      "parent_event_id": "5ac7bc15f00b7fb6d68c65566fae3ee4539f0f1761a1e6b91d5fe77e5dcd53b6",
+      "detected_at": "2026-12-20T00:24:53Z",
+      "event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
+      "parent_event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
       "removed": [],
-      "source_hash": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
+      "source_hash": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -129000,7 +129012,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-19T21:57:32Z",
+  "last_checked_at": "2026-12-20T00:24:53Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129296,7 +129308,7 @@
         "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-19T21:57:32Z",
+    "last_success_at": "2026-12-20T00:24:53Z",
     "latest_publication_at": "2026-12-18T23:42:33Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -129308,9 +129320,9 @@
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "5ca2115bcad6166c60cb41941ba7b05c35fa51e09166a30de170d5c2b8f751bd",
-  "snapshot_hash": "988622b7104ec6024b5f9c0c8b9db93c92671c7c29fcb9e7c395429b7aca6d5c",
-  "source_updated": "2026-12-19T00:00:03.414Z",
+  "snapshot_digest": "b9bb837544cf1704dead88a97bf0e0a4cf241d50004625d5541ed4c42b9d8bbd",
+  "snapshot_hash": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
+  "source_updated": "2026-12-20T00:00:00.927Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129620,6 +129632,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-19T21:57:32Z",
+  "xml_last_success_at": "2026-12-20T00:24:53Z",
   "xml_status": "review_required"
 }
