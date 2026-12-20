@@ -129012,7 +129012,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-20T16:14:35Z",
+  "last_checked_at": "2026-12-20T20:18:16Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129308,7 +129308,7 @@
         "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       }
     ],
-    "last_success_at": "2026-12-20T16:14:35Z",
+    "last_success_at": "2026-12-20T20:18:16Z",
     "latest_publication_at": "2026-12-18T23:42:33Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -129632,6 +129632,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-20T16:14:35Z",
+  "xml_last_success_at": "2026-12-20T20:18:16Z",
   "xml_status": "review_required"
 }
