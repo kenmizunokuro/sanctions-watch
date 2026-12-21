@@ -1,13 +1,68 @@
 {
   "outcome": "failure",
   "source": "mof",
-  "finished_at": "2026-11-25T22:01:33Z",
-  "run_id": "45708845714",
+  "finished_at": "2026-12-21T16:18:06Z",
+  "run_id": "50841087185",
   "run_attempt": "1",
-  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/45708845714",
-  "message": "watch-jp failed; inspect the run for the failed stage and publication outcome",
+  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50841087185",
+  "message": "MOF fetched and diffed; integrity BLOCKED; master not applied",
+  "fetch": {
+    "schema_version": 1,
+    "run_id": "50841087185",
+    "run_attempt": "1",
+    "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50841087185",
+    "checked_at": "2026-12-21T16:16:32Z",
+    "sha256": "01e6141505b7733ad2ff07a0acd312c11d7abb55bd57607db74390b195c2ce21",
+    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/shisantouketsu20261120.csv",
+    "raw_path": "data/raw/mof/20261121T134227Z__shisantouketsu20261120.csv.gz",
+    "asof": "令和8年11月20日",
+    "record_count": 15245,
+    "etag": "\"3294f3-6609c8530da80\"",
+    "last_modified": "Thu, 19 Nov 2026 08:00:26 GMT",
+    "pending_count": 0,
+    "master_applied": false,
+    "pending_sha256": "23a30402ede7d7505df838866dab9d62ed8316f1701e8b9d11f78c34d8872be8"
+  },
+  "stage": "integrity_blocked",
+  "integrity": {
+    "status": "BLOCKED",
+    "publication_allowed": false,
+    "report": "data/integrity_audit/20261221T161758563893Z__efbb21dd70f0b9b8__b4c381df.json.gz",
+    "report_sha256": "9a45c4d4ee092562585a8f0ed7cf346e69b9427deab154dff1a0b20e0af2f909",
+    "counts": {
+      "ALIAS_HISTORY_EVIDENCE_INVALID": 1,
+      "CATEGORY_LABEL_UNRESOLVED": 8,
+      "EXTRA_REGISTRATION": 5290,
+      "LEGACY_ACCEPTANCE_INVALID": 1,
+      "WEAK_ALIAS_ACTIVE": 2860
+    },
+    "blocking_counts": {
+      "ALIAS_HISTORY_EVIDENCE_INVALID": 1,
+      "EXTRA_REGISTRATION": 5189,
+      "LEGACY_ACCEPTANCE_INVALID": 1,
+      "WEAK_ALIAS_ACTIVE": 2859
+    },
+    "reasons": [
+      {
+        "kind": "WEAK_ALIAS_ACTIVE",
+        "detail": "Weak-only名称が通常masterで有効"
+      },
+      {
+        "kind": "EXTRA_REGISTRATION",
+        "detail": "現在原本に根拠の無い出典付き登録（保持行を含む。削除禁止）"
+      },
+      {
+        "kind": "ALIAS_HISTORY_EVIDENCE_INVALID",
+        "detail": "alias annotation approval future or expired"
+      },
+      {
+        "kind": "LEGACY_ACCEPTANCE_INVALID",
+        "detail": "legacy acceptance future-dated or expired"
+      }
+    ]
+  },
   "legacy_publication": {
     "status": "WITHHELD",
-    "reason": "MOF legacy generation is not bound to this fetched attempt"
+    "reason": "[Errno 2] No such file or directory: '/home/runner/work/sanctions-watch/sanctions-watch/data/monitoring/mof_legacy_candidate.json'"
   }
 }
