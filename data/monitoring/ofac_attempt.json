@@ -1,92 +1,12 @@
 {
-  "started_at": "2026-12-22T05:46:26Z",
-  "finished_at": "2026-12-22T05:47:48Z",
-  "outcome": "failure",
-  "exit_code": 1,
+  "started_at": "2026-12-22T06:03:40Z",
+  "finished_at": "2026-12-22T06:03:48Z",
+  "outcome": "success",
+  "exit_code": 0,
   "sources": [
     "ofac"
   ],
-  "run_id": "50983037710",
+  "run_id": "50984891378",
   "run_attempt": "1",
-  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50983037710",
-  "stage": "integrity_failed",
-  "fetch_finished_at": "2026-12-22T05:46:34Z",
-  "integrity": {
-    "status": "BLOCKED",
-    "report": "data/integrity_audit/20261222T054744535474Z__efbb21dd70f0b9b8__c810f0ca.json.gz",
-    "report_sha256": "9a45c4d4ee092562585a8f0ed7cf346e69b9427deab154dff1a0b20e0af2f909",
-    "inputs": {
-      "data/kubun_map.json": "007da2fec65dd0357f5d3f91b2b68927f8dcf1c97b95253cc1c0c51a1d55e3f6",
-      "data/master/master.csv": "16e9b5771b6289c6fb4c6cf0dbaf825d5de012ced2837c04475591e0c4232bb9",
-      "data/master/ofac_alias_history.csv": "b50c3c5f062bc2b45e43f44408c98c946eaa8ea787bd1da579fdb7dc7461adf9",
-      "data/monitoring/approved_legacy_delist_20261108_applied.json": "e187b47cc8557e76ed44285d0bea2556afba84b6050c3f5ae43e0dcc37c45a5d",
-      "data/review/approved_legacy_delist_20261108.json": "223a3be4ed97ea2e75c0a059cf8f286a09ae22f76f7267eae851cd57dc093c95",
-      "data/review/integrity_legacy_acceptances.json": "956da752f4eaf07810b8895971ee831fec07f0cde5e2472c0316d18fd2c542dd",
-      "data/review/integrity_retention_decisions.json": "752139ced9e055e1454dc4d1ab3e036d70dbddf7e5fa4903f23a9af58f6fe5e3",
-      "data/review/ofac_alias_removal_approvals.csv": "b4a0cc4fc89e688d7938aa0fbc2c5cf9ac2531de371c49c76a59f34f45a6e97c",
-      "data/review/ofac_alias_removal_queue.csv": "6947961110d8344f60b4e528c58f49152f1dbe3884be720afefaae53d71fd533",
-      "data/review/ofac_party_removal_queue.csv": "6a131721e51e1c8a7a7bba3b987463ca2e0ead6cca0e3a1333369ff9952ccc7e",
-      "data/state.json": "eba18167ba9653ca111d797acb48076007c680874c75d57d31b595403742c731",
-      "docs/evidence/source-integrity-legacy-retention-policy-proposal-20261026.json": "7d54d514a3c9dfa6708dce5bbec0c6dc595ad6defa5dad4ab0cf26c48c0c4881",
-      "docs/evidence/source-integrity-legacy-scope-20261026.json.gz": "83713003dc24b7efafa4683c703f9f40b31b0721015abe655aff3c88694a0289"
-    },
-    "blocking_counts": {
-      "ALIAS_HISTORY_EVIDENCE_INVALID": 1,
-      "EXTRA_REGISTRATION": 5189,
-      "LEGACY_ACCEPTANCE_INVALID": 1,
-      "WEAK_ALIAS_ACTIVE": 2859
-    },
-    "blockers": [
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "#66 Division",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "108 Institute",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "148SH LTD",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "179 SRZ AO",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "223rd Flight Detachment",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "223rd Flight Unit",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "30 SRZ AO",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "3D Format",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "3DMall",
-        "detail": "Weak-only名称が通常masterで有効"
-      },
-      {
-        "kind": "WEAK_ALIAS_ACTIVE",
-        "name": "3D Moll",
-        "detail": "Weak-only名称が通常masterで有効"
-      }
-    ]
-  }
+  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50984891378"
 }
