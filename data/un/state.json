@@ -129024,7 +129024,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-22T08:52:28Z",
+  "last_checked_at": "2026-12-22T16:24:29Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129338,7 +129338,7 @@
         "url": "https://press.un.org/en/blog/sc16552"
       }
     ],
-    "last_success_at": "2026-12-22T08:52:28Z",
+    "last_success_at": "2026-12-22T16:24:29Z",
     "latest_publication_at": "2026-12-22T03:47:13Z",
     "new_articles": 0,
     "new_candidates": 0,
@@ -129662,6 +129662,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-22T08:52:28Z",
+  "xml_last_success_at": "2026-12-22T16:24:29Z",
   "xml_status": "review_required"
 }
