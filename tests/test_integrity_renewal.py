@@ -1,4 +1,4 @@
-"""Regression tests for the 2026-11-21 -> 2026-12-21 30-day integrity renewal."""
+"""Regression tests for the 2026-12-22 -> 2027-01-21 30-day integrity renewal."""
 from __future__ import annotations
 
 import copy
@@ -23,8 +23,8 @@ from src import ofac_alias_history as H
 from src import vessel_history as V
 
 ROOT = Path(__file__).resolve().parent.parent
-IN_WINDOW = datetime(2026, 12, 5, 0, 0, 0, tzinfo=timezone.utc)
-AFTER_EXPIRY = datetime(2026, 12, 22, 0, 0, 0, tzinfo=timezone.utc)
+IN_WINDOW = datetime(2027, 1, 5, 0, 0, 0, tzinfo=timezone.utc)
+AFTER_EXPIRY = datetime(2027, 1, 22, 0, 0, 0, tzinfo=timezone.utc)
 
 
 class IntegrityRenewalTests(unittest.TestCase):
@@ -128,14 +128,14 @@ class IntegrityRenewalTests(unittest.TestCase):
                 })
 
     def test_renewal_bundle_passes_in_december_and_original_bundles_stay_immutable(self):
-        self.assertEqual(self.renewal['reviewed_at'], '2026-11-21T13:00:00Z')
-        self.assertEqual(self.renewal['expires_at'], '2026-12-21T13:00:00Z')
+        self.assertEqual(self.renewal['reviewed_at'], '2026-12-22T05:00:00Z')
+        self.assertEqual(self.renewal['expires_at'], '2027-01-21T05:00:00Z')
         # Immutable historical approvals & receipts validate cleanly
         self.assertEqual(AV.apply(self.root, now=IN_WINDOW)['status'], 'ALREADY_APPLIED')
         self.assertEqual(H.apply(self.root, now=IN_WINDOW, huistas=False)['status'], 'ALREADY_APPLIED')
         self.assertEqual(H.apply(self.root, now=IN_WINDOW, huistas=True)['status'], 'ALREADY_APPLIED')
 
-        # Legacy 2,306 rows validate in December and fail closed after Dec 21
+        # Legacy 2,306 rows validate in window and fail closed after Jan 21
         rows = list(M.load(self.root / 'data/master/master.csv').values())
         L.validate_for_export(self.root, rows, now=IN_WINDOW)
         with self.assertRaisesRegex(ValueError, 'expired'):
@@ -149,11 +149,11 @@ class IntegrityRenewalTests(unittest.TestCase):
         report = {'status': 'BLOCKED', 'scope': ['ofac'], 'documents': self.docs, 'findings': []}
         for c in self.vessel_bundle['cases']:
             dec = by_id[c['retention_decision']['review_id']]
-            self.assertEqual(dec['expires_at'], '2026-12-21T13:00:00Z')
+            self.assertEqual(dec['expires_at'], '2027-01-21T05:00:00Z')
             facts = V.verify_decision(self.root, report, dec)
             self.assertEqual(facts['imo'], c['imo'])
 
-        # Volta & Huistas validate annotations + live docs in December, fail after expiry
+        # Volta & Huistas validate annotations + live docs in window, fail after expiry
         clean_report = {'status': 'PASS', 'scope': ['ofac'], 'documents': self.docs, 'findings': [], 'publication_allowed': True}
         ok = H.validate_annotations(self.root, copy.deepcopy(clean_report), ledger, now=IN_WINDOW)
         self.assertTrue(ok['publication_allowed'], ok['findings'])
@@ -162,9 +162,9 @@ class IntegrityRenewalTests(unittest.TestCase):
         self.assertFalse(expired['publication_allowed'])
         self.assertEqual(expired['findings'][0]['kind'], 'ALIAS_HISTORY_EVIDENCE_INVALID')
 
-        # Standard entries expire after Dec 21 too
+        # Standard entries expire after Jan 21 too
         standard_expiries = {e['expires_at'] for e in ledger['entries']}
-        self.assertEqual(standard_expiries, {'2026-12-21T13:00:00Z'})
+        self.assertEqual(standard_expiries, {'2027-01-21T05:00:00Z'})
 
     def test_tampered_or_missing_renewal_bundle_fails_closed(self):
         ledger = json.loads((self.root / 'data/review/integrity_retention_decisions.json').read_bytes())
