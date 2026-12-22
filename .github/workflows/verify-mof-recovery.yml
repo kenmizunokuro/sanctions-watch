@@ -34,6 +34,7 @@ on:
       - src/integrity_audit.py
       - data/review/approved_vessel_history_20261109.json
       - data/review/approved_integrity_renewal_20261121.json
+      - data/review/approved_integrity_renewal_20261222.json
       - docs/evidence/vessel-name-history/**
       - .github/scripts/apply-approved-vessel-history.sh
       - .github/actions/run-watch/action.yml

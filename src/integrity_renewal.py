@@ -16,8 +16,8 @@ from . import integrity_triage as T
 from . import master as M
 from .integrity_decisions import _date
 
-RENEWAL = Path('data/review/approved_integrity_renewal_20261121.json')
-RENEWAL_SHA256 = '52ffacca6bb2366ade22b7b904ba098e0a789076a2d47ac35e6c2603cdc7d6bb'
+RENEWAL = Path('data/review/approved_integrity_renewal_20261222.json')
+RENEWAL_SHA256 = '9957ec9f4c066115248f986ae4be23b2a8220a0f4428c8ebab2da39601608aed'
 DECISION = 'APPROVED_RENEW_HISTORICAL_RETENTIONS'
 
 
