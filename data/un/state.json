@@ -1,23 +1,23 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
+  "current_event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797881959\"",
+      "etag": "W/\"1797895729\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Mon, 21 Dec 2026 19:39:19 GMT",
-      "raw_path": "data/raw/un/2c0fdaf270f8333930cf8573aa1c73468ef2407b8d8a030ff628d16fb7edd3c8.xml.gz",
-      "sha256": "2c0fdaf270f8333930cf8573aa1c73468ef2407b8d8a030ff628d16fb7edd3c8",
+      "last_modified": "Mon, 21 Dec 2026 23:28:49 GMT",
+      "raw_path": "data/raw/un/8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9.xml.gz",
+      "sha256": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5E2C7B291075\"",
+      "etag": "\"0x8DF5FBEEA1E0F4A\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Sun, 20 Dec 2026 00:02:04 GMT",
-      "raw_path": "data/raw/un/60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc.xml.gz",
-      "sha256": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
+      "last_modified": "Tue, 22 Dec 2026 00:02:48 GMT",
+      "raw_path": "data/raw/un/e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84.xml.gz",
+      "sha256": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -97045,6 +97045,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-20T00:24:53Z",
+      "event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
+      "parent_event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
+      "removed": [],
+      "source_hash": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -128912,11 +128924,11 @@
       ],
       "baseline": false,
       "changed": [],
-      "detected_at": "2026-12-20T00:24:53Z",
-      "event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
-      "parent_event_id": "83238291c329a518d9248fb865cd5b5dcf43911b42556d98f8b4a7e2751587ad",
+      "detected_at": "2026-12-22T02:10:12Z",
+      "event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
+      "parent_event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
       "removed": [],
-      "source_hash": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
+      "source_hash": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -129012,7 +129024,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-21T19:53:31Z",
+  "last_checked_at": "2026-12-22T02:10:12Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129222,6 +129234,23 @@
         },
         "source_hash": "786b320b5359e85fbed99cec98cccb165a24f8289ace535b785d826d99ee904f",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-22T02:10:12Z",
+        "event_id": "a6d2f120e146da593b472ac8654bcc45ca8b404f71d595010dd8277929070e5e",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16553.doc.htm",
+          "publication_at": "2026-12-21T20:25:31Z",
+          "title": "Security Council Sanctions Committee concerning South Sudan Discusses Interim Report of Panel of Experts",
+          "url": "https://press.un.org/en/2026/sc16553.doc.htm"
+        },
+        "source_hash": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -129234,7 +129263,8 @@
       "https://press.un.org/en/2026/sc16521.doc.htm": "94c19382c2247e6ba5d5d455475142d167234d1b1e0864d70d10a2cc36ddf8d8",
       "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9",
       "https://press.un.org/en/2026/sc16536.doc.htm": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f",
-      "https://press.un.org/en/2026/sc16541.doc.htm": "7bc890fdb5a550f282613b0ec49fd9a1c3cf6086150b0b8fd09eae15b76bd02d"
+      "https://press.un.org/en/2026/sc16541.doc.htm": "7bc890fdb5a550f282613b0ec49fd9a1c3cf6086150b0b8fd09eae15b76bd02d",
+      "https://press.un.org/en/2026/sc16553.doc.htm": "a6d2f120e146da593b472ac8654bcc45ca8b404f71d595010dd8277929070e5e"
     },
     "items": [
       {
@@ -129246,17 +129276,10 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/ga12820.doc.htm",
-        "publication_at": "2026-12-18T04:10:33Z",
-        "title": "Taking Up Second Committee Reports, General Assembly Adopts 36 Resolutions, 3 Decisions, including on Palestinian Natural Resources, AI Governance",
-        "url": "https://press.un.org/en/2026/ga12820.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16548.doc.htm",
-        "publication_at": "2026-12-18T16:46:07Z",
-        "title": "Security Council Must Stand with Peacekeepers, Speakers Stress in Wake of Deadly Golan Incident",
-        "url": "https://press.un.org/en/2026/sc16548.doc.htm"
+        "guid": "https://press.un.org/en/2026/db261221.doc.htm",
+        "publication_at": "2026-12-21T21:08:48Z",
+        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+        "url": "https://press.un.org/en/2026/db261221.doc.htm"
       },
       {
         "candidate": false,
@@ -129281,10 +129304,17 @@
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23419.doc.htm",
-        "publication_at": "2026-12-18T15:56:41Z",
-        "title": "Japan’s Commitment to Peace, Human Security Enriches United Nations, Secretary-General Says, Marking 70 Years of Cooperation",
-        "url": "https://press.un.org/en/2026/sgsm23419.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16552.doc.htm",
+        "publication_at": "2026-12-21T23:01:19Z",
+        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
+        "url": "https://press.un.org/en/2026/sc16552.doc.htm"
+      },
+      {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16553.doc.htm",
+        "publication_at": "2026-12-21T20:25:31Z",
+        "title": "Security Council Sanctions Committee concerning South Sudan Discusses Interim Report of Panel of Experts",
+        "url": "https://press.un.org/en/2026/sc16553.doc.htm"
       },
       {
         "candidate": false,
@@ -129308,21 +129338,21 @@
         "url": "https://press.un.org/en/blog/sc16552"
       }
     ],
-    "last_success_at": "2026-12-21T19:53:31Z",
-    "latest_publication_at": "2026-12-21T15:47:57Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-22T02:10:12Z",
+    "latest_publication_at": "2026-12-21T23:01:19Z",
+    "new_articles": 1,
+    "new_candidates": 1,
     "revised_articles": 0,
-    "source_hash": "2c0fdaf270f8333930cf8573aa1c73468ef2407b8d8a030ff628d16fb7edd3c8",
+    "source_hash": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
     "stale": false,
     "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "b9bb837544cf1704dead88a97bf0e0a4cf241d50004625d5541ed4c42b9d8bbd",
-  "snapshot_hash": "60adc57fb34d23df007295ce1ad850138e6ee0733518c63a717ef0c355f068dc",
-  "source_updated": "2026-12-20T00:00:00.927Z",
+  "snapshot_digest": "d3448b92bdb98584c9affc0e2f8904e7f8cf0951c4c6c2362004d6188c28fc96",
+  "snapshot_hash": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
+  "source_updated": "2026-12-22T00:00:06.078Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129632,6 +129662,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-21T19:53:31Z",
+  "xml_last_success_at": "2026-12-22T02:10:12Z",
   "xml_status": "review_required"
 }
