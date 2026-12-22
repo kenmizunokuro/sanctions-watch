@@ -3,12 +3,12 @@
   "current_event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797895729\"",
+      "etag": "W/\"1797911389\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Mon, 21 Dec 2026 23:28:49 GMT",
-      "raw_path": "data/raw/un/8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9.xml.gz",
-      "sha256": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
+      "last_modified": "Tue, 22 Dec 2026 03:49:49 GMT",
+      "raw_path": "data/raw/un/61afff096e88ec2f01d25dfbaebb7a3c30076a9d05a44e8c4c37674e55060cdd.xml.gz",
+      "sha256": "61afff096e88ec2f01d25dfbaebb7a3c30076a9d05a44e8c4c37674e55060cdd",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -129024,7 +129024,7 @@
       "source": "press:2745"
     }
   ],
-  "last_checked_at": "2026-12-22T02:10:12Z",
+  "last_checked_at": "2026-12-22T08:52:28Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129318,17 +129318,17 @@
       },
       {
         "candidate": false,
+        "guid": "https://press.un.org/en/2026/sc16554.doc.htm",
+        "publication_at": "2026-12-22T03:47:13Z",
+        "title": "Security Council Fails to Agree on Terms for Concluding Work of International Residual Mechanism for Criminal Tribunals",
+        "url": "https://press.un.org/en/2026/sc16554.doc.htm"
+      },
+      {
+        "candidate": false,
         "guid": "https://press.un.org/en/2026/sgsm23420.doc.htm",
         "publication_at": "2026-12-18T18:05:35Z",
         "title": "Continue Reforming United Nations to Ensure It Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative",
         "url": "https://press.un.org/en/2026/sgsm23420.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sgsm23421.doc.htm",
-        "publication_at": "2026-12-18T17:47:47Z",
-        "title": "Be Ready for Next Outbreak by Implementing Pandemic Agreement, Investing in Strong, Resilient Health Systems, Secretary-General Observance Message Urges",
-        "url": "https://press.un.org/en/2026/sgsm23421.doc.htm"
       },
       {
         "candidate": false,
@@ -129338,12 +129338,12 @@
         "url": "https://press.un.org/en/blog/sc16552"
       }
     ],
-    "last_success_at": "2026-12-22T02:10:12Z",
-    "latest_publication_at": "2026-12-21T23:01:19Z",
-    "new_articles": 1,
-    "new_candidates": 1,
+    "last_success_at": "2026-12-22T08:52:28Z",
+    "latest_publication_at": "2026-12-22T03:47:13Z",
+    "new_articles": 0,
+    "new_candidates": 0,
     "revised_articles": 0,
-    "source_hash": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
+    "source_hash": "61afff096e88ec2f01d25dfbaebb7a3c30076a9d05a44e8c4c37674e55060cdd",
     "stale": false,
     "status": "coverage_gap"
   },
@@ -129662,6 +129662,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-22T02:10:12Z",
+  "xml_last_success_at": "2026-12-22T08:52:28Z",
   "xml_status": "review_required"
 }
