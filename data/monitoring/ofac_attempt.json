@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-22T02:08:13Z",
-  "finished_at": "2026-12-22T02:09:31Z",
+  "started_at": "2026-12-22T02:47:54Z",
+  "finished_at": "2026-12-22T02:49:36Z",
   "outcome": "failure",
   "exit_code": 1,
   "sources": [
     "ofac"
   ],
-  "run_id": "50949803871",
+  "run_id": "50956074377",
   "run_attempt": "1",
-  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50949803871",
+  "run_url": "https://github.com/kenmizunokuro/sanctions-watch/actions/runs/50956074377",
   "stage": "integrity_failed",
-  "fetch_finished_at": "2026-12-22T02:08:21Z",
+  "fetch_finished_at": "2026-12-22T02:48:04Z",
   "integrity": {
     "status": "BLOCKED",
-    "report": "data/integrity_audit/20261222T020927797354Z__efbb21dd70f0b9b8__db99d256.json.gz",
+    "report": "data/integrity_audit/20261222T024932028935Z__efbb21dd70f0b9b8__cb2367df.json.gz",
     "report_sha256": "9a45c4d4ee092562585a8f0ed7cf346e69b9427deab154dff1a0b20e0af2f909",
     "inputs": {
       "data/kubun_map.json": "007da2fec65dd0357f5d3f91b2b68927f8dcf1c97b95253cc1c0c51a1d55e3f6",
