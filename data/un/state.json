@@ -1,6 +1,6 @@
 {
   "coverage_gaps": {},
-  "current_event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
+  "current_event_id": "17a4ac21cf21b4134b9541a096651ee38548828bca4dcc4ea63946b943ffc075",
   "documents": {
     "press_rss": {
       "etag": "W/\"1797970229\"",
@@ -12,12 +12,12 @@
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
-      "etag": "\"0x8DF5FBEEA1E0F4A\"",
+      "etag": "\"0x8DF6088085FDBCD\"",
       "filename": "consolidatedLegacyByNAME.xml",
       "final_url": "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.xml",
-      "last_modified": "Tue, 22 Dec 2026 00:02:48 GMT",
-      "raw_path": "data/raw/un/e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84.xml.gz",
-      "sha256": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
+      "last_modified": "Wed, 23 Dec 2026 00:02:28 GMT",
+      "raw_path": "data/raw/un/9194f5d1cde5895133ee5364efa8512f161d8fb14d59f0266bdad39018ede7e7.xml.gz",
+      "sha256": "9194f5d1cde5895133ee5364efa8512f161d8fb14d59f0266bdad39018ede7e7",
       "url": "https://scsanctions.un.org/resources/xml/en/name/consolidated.xml"
     }
   },
@@ -97057,6 +97057,18 @@
     {
       "added": [],
       "application_base_event_id": "",
+      "baseline": false,
+      "changed": [],
+      "detected_at": "2026-12-22T02:10:12Z",
+      "event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
+      "parent_event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
+      "removed": [],
+      "source_hash": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
+      "status": "SUPERSEDED"
+    },
+    {
+      "added": [],
+      "application_base_event_id": "",
       "application_diff": [
         {
           "after_fingerprint": "bad94e5ce27c5ba1c221db84e30898e0e2c4e6dbc5c95c18b34eefd2a15b100e",
@@ -97184,7 +97196,7 @@
           "reference": "CDe.005"
         },
         {
-          "after_fingerprint": "3fb5689862b1fdd0b49fb2820aa78fd29ef79c3019ad343a9ebaa6e23fb71609",
+          "after_fingerprint": "b0eb235fa466482ce746b4e4880a14dc1bfc604b974a1e4ca15c4c09fbc76f4a",
           "after_name": "M23",
           "after_names": [
             {
@@ -128923,12 +128935,14 @@
         }
       ],
       "baseline": false,
-      "changed": [],
-      "detected_at": "2026-12-22T02:10:12Z",
-      "event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
-      "parent_event_id": "a0eab63a681c55e5c02bc2f0d812f01d97478e8b3ad681e86ef6195aeace7add",
+      "changed": [
+        "CDe.006"
+      ],
+      "detected_at": "2026-12-23T01:53:16Z",
+      "event_id": "17a4ac21cf21b4134b9541a096651ee38548828bca4dcc4ea63946b943ffc075",
+      "parent_event_id": "76135bb7181c7877b808a51f0d6e775e044ca58aa9e7ca7c70a67e8ef5e0ce49",
       "removed": [],
-      "source_hash": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
+      "source_hash": "9194f5d1cde5895133ee5364efa8512f161d8fb14d59f0266bdad39018ede7e7",
       "status": "PENDING_REVIEW"
     }
   ],
@@ -129022,9 +129036,15 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
+    },
+    {
+      "error_type": "UNSchemaError",
+      "http_status": 200,
+      "message": "Invalid official press RSS: RSS article URL changed or not official",
+      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-22T21:41:27Z",
+  "last_checked_at": "2026-12-23T01:53:16Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129061,6 +129081,7 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
+    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -129345,14 +129366,14 @@
     "revised_articles": 0,
     "source_hash": "311ce994792f58dcc774658a84a4a11fd7b95a6b4facd8a57c41222d746876f9",
     "stale": false,
-    "status": "coverage_gap"
+    "status": "error"
   },
   "press_status": "error",
   "record_count": 1008,
   "schema_version": 1,
-  "snapshot_digest": "d3448b92bdb98584c9affc0e2f8904e7f8cf0951c4c6c2362004d6188c28fc96",
-  "snapshot_hash": "e733887ad24b35e8d53c05b24667c78558866edd84844e228788016155b3dc84",
-  "source_updated": "2026-12-22T00:00:06.078Z",
+  "snapshot_digest": "7a0722e2b79af4c647a81eae58a4cffa5e3b511344fdcf631a4f88a354ef68d1",
+  "snapshot_hash": "9194f5d1cde5895133ee5364efa8512f161d8fb14d59f0266bdad39018ede7e7",
+  "source_updated": "2026-12-23T00:00:03.403Z",
   "updates_archive_recoveries": {
     "a19e54383113bf62858716c905f9545bf5230376d1dbf5258d99af2a8fe490db": {
       "imported_at": "2026-11-17T06:28:35Z",
@@ -129662,6 +129683,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-22T21:41:27Z",
+  "xml_last_success_at": "2026-12-23T01:53:16Z",
   "xml_status": "review_required"
 }
