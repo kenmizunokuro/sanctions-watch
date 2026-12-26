@@ -129080,7 +129080,7 @@
       "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-26T06:57:47Z",
+  "last_checked_at": "2026-12-26T14:01:51Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129719,6 +129719,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-26T06:57:47Z",
+  "xml_last_success_at": "2026-12-26T14:01:51Z",
   "xml_status": "review_required"
 }
