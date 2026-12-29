@@ -3,12 +3,12 @@
   "current_event_id": "11c1909ace94288d7bd467c5cc6cf5187a85c8d74da96ca287a089a27d92a865",
   "documents": {
     "press_rss": {
-      "etag": "W/\"1797970229\"",
+      "etag": "W/\"1798582632\"",
       "filename": "rss.xml",
       "final_url": "https://press.un.org/en/rss.xml",
-      "last_modified": "Tue, 22 Dec 2026 20:10:29 GMT",
-      "raw_path": "data/raw/un/311ce994792f58dcc774658a84a4a11fd7b95a6b4facd8a57c41222d746876f9.xml.gz",
-      "sha256": "311ce994792f58dcc774658a84a4a11fd7b95a6b4facd8a57c41222d746876f9",
+      "last_modified": "Tue, 29 Dec 2026 22:17:12 GMT",
+      "raw_path": "data/raw/un/9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e.xml.gz",
+      "sha256": "9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e",
       "url": "https://press.un.org/en/rss.xml"
     },
     "xml": {
@@ -129096,15 +129096,9 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
-    },
-    {
-      "error_type": "UNSchemaError",
-      "http_status": 200,
-      "message": "Invalid official press RSS: RSS article URL changed or not official",
-      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-29T16:45:00Z",
+  "last_checked_at": "2026-12-29T22:36:27Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129141,7 +129135,6 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
-    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -129332,6 +129325,40 @@
         },
         "source_hash": "8682862b5cd3716abefe2821c300d8965370b05d7931421d989edd8ba557c0c9",
         "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-29T22:36:27Z",
+        "event_id": "891967e964eac4c3c14c3dc00adc5d6131b174295aaeb2e64ccdc56dc5e8fb09",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16558.doc.htm",
+          "publication_at": "2026-12-28T17:50:35Z",
+          "title": "Security Council Sanctions Committee Concerning Democratic Republic of the Congo Discusses Midterm Report of Group of Experts",
+          "url": "https://press.un.org/en/2026/sc16558.doc.htm"
+        },
+        "source_hash": "9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e",
+        "status": "PENDING_REVIEW"
+      },
+      {
+        "change": "NEW",
+        "detected_at": "2026-12-29T22:36:27Z",
+        "event_id": "6b71c5445bdef112990ecafd63ff195cc8c8d809627a77761ab2fcc798769f6f",
+        "parent_event_id": "",
+        "previous_record": {},
+        "previous_source_hash": "",
+        "record": {
+          "candidate": true,
+          "guid": "https://press.un.org/en/2026/sc16561.doc.htm",
+          "publication_at": "2026-12-29T22:15:59Z",
+          "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends One Entry on Its Sanctions List",
+          "url": "https://press.un.org/en/2026/sc16561.doc.htm"
+        },
+        "source_hash": "9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e",
+        "status": "PENDING_REVIEW"
       }
     ],
     "heads": {
@@ -129345,88 +129372,90 @@
       "https://press.un.org/en/2026/sc16535.doc.htm": "59baef2d1eccdbe671300a97152be5d744a21130c0f1af6457730deb5b073db9",
       "https://press.un.org/en/2026/sc16536.doc.htm": "296d36ff73cf20788db012fdf7690e52209c31bc9ee512757aad0c3dcf01589f",
       "https://press.un.org/en/2026/sc16541.doc.htm": "7bc890fdb5a550f282613b0ec49fd9a1c3cf6086150b0b8fd09eae15b76bd02d",
-      "https://press.un.org/en/2026/sc16553.doc.htm": "a6d2f120e146da593b472ac8654bcc45ca8b404f71d595010dd8277929070e5e"
+      "https://press.un.org/en/2026/sc16553.doc.htm": "a6d2f120e146da593b472ac8654bcc45ca8b404f71d595010dd8277929070e5e",
+      "https://press.un.org/en/2026/sc16558.doc.htm": "891967e964eac4c3c14c3dc00adc5d6131b174295aaeb2e64ccdc56dc5e8fb09",
+      "https://press.un.org/en/2026/sc16561.doc.htm": "6b71c5445bdef112990ecafd63ff195cc8c8d809627a77761ab2fcc798769f6f"
     },
     "items": [
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261218.doc.htm",
-        "publication_at": "2026-12-18T23:42:33Z",
+        "guid": "https://press.un.org/en/2026/db261223.doc.htm",
+        "publication_at": "2026-12-23T20:47:42Z",
         "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261218.doc.htm"
+        "url": "https://press.un.org/en/2026/db261223.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/db261221.doc.htm",
-        "publication_at": "2026-12-21T21:08:48Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db261221.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/db2612223.doc.htm",
-        "publication_at": "2026-12-22T18:27:56Z",
-        "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-        "url": "https://press.un.org/en/2026/db2612223.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16551.doc.htm",
-        "publication_at": "2026-12-21T15:47:57Z",
-        "title": "Security Council Press Statement on Death of Nepali Peacekeepers from United Nations Disengagement Observer Force (UNDOF)",
-        "url": "https://press.un.org/en/2026/sc16551.doc.htm"
-      },
-      {
-        "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16552.doc.htm",
-        "publication_at": "2026-12-21T23:01:19Z",
-        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
-        "url": "https://press.un.org/en/2026/sc16552.doc.htm"
+        "guid": "https://press.un.org/en/2026/ga12821.doc.htm",
+        "publication_at": "2026-12-23T23:47:17Z",
+        "title": "Catherine Pollard Becomes First Woman to Lead United Nations, as General Assembly Unanimously Adopts Resolution Appointing Her Caretaker Secretary-General",
+        "url": "https://press.un.org/en/2026/ga12821.doc.htm"
       },
       {
         "candidate": true,
-        "guid": "https://press.un.org/en/2026/sc16553.doc.htm",
-        "publication_at": "2026-12-21T20:25:31Z",
-        "title": "Security Council Sanctions Committee concerning South Sudan Discusses Interim Report of Panel of Experts",
-        "url": "https://press.un.org/en/2026/sc16553.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16558.doc.htm",
+        "publication_at": "2026-12-28T17:50:35Z",
+        "title": "Security Council Sanctions Committee Concerning Democratic Republic of the Congo Discusses Midterm Report of Group of Experts",
+        "url": "https://press.un.org/en/2026/sc16558.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sc16554.doc.htm",
-        "publication_at": "2026-12-22T03:47:13Z",
-        "title": "Security Council Fails to Agree on Terms for Concluding Work of International Residual Mechanism for Criminal Tribunals",
-        "url": "https://press.un.org/en/2026/sc16554.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16559.doc.htm",
+        "publication_at": "2026-12-29T00:05:44Z",
+        "title": "Security Council Adopts Presidential Statement Addressing Drug Trafficking Threat to Peace, Security in Africa",
+        "url": "https://press.un.org/en/2026/sc16559.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sga2457.doc.htm",
-        "publication_at": "2026-12-22T19:22:00Z",
-        "title": "Secretary-General Appoints Margulan Baimukhan of Kazakhstan Special Envoy on Sustainable Development Goals for Central Asia and Afghanistan",
-        "url": "https://press.un.org/en/2026/sga2457.doc.htm"
+        "guid": "https://press.un.org/en/2026/sc16560.doc.htm",
+        "publication_at": "2026-12-29T21:43:09Z",
+        "title": "United States Strike on Cuba Draws Sharp Condemnation in Security Council as Washington Targets ‘Houthis of Caribbean’ in Its ‘Backyard’",
+        "url": "https://press.un.org/en/2026/sc16560.doc.htm"
+      },
+      {
+        "candidate": true,
+        "guid": "https://press.un.org/en/2026/sc16561.doc.htm",
+        "publication_at": "2026-12-29T22:15:59Z",
+        "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends One Entry on Its Sanctions List",
+        "url": "https://press.un.org/en/2026/sc16561.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/2026/sga2458.doc.htm",
-        "publication_at": "2026-12-22T20:09:18Z",
-        "title": "Thilmeeza Hussain of Maldives Appointed High Representative for the Least Developed Countries, Landlocked Developing Countries and Small Island Developing States",
-        "url": "https://press.un.org/en/2026/sga2458.doc.htm"
+        "guid": "https://press.un.org/en/2026/sgsm23422.doc.htm",
+        "publication_at": "2026-12-23T22:59:01Z",
+        "title": "Catherine Pollard ‘Leader of Exceptional Integrity’, Knows United Nations ‘From the Inside Out’, Secretary-General Tells General Assembly",
+        "url": "https://press.un.org/en/2026/sgsm23422.doc.htm"
       },
       {
         "candidate": false,
-        "guid": "https://press.un.org/en/blog/sc16552",
-        "publication_at": "2026-12-21T15:04:15Z",
-        "title": "Security Council, 10307th Meeting (AM) Sudan",
-        "url": "https://press.un.org/en/blog/sc16552"
+        "guid": "https://press.un.org/en/2026/sgsm23423.doc.htm",
+        "publication_at": "2026-12-28T17:43:04Z",
+        "title": "Concerned about Cross-Border Fighting in Sudan, Secretary-General Calls for Immediate End to Hostilities, Warning against Conflict’s Further Widening",
+        "url": "https://press.un.org/en/2026/sgsm23423.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/2026/sgsm23424.doc.htm",
+        "publication_at": "2026-12-29T19:44:26Z",
+        "title": "Condemning United States Military Strikes on Cuba, Secretary-General Urges Security Council to Create Space for Restraint, Peaceful Resolution",
+        "url": "https://press.un.org/en/2026/sgsm23424.doc.htm"
+      },
+      {
+        "candidate": false,
+        "guid": "https://press.un.org/en/blog/sc16560",
+        "publication_at": "2026-12-28T20:41:20Z",
+        "title": "Security Council, 10314th Meeting (AM) 29 December 2026",
+        "url": "https://press.un.org/en/blog/sc16560"
       }
     ],
-    "last_success_at": "2026-12-22T21:41:27Z",
-    "latest_publication_at": "2026-12-22T20:09:18Z",
-    "new_articles": 0,
-    "new_candidates": 0,
+    "last_success_at": "2026-12-29T22:36:27Z",
+    "latest_publication_at": "2026-12-29T22:15:59Z",
+    "new_articles": 2,
+    "new_candidates": 2,
     "revised_articles": 0,
-    "source_hash": "311ce994792f58dcc774658a84a4a11fd7b95a6b4facd8a57c41222d746876f9",
+    "source_hash": "9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e",
     "stale": false,
-    "status": "error"
+    "status": "coverage_gap"
   },
   "press_status": "error",
   "record_count": 1008,
@@ -129743,6 +129772,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-29T16:45:00Z",
+  "xml_last_success_at": "2026-12-29T22:36:27Z",
   "xml_status": "review_required"
 }
