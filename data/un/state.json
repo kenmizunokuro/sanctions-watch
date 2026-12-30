@@ -129110,9 +129110,15 @@
       "http_status": 202,
       "message": "UN access confirmation required: HTTP 202; x-amzn-waf-action=challenge; official document not delivered",
       "source": "press:2745"
+    },
+    {
+      "error_type": "UNSchemaError",
+      "http_status": 200,
+      "message": "Invalid official press RSS: RSS article URL changed or not official",
+      "source": "un_press_rss"
     }
   ],
-  "last_checked_at": "2026-12-30T10:41:50Z",
+  "last_checked_at": "2026-12-30T18:09:33Z",
   "notices": {},
   "press_rss": {
     "article_evidence": {
@@ -129149,6 +129155,7 @@
       "reason": "RSS polling interval exceeded 90 minutes",
       "source_hash": "e95a87ef6866004585af42c7ef311ab4c2bdc76ba57a0a8abf8eb8f1402e7e10"
     },
+    "error": "Invalid official press RSS: RSS article URL changed or not official",
     "events": [
       {
         "change": "NEW",
@@ -129469,7 +129476,7 @@
     "revised_articles": 0,
     "source_hash": "9a0754338366e569fd6f47960845f3a512e9f7fd0b824f53b12c8fe9bc437d1e",
     "stale": false,
-    "status": "coverage_gap"
+    "status": "error"
   },
   "press_status": "error",
   "record_count": 1008,
@@ -129786,6 +129793,6 @@
     }
   ],
   "updates_status": "error",
-  "xml_last_success_at": "2026-12-30T10:41:50Z",
+  "xml_last_success_at": "2026-12-30T18:09:33Z",
   "xml_status": "review_required"
 }
